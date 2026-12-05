@@ -1061,7 +1061,7 @@
           <button type="button" data-blog-cat="Kitchen Exhaust" class="blog-cat-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-white text-slate-700 border border-blue-200 hover:border-brandblue-500 transition-colors">Kitchen Exhaust</button>
           <button type="button" data-blog-cat="Sizing Guide" class="blog-cat-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-white text-slate-700 border border-blue-200 hover:border-brandblue-500 transition-colors">Sizing Guide</button>
           <button type="button" data-blog-cat="Odour Control" class="blog-cat-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-white text-slate-700 border border-blue-200 hover:border-brandblue-500 transition-colors">Odour Control</button>
-          <button type="button" data-blog-cat="Maintenance" class="blog-cat-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-white text-slate-700 border border-blue-200 hover:border-brandblue-500 transition-colors">Maintenance</button>
+          
         </div>
         <div class="w-full sm:w-64">
           <input id="blogSearchInput" type="search" placeholder="Filter by keyword or topic..." class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-xs font-medium focus:outline-none focus:ring-2 focus:ring-brandgreen-500" />
@@ -2298,7 +2298,7 @@
         });
 
         if (list.length === 0) {
-          blogGrid.innerHTML = `<div class="col-span-full text-center py-10 bg-surface rounded-2xl border border-slate-200 text-sm text-slate-500">No articles match your filter. Add a new row in your Google Sheet or click <strong>Google Sheet Sync &amp; Post</strong>!</div>`;
+          blogGrid.innerHTML = `<div class="col-span-full text-center py-10 bg-surface rounded-2xl border border-slate-200 text-sm text-slate-500">No articles found matching your search.</div>`;
           return;
         }
 
