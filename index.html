@@ -1,0 +1,2724 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AIRoTAKE | Commercial &amp; Industrial Electrostatic Precipitators (ESP)</title>
+  <meta name="description" content="AIRoTAKE — Engineered Air Solutions. Commercial kitchen and industrial Electrostatic Precipitator (AESP Series, 3,000–42,500 CMH) with live ESP simulation, Smart ESP Energy Monitoring, performance curves, and interactive model selector." />
+  <!-- Google tag (gtag.js) - AIRoTAKE GA4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-4VJJPXP4TM"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-4VJJPXP4TM');
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "AIRoTAKE AESP Series Electrostatic Precipitator (Dry Scrubber for Commercial Kitchen)",
+  "brand": {
+    "@type": "Brand",
+    "name": "AIRoTAKE"
+  },
+  "description": "Commercial kitchen Electrostatic Precipitator (ESP) and dry scrubber delivering >=91% oil-fume and smoke capture with <100 Pa system resistance. Available in 3,000 to 42,500 CMH modular configurations.",
+  "image": "https://www.airotake.com/assets/esp_unit_front.jpg",
+  "url": "https://www.airotake.com/",
+  "category": "Commercial Kitchen Exhaust Filtration & Dry Scrubber",
+  "manufacturer": {
+    "@type": "Organization",
+    "name": "AIRoTAKE (Uniservice Solutions)",
+    "url": "https://www.airotake.com/",
+    "telephone": "+91-6302104702",
+    "email": "sales@airotake.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Plot No. 26, Sector-1, Bisrakh (Near Yatharth Hospital)",
+      "addressLocality": "Greater Noida",
+      "addressRegion": "Uttar Pradesh",
+      "postalCode": "203027",
+      "addressCountry": "IN"
+    }
+  }
+}
+</script>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <!-- Full Article Reader Modal -->
+  <div id="articleReaderModal" class="hidden fixed inset-0 z-50 bg-brandblue-950/75 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="readerTitle">
+    <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-200">
+      <div class="relative h-56 sm:h-64 bg-slate-100">
+        <img id="readerImg" src="./assets/esp_unit_front.jpg" alt="Article Cover" class="w-full h-full object-cover" />
+        <button id="closeReaderBtn" type="button" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-brandblue-950/80 text-white font-bold hover:bg-brandblue-900 transition-colors" aria-label="Close article">✕</button>
+      </div>
+      <div class="p-6 sm:p-8 space-y-4">
+        <div class="flex flex-wrap items-center gap-2 text-xs">
+          <span id="readerCat" class="px-2.5 py-0.5 rounded-full bg-brandgreen-100 text-brandgreen-700 font-bold"></span>
+          <span id="readerMeta" class="text-slate-500 font-medium"></span>
+        </div>
+        <h3 id="readerTitle" class="text-xl sm:text-2xl font-extrabold text-brandblue-950 leading-snug"></h3>
+        <div id="readerKeywords" class="flex flex-wrap gap-1.5"></div>
+        <div id="readerBody" class="text-sm sm:text-base text-slate-700 leading-relaxed space-y-3 whitespace-pre-line"></div>
+        <div class="pt-4 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3">
+          <a id="readerWaShare" href="https://wa.me/916302104702" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-brandgreen-600 hover:bg-brandgreen-500 text-white text-xs font-bold transition-colors">
+            Ask Team AIRoTAKE on WhatsApp
+          </a>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Owner PIN Lock Modal (Hidden from Public Visitors) -->
+  <div id="adminPinModal" class="hidden fixed inset-0 z-50 bg-brandblue-950/80 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="pinModalTitle">
+    <div class="bg-white rounded-2xl max-w-sm w-full p-6 shadow-2xl border border-slate-200 space-y-4">
+      <div class="flex items-center justify-between">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-wider text-brandgreen-600">Owner Access Only</span>
+          <h3 id="pinModalTitle" class="text-lg font-extrabold text-brandblue-900">Enter Admin PIN</h3>
+        </div>
+        <button id="closePinModalBtn" type="button" class="w-8 h-8 rounded-lg bg-slate-100 hover:bg-slate-200 text-brandblue-900 font-bold" aria-label="Close">✕</button>
+      </div>
+      <form id="adminPinForm" class="space-y-3" novalidate>
+        <input id="adminPinInput" type="password" inputmode="numeric" autocomplete="off" placeholder="Enter Owner PIN" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 text-center text-lg font-bold tracking-widest focus:outline-none focus:ring-2 focus:ring-brandgreen-500" />
+        <div id="pinErrorMsg" class="hidden text-xs font-semibold text-red-600 bg-red-50 border border-red-200 rounded-lg px-3 py-2 text-center">Incorrect PIN. Access denied.</div>
+        <button type="submit" class="w-full py-2.5 rounded-xl bg-brandblue-900 hover:bg-brandgreen-600 text-white text-sm font-bold transition-colors">
+          Unlock Admin Studio
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Google Sheet Live CMS & Weekly Article Studio Modal -->
+  <div id="blogAdminModal" class="hidden fixed inset-0 z-50 bg-brandblue-950/75 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="blogAdminTitle">
+    <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[92vh] overflow-y-auto shadow-2xl border border-slate-200 p-6 sm:p-7 space-y-5">
+      <div class="flex items-start justify-between gap-4 border-b border-slate-200 pb-4">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-wider text-brandgreen-600">Option 1 · Zero-Code Google Sheet CMS</span>
+          <h3 id="blogAdminTitle" class="text-xl font-extrabold text-brandblue-900">Connect Google Sheet &amp; Weekly Publisher</h3>
+        </div>
+        <button id="closeBlogAdminBtn" type="button" class="w-8 h-8 rounded-lg bg-slate-100 hover:bg-slate-200 text-brandblue-900 font-bold" aria-label="Close publisher">✕</button>
+      </div>
+
+      <!-- Modal Mode Tabs -->
+      <div class="inline-flex rounded-xl bg-surface p-1 border border-slate-200 w-full sm:w-auto">
+        <button id="tabSheetConnectBtn" type="button" class="flex-1 sm:flex-none px-4 py-2 rounded-lg text-xs font-bold bg-brandblue-900 text-white transition-colors">
+          1. Google Sheet Live Sync
+        </button>
+        <button id="tabQuickDraftBtn" type="button" class="flex-1 sm:flex-none px-4 py-2 rounded-lg text-xs font-bold text-slate-600 hover:text-brandblue-900 transition-colors">
+          2. Draft &amp; Copy Row for Sheet
+        </button>
+      </div>
+
+      <!-- TAB 1: GOOGLE SHEET LIVE SYNC -->
+      <div id="sheetConnectPanel" class="space-y-4">
+        <div class="p-4 rounded-xl bg-brandblue-100/60 border border-brandblue-500/30 text-xs text-brandblue-950 space-y-1.5">
+          <div class="font-extrabold text-brandblue-900">One-Time Setup (No GitHub / Vercel Needed Every Week):</div>
+          <p><strong>Step 1:</strong> Click <strong>Download Sheet Template (.CSV)</strong> below and import it into Google Sheets.</p>
+          <p><strong>Step 2:</strong> In Google Sheets, click <strong>File → Share → Publish to web → Comma-separated values (.csv) → Publish</strong> and copy the link.</p>
+          <p><strong>Step 3:</strong> Paste that link below once. Every week, just add a new row in your Google Sheet and it appears live automatically!</p>
+        </div>
+
+        <div>
+          <label for="sheetCsvUrlInput" class="block text-xs font-bold text-slate-700 mb-1">Published Google Sheet CSV URL</label>
+          <div class="flex flex-col sm:flex-row gap-2">
+            <input id="sheetCsvUrlInput" type="url" placeholder="https://docs.google.com/spreadsheets/d/e/.../pub?output=csv" class="flex-1 px-3.5 py-2.5 rounded-xl border border-slate-300 text-xs font-mono focus:outline-none focus:ring-2 focus:ring-brandgreen-500" />
+            <button id="syncSheetNowBtn" type="button" class="px-4 py-2.5 rounded-xl bg-brandgreen-600 hover:bg-brandgreen-500 text-white text-xs font-bold shadow transition-colors shrink-0">
+              Sync Live Now
+            </button>
+          </div>
+          <div id="sheetSyncStatus" class="hidden mt-2 text-xs font-semibold px-3 py-2 rounded-lg"></div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 border-t border-slate-200">
+          <button id="modalDownloadTplBtn" type="button" class="px-4 py-2.5 rounded-xl bg-brandblue-900 hover:bg-brandblue-800 text-white text-xs font-bold transition-colors">
+            ⬇ Download Google Sheet Template (.CSV)
+          </button>
+          <label class="px-4 py-2.5 rounded-xl bg-surface hover:bg-brandblue-100 border border-slate-300 text-brandblue-900 text-xs font-bold text-center cursor-pointer transition-colors">
+            📂 Test Local CSV File
+            <input id="csvFileUploadInput" type="file" accept=".csv,text/csv" class="hidden" />
+          </label>
+        </div>
+
+                <div class="p-3.5 rounded-xl bg-surface border border-slate-200 space-y-2">
+          <div class="text-xs font-bold text-brandblue-900">Enquiry Form → Google Sheet Webhook URL (Apps Script)</div>
+          <div class="flex gap-2">
+            <input id="enquiryWebhookInput" type="url" placeholder="https://script.google.com/macros/s/.../exec" class="flex-1 px-3 py-2 rounded-lg border border-slate-300 text-xs font-mono focus:outline-none focus:ring-2 focus:ring-brandgreen-500" />
+            <button id="saveEnquiryWebhookBtn" type="button" class="px-3.5 py-2 rounded-lg bg-brandgreen-600 hover:bg-brandgreen-500 text-white text-xs font-bold transition-colors">Save URL</button>
+          </div>
+          <div id="webhookSavedMsg" class="hidden text-[11px] font-semibold text-brandgreen-700">Enquiry Google Sheet webhook saved!</div>
+        </div>
+
+        <div class="p-3.5 rounded-xl bg-surface border border-slate-200 space-y-2">
+          <div class="text-xs font-bold text-brandblue-900">Change Owner PIN (Stored in Your Browser)</div>
+          <div class="flex gap-2">
+            <input id="newPinInput" type="password" inputmode="numeric" placeholder="New 4–8 digit PIN" class="flex-1 px-3 py-2 rounded-lg border border-slate-300 text-xs focus:outline-none focus:ring-2 focus:ring-brandgreen-500" />
+            <button id="saveNewPinBtn" type="button" class="px-3.5 py-2 rounded-lg bg-brandblue-900 hover:bg-brandgreen-600 text-white text-xs font-bold transition-colors">Update PIN</button>
+          </div>
+          <div id="pinSavedMsg" class="hidden text-[11px] font-semibold text-brandgreen-700">Owner PIN updated!</div>
+        </div>
+
+        <div class="text-[11px] text-slate-500 bg-surface p-3 rounded-xl border border-slate-200">
+          <strong>Required Columns in Google Sheet:</strong>
+          <code class="block mt-1 text-brandblue-900 font-mono">Date | Title | Category | Keywords | ReadTime | ImageURL | Excerpt | Content | Status</code><span class="block mt-1.5 text-slate-600"><strong>ImageURL Column (Col F):</strong> Paste any public image URL, a Google Drive share link, or type <code>kitchen</code> / <code>front</code> / <code>smart</code> / <code>door</code> (leave blank to auto-rotate).</span>
+        </div>
+      </div>
+
+      <!-- TAB 2: DRAFT & COPY ROW FOR GOOGLE SHEET -->
+      <div id="quickDraftPanel" class="hidden space-y-4">
+        <div>
+          <div class="text-xs font-bold text-slate-700 mb-2">1-Click Weekly Article Templates:</div>
+          <div class="flex flex-wrap gap-2">
+            <button type="button" data-tpl="guide" class="blog-tpl-btn px-3 py-1.5 rounded-lg bg-brandblue-100 hover:bg-brandblue-900 hover:text-white text-brandblue-900 text-xs font-bold transition-colors">Technical Guide</button>
+            <button type="button" data-tpl="case" class="blog-tpl-btn px-3 py-1.5 rounded-lg bg-brandgreen-100 hover:bg-brandgreen-600 hover:text-white text-brandgreen-700 text-xs font-bold transition-colors">Installation Case Study</button>
+            <button type="button" data-tpl="maint" class="blog-tpl-btn px-3 py-1.5 rounded-lg bg-slate-100 hover:bg-brandblue-900 hover:text-white text-slate-700 text-xs font-bold transition-colors">Maintenance Checklist</button>
+          </div>
+        </div>
+
+        <form id="blogPublishForm" class="space-y-3.5" novalidate>
+          <div>
+            <label for="bTitle" class="block text-xs font-bold text-slate-700 mb-1">Article Headline *</label>
+            <input id="bTitle" type="text" required placeholder="e.g. Commercial Kitchen ESP Sizing Guide in CMH" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brandgreen-500" />
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label for="bKeywords" class="block text-xs font-bold text-slate-700 mb-1">Target Keywords / Topics (Comma-separated)</label>
+              <input id="bKeywords" type="text" placeholder="e.g. Kitchen ESP, CMH Sizing, Smoke Control, FSSAI" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brandgreen-500" />
+            </div>
+            <div>
+              <label for="bCategory" class="block text-xs font-bold text-slate-700 mb-1">Topic Category</label>
+              <select id="bCategory" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-brandgreen-500">
+                <option value="Kitchen Exhaust">Kitchen Exhaust</option>
+                <option value="Sizing Guide">Sizing Guide</option>
+                <option value="Odour Control">Odour Control</option>
+                <option value="Maintenance">Maintenance</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label for="bReadTime" class="block text-xs font-bold text-slate-700 mb-1">Read Time</label>
+              <input id="bReadTime" type="text" value="4 min read" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brandgreen-500" />
+            </div>
+            <div>
+              <label for="bImagePreset" class="block text-xs font-bold text-slate-700 mb-1">Cover Photo Preset</label>
+              <select id="bImagePreset" class="w-full px-3 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-brandgreen-500">
+                <option value="front">AIRoTAKE ESP Front Unit</option>
+                <option value="kitchen">Commercial Kitchen Duct Install</option>
+                <option value="door">Open-Door Washable Chamber</option>
+                <option value="smart">Smart ESP Energy Monitor</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label for="bImageUpload" class="block text-xs font-bold text-slate-700 mb-1">Or Upload Your Own Photo (Optional)</label>
+            <input id="bImageUpload" type="file" accept="image/*" class="w-full text-xs text-slate-600 file:mr-3 file:py-2 file:px-3 file:rounded-lg file:border-0 file:text-xs file:font-bold file:bg-brandblue-100 file:text-brandblue-900 hover:file:bg-brandblue-900 hover:file:text-white" />
+          </div>
+
+          <div>
+            <label for="bExcerpt" class="block text-xs font-bold text-slate-700 mb-1">Short Summary (SEO Meta Description) *</label>
+            <input id="bExcerpt" type="text" required placeholder="1–2 sentence overview for readers and Google SEO..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brandgreen-500" />
+          </div>
+
+          <div>
+            <div class="flex items-center justify-between mb-1">
+              <label for="bContent" class="text-xs font-bold text-slate-700">Full Article Content *</label>
+              <span id="liveWordCount" class="text-[11px] font-bold text-brandblue-700">0 words</span>
+            </div>
+            <textarea id="bContent" rows="5" required placeholder="Write or paste your weekly article here..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brandgreen-500"></textarea>
+          </div>
+
+          <div id="blogFormError" class="hidden text-xs font-semibold text-red-600 bg-red-50 border border-red-200 rounded-lg px-3 py-2"></div>
+          <div id="copyRowFeedback" class="hidden text-xs font-semibold text-brandgreen-700 bg-brandgreen-100 border border-brandgreen-400/40 rounded-lg px-3 py-2"></div>
+
+          <div class="flex flex-wrap items-center gap-2.5 pt-2 border-t border-slate-200">
+            <button type="submit" class="px-5 py-2.5 rounded-xl bg-brandgreen-600 hover:bg-brandgreen-500 text-white text-xs sm:text-sm font-bold shadow-md transition-colors">
+              Publish to Preview
+            </button>
+            <button id="copySheetRowBtn" type="button" class="px-4 py-2.5 rounded-xl bg-brandblue-900 hover:bg-brandblue-800 text-white text-xs sm:text-sm font-bold transition-colors">
+              📋 Copy Row for Google Sheet
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Download Toast Notification -->
+  <div id="catalogueToast" class="hidden fixed bottom-5 right-5 z-50 px-4 py-3 rounded-xl bg-brandblue-950 text-white text-xs sm:text-sm font-bold shadow-2xl border border-brandgreen-400/50 flex items-center gap-2.5">
+    <span class="w-2.5 h-2.5 rounded-full bg-brandgreen-400"></span>
+    <span>Downloading AIRoTAKE ESP Catalogue 2.0 (PDF)...</span>
+  </div>
+
+  <!-- Official Catalogue PDF Download Modal -->
+  <div id="catalogueModal" class="hidden fixed inset-0 z-50 bg-brandblue-950/75 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="catModalTitle">
+    <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-2xl border border-slate-200 space-y-4">
+      <div class="flex items-start justify-between gap-3">
+        <div>
+          <span class="text-[11px] font-bold uppercase tracking-wider text-brandgreen-600">Official 8-Page Brochure</span>
+          <h3 id="catModalTitle" class="text-xl font-extrabold text-brandblue-900">AIRoTAKE ESP Catalogue 2.0</h3>
+        </div>
+        <button id="closeCatModalBtn" type="button" class="w-8 h-8 rounded-lg bg-slate-100 hover:bg-slate-200 text-brandblue-900 font-bold" aria-label="Close">✕</button>
+      </div>
+      <div class="rounded-xl overflow-hidden border border-slate-200 bg-surface">
+        <img src="./assets/esp_unit_front.jpg" alt="AIRoTAKE ESP Catalogue 2.0 Preview" class="w-full h-40 object-cover" />
+      </div>
+      <p class="text-xs text-slate-600 leading-relaxed">
+        Includes full AESP 35–420 specifications, warranty &amp; service commitments, Smart ESP Energy Monitoring, and Efficiency &amp; Pressure Drop curves.
+      </p>
+      <div class="flex flex-wrap gap-2.5 pt-1">
+        <button id="printCatalogueBtn" type="button" class="hidden flex-1 text-center px-4 py-2.5 rounded-xl bg-brandgreen-600 hover:bg-brandgreen-500 text-white text-xs sm:text-sm font-bold transition-colors">
+          🖨 Save / Print Brochure
+        </button>
+        <a href="https://wa.me/916302104702?text=Hello%20Team%20AIRoTAKE%2C%20please%20share%20the%20AIRoTAKE%20ESP%20Catalogue%202.0%20PDF." target="_blank" rel="noopener noreferrer" class="flex-1 text-center px-4 py-2.5 rounded-xl bg-brandblue-900 hover:bg-brandblue-800 text-white text-xs sm:text-sm font-bold transition-colors">
+          Get on WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brandblue: {
+              950: '#051C42',
+              900: '#0B3D91',
+              800: '#0F4DB5',
+              700: '#0066CC',
+              500: '#0088E8',
+              100: '#E8F3FF',
+            },
+            brandgreen: {
+              700: '#1F7A1F',
+              600: '#2EAA2E',
+              500: '#4BB543',
+              400: '#70C12C',
+              100: '#EAF9EA',
+            },
+            surface: '#DCEBFA',
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background-color: #DCEBFA;
+      color: #051C42;
+      overflow-x: hidden;
+    }
+
+    input[type="range"].airo-slider {
+      -webkit-appearance: none;
+      appearance: none;
+      height: 8px;
+      border-radius: 9999px;
+      background: #CBD5E1;
+      outline: none;
+    }
+    input[type="range"].airo-slider::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: #2EAA2E;
+      border: 3px solid #FFFFFF;
+      box-shadow: 0 2px 8px rgba(11, 61, 145, 0.35);
+      cursor: pointer;
+      transition: transform 0.15s ease, background-color 0.15s ease;
+    }
+    input[type="range"].airo-slider::-webkit-slider-thumb:hover {
+      transform: scale(1.12);
+      background: #0B3D91;
+    }
+    input[type="range"].airo-slider::-moz-range-thumb {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: #2EAA2E;
+      border: 3px solid #FFFFFF;
+      box-shadow: 0 2px 8px rgba(11, 61, 145, 0.35);
+      cursor: pointer;
+    }
+
+    .hero-airo-bg {
+      background: radial-gradient(circle at 82% 18%, rgba(0, 136, 232, 0.28) 0%, transparent 48%),
+                  radial-gradient(circle at 12% 88%, rgba(75, 181, 67, 0.18) 0%, transparent 44%),
+                  linear-gradient(135deg, #0D356B 0%, #154B8F 52%, #0B2C59 100%);
+    }
+
+    @keyframes softPulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.6; transform: scale(1.15); }
+    }
+    .led-pulse {
+      animation: softPulse 1.8s infinite ease-in-out;
+    }
+
+    @keyframes dashFlow {
+      to { stroke-dashoffset: -40; }
+    }
+    .flow-dash {
+      stroke-dasharray: 8 8;
+      animation: dashFlow 1.2s linear infinite;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-brandgreen-400 selection:text-white">
+
+  <!-- Main Sticky Navbar -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
+    <div class="w-full max-w-[1680px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14">
+      <div class="flex items-center justify-between h-20">
+        <!-- Official High-Resolution AIRoTAKE Logo from Catalogue -->
+        <a href="#top" class="flex items-center shrink-0 py-1">
+          <img src="./assets/airotake_logo.png" alt="AIRoTAKE Engineered Air Solutions Logo" class="h-14 sm:h-16 w-auto object-contain max-w-full" />
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden lg:flex items-center gap-5 text-sm font-semibold text-brandblue-950" aria-label="Main navigation">
+          <a href="#simulation" class="hover:text-brandgreen-600 transition-colors">Live Simulation</a>
+          <a href="#selector" class="hover:text-brandgreen-600 transition-colors">Model Selector</a>
+          <a href="#models" class="hover:text-brandgreen-600 transition-colors">AESP Range</a>
+          <a href="#smart-esp" class="hover:text-brandgreen-600 transition-colors">Smart ESP</a>
+          <a href="#performance" class="hover:text-brandgreen-600 transition-colors">Performance</a>
+          <a href="#how-it-works" class="hover:text-brandgreen-600 transition-colors">Technology</a>
+          <a href="#applications" class="hover:text-brandgreen-600 transition-colors">Applications</a>
+          <a href="#insights" class="hover:text-brandgreen-600 transition-colors">Insights</a>
+          <a href="#contact" class="hover:text-brandgreen-600 transition-colors">Contact Us</a>
+        </nav>
+
+        <!-- Actions -->
+        <div class="flex items-center gap-2.5">
+          <button type="button" class="download-catalogue-btn hidden md:inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg border border-brandblue-900/25 bg-brandblue-100/60 hover:bg-brandgreen-600 hover:text-white hover:border-brandgreen-600 text-brandblue-900 text-xs font-bold transition-all">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2M7 10l5 5m0 0l5-5m-5 5V4"/></svg>
+            <span>Catalogue</span>
+          </button>
+          <a href="#contact" class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-gradient-to-r from-brandblue-900 to-brandblue-500 text-white text-sm font-bold hover:from-brandgreen-600 hover:to-brandgreen-500 transition-all shadow-sm">
+            <span>Request Quote</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+          </a>
+          <button id="mobileMenuBtn" type="button" class="lg:hidden p-2 rounded-lg text-brandblue-900 hover:bg-slate-100 focus:outline-none focus:ring-2 focus:ring-brandgreen-500" aria-label="Toggle navigation menu" aria-expanded="false">
+            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 py-3 space-y-1 shadow-lg">
+      <a href="#simulation" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:bg-brandblue-100">Live Simulation</a>
+      <a href="#selector" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:bg-brandblue-100">Model Selector</a>
+      <a href="#models" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:bg-brandblue-100">AESP Range</a>
+      <a href="#smart-esp" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:bg-brandblue-100">Smart ESP</a>
+      <a href="#performance" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:bg-brandblue-100">Performance</a>
+      <a href="#how-it-works" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:bg-brandblue-100">Technology</a>
+      <a href="#applications" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:bg-brandblue-100">Applications</a>
+      <a href="#insights" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:bg-brandblue-100">Insights / Blog</a>
+      <a href="#contact" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:bg-brandblue-100">Contact Us</a>
+      <a href="#faq" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-semibold text-slate-700 hover:bg-brandblue-100">FAQ</a>
+      <button type="button" class="download-catalogue-btn w-full px-3 py-2.5 mt-2 text-center rounded-lg bg-brandgreen-600 text-white text-sm font-bold">⬇ Download Catalogue (PDF)</button>
+      <a href="#contact" class="mobile-nav-link block px-3 py-2.5 mt-2 text-center rounded-lg bg-brandblue-900 text-white text-sm font-bold">Request Quote</a>
+    </div>
+  </header>
+
+  <!-- Hero Section: Original AIRoTAKE Bright Airflow-Wave Aesthetic -->
+  <section id="top" class="relative hero-airo-bg text-white overflow-hidden border-b border-white/10">
+    <!-- Sweeping Brand Wave Accent -->
+    <svg class="absolute bottom-0 left-0 w-full h-24 sm:h-32 pointer-events-none opacity-90" viewBox="0 0 1440 160" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,120 C320,170 620,40 1020,95 C1240,125 1360,80 1440,60 L1440,160 L0,160 Z" fill="rgba(255, 255, 255, 0.05)"/>
+      <path d="M0,140 C380,95 760,165 1180,105 C1310,86 1390,105 1440,115 L1440,160 L0,160 Z" fill="rgba(112, 193, 44, 0.12)"/>
+    </svg>
+    <div class="w-full max-w-[1680px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14 py-12 lg:py-16 relative z-10">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-10 items-center">
+
+        <!-- Left Copy -->
+        <div class="md:col-span-5 space-y-5">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-brandgreen-400/40 text-brandgreen-400 text-xs font-bold tracking-wide uppercase backdrop-blur-sm">
+            <span class="w-2 h-2 rounded-full bg-brandgreen-400 led-pulse"></span>
+            Cleaner Air · Healthier Spaces · AESP Series
+          </div>
+
+          <h1 class="text-4xl sm:text-5xl xl:text-[48px] font-extrabold tracking-tight leading-[1.08] text-white !mt-3">
+            Electrostatic Precipitators (ESP)
+          </h1>
+
+          <div class="text-xl sm:text-2xl xl:text-[26px] font-extrabold tracking-tight leading-snug text-sky-100 !mt-2">
+            Clean Kitchen Exhaust Air<br />
+            <span class="text-brandgreen-400">Engineered Air Solutions</span>
+          </div>
+
+          <p class="text-sky-100/90 text-base sm:text-lg leading-relaxed">
+            Built for Indian commercial kitchens, hotels, and food processing plants—AIRoTAKE Electrostatic Precipitators deliver <strong class="text-white">≥91% oil-fume &amp; particulate capture</strong> with <strong class="text-white">&lt;100 Pa</strong> low airflow resistance.
+          </p>
+
+          <div class="flex flex-wrap gap-3 pt-1">
+            <a href="#selector" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-brandgreen-600 hover:bg-brandgreen-500 text-white font-bold text-sm shadow-lg shadow-brandgreen-600/30 transition-all">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+              Calculate Your AESP Size
+            </a>
+            <a href="#product-gallery" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-white/10 hover:bg-white/20 border border-white/25 text-white font-bold text-sm transition-all">
+              Explore Real Units
+            </a>
+          </div>
+
+          <!-- Key KPI Metrics (Glassmorphic Cards on Medium Dark Blue) -->
+          <div class="grid grid-cols-2 gap-3 pt-4 border-t border-white/15">
+            <div class="bg-white/10 backdrop-blur-sm rounded-xl p-3.5 border border-white/15">
+              <div class="text-xs font-medium text-sky-200">Filtration Efficiency</div>
+              <div class="text-base font-extrabold text-brandgreen-400 mt-0.5">≥91% Capture</div>
+            </div>
+            <div class="bg-white/10 backdrop-blur-sm rounded-xl p-3.5 border border-white/15">
+              <div class="text-xs font-medium text-sky-200">System Resistance</div>
+              <div class="text-base font-extrabold text-white mt-0.5">&lt;100 Pa Low Drop</div>
+            </div>
+            <div class="bg-white/10 backdrop-blur-sm rounded-xl p-3.5 border border-white/15">
+              <div class="text-xs font-medium text-sky-200">Airflow Capacity</div>
+              <div class="text-base font-extrabold text-white mt-0.5">3,000 – 42,500 CMH</div>
+            </div>
+            <div class="bg-white/10 backdrop-blur-sm rounded-xl p-3.5 border border-white/15">
+              <div class="text-xs font-medium text-sky-200">Electrical Supply</div>
+              <div class="text-base font-extrabold text-white mt-0.5">220/240V · 50Hz · 1ph</div>
+            </div>
+          </div>
+        </div>
+
+        <div id="simulation" class="md:col-span-7 scroll-mt-24">
+          <div class="w-full flex flex-col bg-brandblue-950 border border-white/20 rounded-2xl shadow-2xl overflow-hidden">
+            <!-- Clean Top Bar -->
+            <div class="px-4 sm:px-5 py-2.5 bg-white/5 border-b border-white/10 flex flex-wrap items-center justify-between gap-2 shrink-0">
+              <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-brandgreen-600 text-white text-xs font-bold shadow">
+                <span>▶ 3D ESP Working Video</span>
+              </div>
+
+              <div class="flex items-center gap-2">
+                <button id="videoPlayPauseBtn" type="button" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 border border-white/15 text-xs font-bold text-white transition-colors">
+                  ⏸ Pause
+                </button>
+                <button id="videoMuteBtn" type="button" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 border border-white/15 text-xs font-bold text-sky-200 hover:text-white transition-colors">
+                  🔇 Unmute
+                </button>
+                <button id="videoFullscreenBtn" type="button" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 border border-white/15 text-xs font-bold text-sky-200 hover:text-white transition-colors">
+                  ⛶ Fullscreen
+                </button>
+              </div>
+            </div>
+
+            <!-- High-Resolution Full-Area Video Viewport -->
+            <div id="videoModePanel" class="relative w-full flex-1 aspect-video lg:aspect-auto lg:min-h-[480px] xl:min-h-[560px] bg-black overflow-hidden">
+              <video id="heroEspVideo" src="./assets/airotake_esp_demo.mp4" poster="./assets/esp_video_poster.jpg" autoplay loop muted playsinline class="w-full h-full object-cover bg-black"></video>
+              <div class="absolute bottom-2.5 left-2.5 right-2.5 z-20 flex items-center justify-between gap-2 pointer-events-none">
+                <span id="videoPhaseBadge" class="px-2.5 py-1 rounded-lg bg-brandblue-950/85 backdrop-blur-sm border border-white/15 text-[10px] sm:text-[11px] font-semibold text-white">
+                  SWITCH OFF → SWITCH ON: Live AIRoTAKE ESP Demo
+                </span>
+
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- What AIRoTAKE Offers to Customers (Catalogue Page 2) -->
+  <section class="bg-[#DCEBFA] border-b border-blue-200/80 py-8">
+    <div class="w-full max-w-[1680px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14">
+      <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+        <div>
+          <span class="block text-lg sm:text-xl xl:text-2xl font-extrabold tracking-tight text-brandgreen-500">Your Clean Air · Our Commitment</span>
+          <h2 class="text-lg sm:text-xl font-extrabold text-brandblue-900">What AIRoTAKE Offers to Customers</h2>
+        </div>
+        <div class="flex flex-wrap gap-2 text-[11px] font-bold">
+          <span class="px-3 py-1 rounded-full bg-brandgreen-100 text-brandgreen-700 border border-brandgreen-400/40">FSSAI Compliant</span>
+          <span class="px-3 py-1 rounded-full bg-brandblue-100 text-brandblue-900 border border-brandblue-500/30">CBC Guidelines</span>
+          <span class="px-3 py-1 rounded-full bg-brandgreen-100 text-brandgreen-700 border border-brandgreen-400/40">Kitchen Emission Control</span>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3.5">
+        <div class="p-4 rounded-xl bg-white border border-blue-200/90 shadow-sm hover:border-brandblue-500 transition-colors">
+          <div class="text-xs font-extrabold text-brandblue-900 uppercase">1.5 Years Warranty</div>
+          <p class="text-xs text-slate-600 mt-1">Peace of mind with reliable commercial performance.</p>
+        </div>
+        <div class="p-4 rounded-xl bg-white border border-blue-200/90 shadow-sm hover:border-brandgreen-500 transition-colors">
+          <div class="text-xs font-extrabold text-brandgreen-700 uppercase">6 Months Electrical Guarantee</div>
+          <p class="text-xs text-slate-600 mt-1">Free replacement guarantee for electrical components.</p>
+        </div>
+        <div class="p-4 rounded-xl bg-white border border-blue-200/90 shadow-sm hover:border-brandblue-500 transition-colors">
+          <div class="text-xs font-extrabold text-brandblue-900 uppercase">Quick Service Offering</div>
+          <p class="text-xs text-slate-600 mt-1">1 week for NCR region · 2 weeks for all other India regions.</p>
+        </div>
+        <div class="p-4 rounded-xl bg-white border border-blue-200/90 shadow-sm hover:border-brandgreen-500 transition-colors">
+          <div class="text-xs font-extrabold text-brandgreen-700 uppercase">02 Weeks Lead Time</div>
+          <p class="text-xs text-slate-600 mt-1">Fast assembly and dispatch from our Greater Noida unit.</p>
+        </div>
+        <div class="p-4 rounded-xl bg-white border border-blue-200/90 shadow-sm hover:border-brandblue-500 transition-colors col-span-2 sm:col-span-1">
+          <div class="text-xs font-extrabold text-brandblue-900 uppercase">1 Cleaning Service Free</div>
+          <p class="text-xs text-slate-600 mt-1">Complimentary cell cleaning service within warranty period.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Official Product Showcase Gallery (Real Photos from Catalogue) -->
+  <section id="product-gallery" class="py-14 lg:py-18 bg-[#E6F1FC] scroll-mt-20">
+    <div class="w-full max-w-[1680px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+        <div>
+          <span class="block text-lg sm:text-xl xl:text-2xl font-extrabold tracking-tight text-brandgreen-500">AIRoTAKE Hardware Showcase</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-brandblue-900 mt-1">Built for Rigid Durability &amp; Easy Servicing</h2>
+        </div>
+        <p class="text-sm text-slate-600 max-w-md">
+          Real AIRoTAKE ESP enclosures with digital voltage monitoring, key-locked service access, slide-out washable collector cells, and inline kitchen duct integration.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col">
+          <div class="aspect-[4/3] bg-slate-100 overflow-hidden">
+            <img src="./assets/esp_unit_front.jpg" alt="AIRoTAKE ESP Air Purification Unit Front View" class="w-full h-full object-cover" />
+          </div>
+          <div class="p-5 flex-1 flex flex-col">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-brandblue-700">Front Control &amp; Collector View</span>
+            <h3 class="text-base font-extrabold text-brandblue-950 mt-1">Digital Status &amp; Rigid Enclosure</h3>
+            <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">
+              Equipped with live voltage readout, POWER / ION / COLL / FAULT status LEDs, key-locked safety door, and heavy-duty electrostatic collector cells.
+            </p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col">
+          <div class="aspect-[4/3] bg-slate-100 overflow-hidden">
+            <img src="./assets/esp_open_door.jpg" alt="AIRoTAKE ESP Open Door Interior Collector Chamber" class="w-full h-full object-cover" />
+          </div>
+          <div class="p-5 flex-1 flex flex-col">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-brandgreen-600">Serviceable Architecture</span>
+            <h3 class="text-base font-extrabold text-brandblue-950 mt-1">Quick-Access Washable Chamber</h3>
+            <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">
+              Front-hinged door with safety interlock lets technicians slide out ionizer and collector cells for routine washing with minimal downtime.
+            </p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition-shadow flex flex-col">
+          <div class="aspect-[4/3] bg-slate-100 overflow-hidden">
+            <img src="./assets/kitchen_install.jpg" alt="AIRoTAKE ESP Inline Commercial Kitchen Installation" class="w-full h-full object-cover" />
+          </div>
+          <div class="p-5 flex-1 flex flex-col">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-brandblue-700">Site Integration</span>
+            <h3 class="text-base font-extrabold text-brandblue-950 mt-1">Compact Inline Duct Mounting</h3>
+            <p class="text-xs text-slate-600 mt-1.5 leading-relaxed">
+              Compact footprint integrates smoothly into commercial kitchen exhaust ducts above cooking lines without restricting ceiling space.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Model Selection Tool -->
+  <section id="selector" class="py-16 lg:py-20 bg-[#DCEBFA] border-y border-blue-200/80 scroll-mt-20">
+    <div class="w-full max-w-[1680px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14">
+      <div class="max-w-2xl mb-10">
+        <span class="block text-lg sm:text-xl xl:text-2xl font-extrabold tracking-tight text-brandgreen-500">Interactive Sizing Calculator</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-brandblue-900 mt-1.5">AESP Capacity &amp; Sizing Studio</h2>
+        <p class="text-slate-600 mt-2 text-sm sm:text-base">
+          Enter your exhaust airflow in CMH (m³/h) or CFM. Above 42,500 CMH, the selector automatically computes modular parallel AESP units.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <!-- Left Input Controls -->
+        <div class="lg:col-span-5 bg-white rounded-2xl border border-blue-200/90 shadow-sm p-6 space-y-5">
+          <div>
+            <div class="flex items-center justify-between mb-2">
+              <label for="airflowInput" class="text-sm font-bold text-brandblue-950">Required Air Volume</label>
+              <div class="inline-flex rounded-lg bg-white p-0.5 border border-slate-200">
+                <button id="unitCmhBtn" type="button" class="px-3 py-1 rounded-md text-xs font-bold bg-brandblue-900 text-white transition-colors">CMH (m³/h)</button>
+                <button id="unitCfmBtn" type="button" class="px-3 py-1 rounded-md text-xs font-bold text-slate-600 hover:text-brandblue-900 transition-colors">CFM</button>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-3">
+              <input id="airflowInput" type="number" min="1500" max="120000" step="250" value="10000" class="w-full px-4 py-3 rounded-xl border border-slate-300 bg-white text-xl font-extrabold text-brandblue-950 focus:outline-none focus:ring-2 focus:ring-brandgreen-500 focus:border-brandgreen-500" />
+              <span id="unitSuffix" class="text-sm font-bold text-slate-500 shrink-0 w-12">CMH</span>
+            </div>
+
+            <div class="mt-4">
+              <input id="airflowSlider" type="range" min="2000" max="85000" step="500" value="10000" class="w-full airo-slider" aria-label="Airflow volume slider" />
+              <div class="flex justify-between text-[11px] font-medium text-slate-500 mt-1.5">
+                <span id="sliderMinLabel">2,000 CMH</span>
+                <span id="sliderMidLabel">42,500 CMH (Max Single)</span>
+                <span id="sliderMaxLabel">85,000 CMH</span>
+              </div>
+            </div>
+
+            <div class="mt-2 flex items-center justify-between text-xs bg-white px-3 py-2 rounded-lg border border-slate-200">
+              <span class="text-slate-500">Equivalent Airflow:</span>
+              <span id="convertedAirflow" class="font-bold text-brandblue-700">5,886 CFM</span>
+            </div>
+          </div>
+
+          <div>
+            <label for="appSelect" class="block text-sm font-bold text-brandblue-950 mb-2">Application Type</label>
+            <select id="appSelect" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm font-medium text-brandblue-950 bg-white focus:outline-none focus:ring-2 focus:ring-brandgreen-500">
+              <option value="Commercial Kitchen / Restaurant">Commercial Kitchen / Restaurant</option>
+              <option value="Hotel / Central Kitchen">Hotel / Central Kitchen</option>
+              <option value="Cloud Kitchen / Food Court">Cloud Kitchen / Food Court</option>
+              <option value="Food Processing / Baking Workshop">Food Processing / Baking Workshop</option>
+              <option value="Industrial Oil Mist / CNC">Industrial Oil Mist / CNC Workshop</option>
+              <option value="HVAC / AHU Exhaust">HVAC / AHU Exhaust System</option>
+            </select>
+          </div>
+
+          <div>
+            <div class="text-sm font-bold text-brandblue-950 mb-2">Optional Filtration Modules</div>
+            <div class="grid grid-cols-1 gap-2">
+              <button type="button" data-odour="standard" class="odour-btn text-left px-3.5 py-2.5 rounded-xl border-2 border-brandgreen-600 bg-brandgreen-100/70 transition-all">
+                <div class="text-xs font-bold text-brandblue-950">Standard ESP Stage</div>
+                <div class="text-[11px] text-slate-600">High-efficiency oil fumes, smoke &amp; particulate capture (≥91%)</div>
+              </button>
+              <button type="button" data-odour="carbon" class="odour-btn text-left px-3.5 py-2.5 rounded-xl border border-slate-200 bg-white hover:border-brandblue-500 transition-all">
+                <div class="text-xs font-bold text-brandblue-950">ESP + Activated Carbon / Ceramic Stage</div>
+                <div class="text-[11px] text-slate-600">Adsorbs cooking odours and volatile gases downstream</div>
+              </button>
+              <button type="button" data-odour="uv" class="odour-btn text-left px-3.5 py-2.5 rounded-xl border border-slate-200 bg-white hover:border-brandblue-500 transition-all">
+                <div class="text-xs font-bold text-brandblue-950">ESP + UV Odour Control Module</div>
+                <div class="text-[11px] text-slate-600">Ideal for heavy tandoor, spice, or high-density food courts</div>
+              </button>
+            </div>
+          </div>
+
+          <!-- Optional Smart ESP Accessory Checkbox -->
+          <label class="flex items-start gap-3 p-3.5 rounded-xl bg-white border border-brandblue-500/30 cursor-pointer hover:border-brandblue-700 transition-colors">
+            <input id="smartAccessoryCheck" type="checkbox" class="mt-0.5 w-4 h-4 accent-brandgreen-600 rounded" />
+            <div>
+              <div class="text-xs font-bold text-brandblue-900">Add Smart ESP Energy Monitor (Optional Accessory)</div>
+              <div class="text-[11px] text-slate-500">Real-time Voltage, Current, Power, kWh &amp; WiFi Smart Life App tracking</div>
+            </div>
+          </label>
+        </div>
+
+        <!-- Right Recommendation Output -->
+        <div class="lg:col-span-7 bg-gradient-to-br from-brandblue-950 via-brandblue-900 to-brandblue-800 text-white rounded-2xl shadow-xl overflow-hidden border border-brandblue-700">
+          <div class="p-6 sm:p-8 space-y-6">
+            <div class="flex flex-wrap items-start justify-between gap-4">
+              <div>
+                <div class="block text-lg sm:text-xl xl:text-2xl font-extrabold tracking-tight text-brandgreen-400">Recommended AIRoTAKE Configuration</div>
+                <div id="recModelTitle" class="text-3xl sm:text-4xl font-extrabold mt-1">1 × AESP 105</div>
+                <p id="recReason" class="text-sm text-sky-100 mt-1.5">
+                  Your 10,000 CMH sits inside the rated range of 10,000–10,500 CMH.
+                </p>
+              </div>
+              <span id="recTierBadge" class="px-4 py-1.5 rounded-full bg-brandgreen-500/20 border border-brandgreen-400/60 text-brandgreen-400 text-base sm:text-lg font-extrabold tracking-tight">
+                Single-Tier (680 mm H)
+              </span>
+            </div>
+
+            <!-- Spec Grid -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+              <div class="bg-white/10 rounded-xl p-3.5 border border-white/15">
+                <div class="text-[11px] text-sky-200">Rated Range / Unit</div>
+                <div id="recRange" class="text-sm font-bold text-white mt-1">10,000–10,500 CMH</div>
+              </div>
+              <div class="bg-white/10 rounded-xl p-3.5 border border-white/15">
+                <div class="text-[11px] text-sky-200">Dimensions (L×W×H)</div>
+                <div id="recDims" class="text-sm font-bold text-white mt-1">1760 × 550 × 680 mm</div>
+              </div>
+              <div class="bg-white/10 rounded-xl p-3.5 border border-white/15">
+                <div class="text-[11px] text-sky-200">Electrical Supply</div>
+                <div id="recPower" class="text-sm font-bold text-white mt-1">220/240V 50Hz 1ph</div>
+              </div>
+              <div class="bg-white/10 rounded-xl p-3.5 border border-white/15">
+                <div class="text-[11px] text-sky-200">Per-Unit Load</div>
+                <div id="recLoadPct" class="text-sm font-bold text-brandgreen-400 mt-1">95% Rated</div>
+              </div>
+            </div>
+
+            <!-- Dynamic Airflow Range Bar Across AESP Models -->
+            <div class="bg-brandblue-950/80 rounded-xl p-4 border border-white/15">
+              <div class="flex items-center justify-between text-xs mb-2.5">
+                <span class="font-semibold text-sky-100">AESP Series Capacity Map (CMH per Unit)</span>
+                <span id="recPerUnitLabel" class="font-bold text-brandgreen-400">10,000 CMH / unit</span>
+              </div>
+              <div id="capacityMapBars" class="grid grid-cols-4 sm:grid-cols-8 gap-1.5">
+                <!-- Populated dynamically by JS -->
+              </div>
+            </div>
+
+            <!-- Application & Odour Guidance -->
+            <div class="bg-white/10 rounded-xl p-4 border border-white/15 text-xs sm:text-sm text-sky-50 leading-relaxed">
+              <span class="font-bold text-brandgreen-400">Engineering Note:</span>
+              <span id="recAdvice">Sized for Commercial Kitchen / Restaurant.</span>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="flex flex-wrap gap-3 pt-1">
+              <button id="prefillQuoteBtn" type="button" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-brandgreen-600 hover:bg-brandgreen-500 text-white font-bold text-sm shadow-lg transition-colors">
+                <span>Get Quote for <span id="ctaModelText">1 × AESP 105</span></span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+              </button>
+              <a id="whatsappQuoteLink" href="https://wa.me/916302104702" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl bg-white text-brandblue-950 hover:bg-brandblue-100 font-bold text-sm transition-colors">
+                <span>WhatsApp Specs</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AESP Series Drawn to Scale + Filterable Spec Table -->
+  <section id="models" class="py-16 lg:py-20 bg-[#E6F1FC] scroll-mt-20">
+    <div class="w-full max-w-[1680px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+        <div>
+          <span class="block text-lg sm:text-xl xl:text-2xl font-extrabold tracking-tight text-brandgreen-500">Modular Lineup</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-brandblue-900 mt-1.5">AIRoTAKE AESP Modular Floor Lineup</h2>
+          <p class="text-slate-600 mt-2 text-sm sm:text-base max-w-2xl">
+            Proportional housing comparison across single-floor (680 mm), double-floor (1360 mm), and three-floor (2040 mm) modular configurations. Click any unit to load it into the selector.
+          </p>
+        </div>
+        <div class="inline-flex flex-wrap gap-1.5 bg-white p-1 rounded-xl border border-slate-200">
+          <button type="button" data-tier="all" class="tier-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-brandblue-900 text-white transition-colors">All Models (8)</button>
+          <button type="button" data-tier="1" class="tier-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold text-slate-600 hover:text-brandblue-900 transition-colors">Single-Floor</button>
+          <button type="button" data-tier="2" class="tier-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold text-slate-600 hover:text-brandblue-900 transition-colors">Double-Floor</button>
+          <button type="button" data-tier="3" class="tier-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold text-slate-600 hover:text-brandblue-900 transition-colors">Three-Floor</button>
+        </div>
+      </div>
+
+      <!-- Proportional Visual Scale Container -->
+      <div class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 mb-8 overflow-x-auto shadow-sm">
+        <div id="scaleVisualizer" class="flex items-end justify-between gap-3 sm:gap-4 min-w-[680px] pt-6 pb-2 px-2">
+          <!-- Populated dynamically by JS -->
+        </div>
+        <div class="mt-4 pt-3 border-t border-slate-200 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500">
+          <span>Heights shown in proportion: <strong>680 mm</strong> (Single Floor), <strong>1360 mm</strong> (Double Floor), <strong>2040 mm</strong> (Three Floor).</span>
+          <span>Uniform Depth (W): <strong>550 mm</strong> across all AESP units.</span>
+        </div>
+      </div>
+
+      <!-- Technical Specification Table -->
+      <div class="bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden">
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="bg-brandblue-900 text-white text-xs uppercase tracking-wider">
+                <th class="py-3.5 px-4 font-bold">Model</th>
+                <th class="py-3.5 px-4 font-bold">Air Volume (CMH)</th>
+                <th class="py-3.5 px-4 font-bold">Approx. CFM</th>
+                <th class="py-3.5 px-4 font-bold">Dimensions (L × W × H)</th>
+                <th class="py-3.5 px-4 font-bold">Electrical Supply</th>
+                <th class="py-3.5 px-4 font-bold">Configuration</th>
+                <th class="py-3.5 px-4 font-bold text-right">Action</th>
+              </tr>
+            </thead>
+            <tbody id="specTableBody" class="divide-y divide-slate-200 text-sm">
+              <!-- Populated dynamically by JS -->
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Smart ESP Real-Time Energy Monitoring (Catalogue Page 4) -->
+  <section id="smart-esp" class="py-16 lg:py-20 bg-[#DCEBFA] border-t border-blue-200/80 scroll-mt-20">
+    <div class="w-full max-w-[1680px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 xl:gap-14 items-center">
+        <div class="lg:col-span-6">
+          <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-lg bg-surface">
+            <img src="./assets/smart_esp.jpg" alt="Smart ESP by AIRoTAKE Real-Time Energy Monitoring and Mobile App" class="w-full h-auto object-cover" />
+          </div>
+          <div class="mt-3 px-4 py-2.5 rounded-xl bg-brandgreen-100 border border-brandgreen-400/40 text-xs font-semibold text-brandgreen-700 flex items-center justify-between gap-2">
+            <span>Available as an Optional Accessory with base AIRoTAKE ESP models.</span>
+            <span class="shrink-0 font-bold">Extra from base model</span>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 space-y-5">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full bg-brandgreen-600 text-white text-xs font-bold uppercase tracking-wider">Smart ESP by AIRoTAKE</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-brandblue-900 mt-2">Real-Time Energy Monitoring. Monitor Every Unit.</h2>
+            <p class="text-slate-600 text-sm sm:text-base mt-2 leading-relaxed">
+              Track live voltage, current, active power, cumulative kWh energy, power factor, and frequency right on the unit display or remotely via WiFi on the <strong>Smart Life App (Android / iOS)</strong>.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+            <div class="p-3.5 rounded-xl bg-white border border-blue-200/90 shadow-sm">
+              <div class="text-[11px] font-bold text-brandgreen-600 uppercase">Voltage (V)</div>
+              <div class="text-sm font-extrabold text-brandblue-950 mt-0.5">AC 220–250V</div>
+              <div class="text-[11px] text-slate-500">50/60Hz</div>
+            </div>
+            <div class="p-3.5 rounded-xl bg-white border border-blue-200/90 shadow-sm">
+              <div class="text-[11px] font-bold text-brandblue-700 uppercase">Current (A)</div>
+              <div class="text-sm font-extrabold text-brandblue-950 mt-0.5">0 – 100A</div>
+              <div class="text-[11px] text-slate-500">Direct Measurement</div>
+            </div>
+            <div class="p-3.5 rounded-xl bg-white border border-blue-200/90 shadow-sm">
+              <div class="text-[11px] font-bold text-brandgreen-600 uppercase">Power (W)</div>
+              <div class="text-sm font-extrabold text-brandblue-950 mt-0.5">Real-Time</div>
+              <div class="text-[11px] text-slate-500">Active Power</div>
+            </div>
+            <div class="p-3.5 rounded-xl bg-white border border-blue-200/90 shadow-sm">
+              <div class="text-[11px] font-bold text-brandblue-700 uppercase">Energy (kWh)</div>
+              <div class="text-sm font-extrabold text-brandblue-950 mt-0.5">0 – 999,999.9</div>
+              <div class="text-[11px] text-slate-500">Cumulative Tracking</div>
+            </div>
+            <div class="p-3.5 rounded-xl bg-white border border-blue-200/90 shadow-sm">
+              <div class="text-[11px] font-bold text-brandgreen-600 uppercase">Power Factor</div>
+              <div class="text-sm font-extrabold text-brandblue-950 mt-0.5">0.00 – 1.00</div>
+              <div class="text-[11px] text-slate-500">PF Monitoring</div>
+            </div>
+            <div class="p-3.5 rounded-xl bg-white border border-blue-200/90 shadow-sm">
+              <div class="text-[11px] font-bold text-brandblue-700 uppercase">Frequency</div>
+              <div class="text-sm font-extrabold text-brandblue-950 mt-0.5">45 – 65 Hz</div>
+              <div class="text-[11px] text-slate-500">WiFi + History Charts</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ESP Performance Curves (Catalogue Page 6 - Interactive Chart.js) -->
+  <section id="performance" class="py-16 lg:py-20 bg-[#E6F1FC] border-t border-blue-200/80 scroll-mt-20">
+    <div class="w-full max-w-[1680px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14">
+      <div class="max-w-2xl mb-10">
+        <span class="block text-lg sm:text-xl xl:text-2xl font-extrabold tracking-tight text-brandgreen-500">Tested Characteristics</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-brandblue-900 mt-1.5">ESP Performance &amp; Pressure Drop Curves</h2>
+        <p class="text-slate-600 mt-2 text-sm sm:text-base">
+          Purification efficiency and low pressure drop characteristics across 80%, 100% Rated, and 120% airflow operating points (approximate reference values from the AIRoTAKE ESP catalogue).
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+        <!-- Purification Efficiency Chart -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-sm">
+          <div class="flex items-center justify-between mb-4">
+            <div>
+              <h3 class="text-base font-extrabold text-brandblue-900">Purification Efficiency (%)</h3>
+              <p class="text-xs text-slate-500">Approx. 97% at 80% · 91% at 100% Rated · 78% at 120%</p>
+            </div>
+            <span class="px-2.5 py-1 rounded-lg bg-brandgreen-100 text-brandgreen-700 text-xs font-bold">High Capture</span>
+          </div>
+          <div class="relative h-64">
+            <canvas id="efficiencyChart"></canvas>
+          </div>
+        </div>
+
+        <!-- Pressure Drop Chart -->
+        <div class="bg-white rounded-2xl border border-slate-200 p-5 sm:p-6 shadow-sm">
+          <div class="flex items-center justify-between mb-4">
+            <div>
+              <h3 class="text-base font-extrabold text-brandblue-900">ESP Pressure Drop (Pa)</h3>
+              <p class="text-xs text-slate-500">Low resistance: ~29 Pa at 80% · ~69 Pa at 100% · ~100 Pa at 120%</p>
+            </div>
+            <span class="px-2.5 py-1 rounded-lg bg-brandblue-100 text-brandblue-900 text-xs font-bold">&lt;100 Pa</span>
+          </div>
+          <div class="relative h-64">
+            <canvas id="pressureChart"></canvas>
+          </div>
+        </div>
+      </div>
+
+      <!-- Engineering Compliance Note (Strictly Compliant Wording) -->
+      <div class="mt-8 bg-white rounded-2xl border border-slate-200 p-5 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+        <div>
+          <div class="block text-lg sm:text-xl xl:text-2xl font-extrabold tracking-tight text-brandgreen-500">Design &amp; Safety Guidelines</div>
+          <div class="text-sm font-bold text-brandblue-900 mt-0.5">Engineered in compliance with ASHRAE 52.2, EN 779, NFPA 96 &amp; CE High-Voltage Safety guidelines</div>
+        </div>
+        <div class="text-[11px] text-slate-500 max-w-md">
+          Referenced standards indicate engineering compliance guidelines only and do not imply third-party certification or endorsement.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive 5-Stage Working Principle -->
+  <section id="how-it-works" class="py-16 lg:py-20 bg-[#DCEBFA] border-t border-blue-200/80 scroll-mt-20">
+    <div class="w-full max-w-[1680px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+        <div class="max-w-2xl">
+          <span class="block text-lg sm:text-xl xl:text-2xl font-extrabold tracking-tight text-brandgreen-500">Multi-Stage Purification</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-brandblue-900 mt-1.5">How AIRoTAKE ESP Works</h2>
+          <p class="text-slate-600 mt-2 text-sm sm:text-base">
+            Click any stage below to inspect how oil fumes, smoke, and odours are captured inside the modular housing.
+          </p>
+        </div>
+        <button id="autoTourBtn" type="button" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-surface border border-slate-300 text-brandblue-900 text-xs font-bold hover:border-brandgreen-500 hover:text-brandgreen-700 transition-colors shrink-0">
+          <span id="autoTourIcon">▶</span>
+          <span id="autoTourLabel">Auto-Step Tour</span>
+        </button>
+      </div>
+
+      <!-- Interactive Schematic SVG -->
+      <div class="bg-brandblue-950 rounded-2xl p-5 sm:p-7 shadow-xl border border-brandblue-800 mb-6">
+        <svg viewBox="0 0 900 220" class="w-full h-auto" role="img" aria-label="AIRoTAKE 5-Stage Electrostatic Precipitator Cross Section">
+          <rect x="20" y="55" width="860" height="110" rx="14" fill="#041533" stroke="#0F4DB5" stroke-width="2"/>
+
+          <g id="svgStage1" class="cursor-pointer">
+            <rect x="25" y="60" width="150" height="100" rx="10" fill="rgba(245,158,11,0.14)" stroke="#F59E0B" stroke-width="2"/>
+            <text x="100" y="96" text-anchor="middle" fill="#FCD34D" font-size="12" font-weight="700">01 INLET FILTER</text>
+            <text x="100" y="114" text-anchor="middle" fill="#E2E8F0" font-size="10">Large Oil &amp; Debris</text>
+            <path d="M40 135 H155" stroke="#F59E0B" stroke-width="2.5" class="flow-dash"/>
+          </g>
+
+          <g id="svgStage2" class="cursor-pointer">
+            <rect x="190" y="60" width="150" height="100" rx="10" fill="rgba(0,136,232,0.16)" stroke="#0088E8" stroke-width="1.5"/>
+            <circle cx="230" cy="135" r="5" fill="#38BDF8"/>
+            <circle cx="265" cy="135" r="5" fill="#38BDF8"/>
+            <circle cx="300" cy="135" r="5" fill="#38BDF8"/>
+            <text x="265" y="96" text-anchor="middle" fill="#7DD3FC" font-size="12" font-weight="700">02 HV IONIZATION</text>
+            <text x="265" y="114" text-anchor="middle" fill="#E2E8F0" font-size="10">Charges Fine Fumes</text>
+          </g>
+
+          <g id="svgStage3" class="cursor-pointer">
+            <rect x="355" y="60" width="175" height="100" rx="10" fill="rgba(11,61,145,0.4)" stroke="#38BDF8" stroke-width="1.5"/>
+            <line x1="375" y1="126" x2="510" y2="126" stroke="#7DD3FC" stroke-width="2"/>
+            <line x1="375" y1="136" x2="510" y2="136" stroke="#94A3B8" stroke-width="2"/>
+            <line x1="375" y1="146" x2="510" y2="146" stroke="#7DD3FC" stroke-width="2"/>
+            <text x="442" y="96" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="700">03 COLLECTOR PLATES</text>
+            <text x="442" y="114" text-anchor="middle" fill="#E2E8F0" font-size="10">Washable Cells</text>
+          </g>
+
+          <g id="svgStage4" class="cursor-pointer">
+            <rect x="545" y="60" width="165" height="100" rx="10" fill="rgba(148,163,184,0.14)" stroke="#94A3B8" stroke-width="1.5"/>
+            <text x="627" y="96" text-anchor="middle" fill="#FFFFFF" font-size="12" font-weight="700">04 OPTIONAL STAGE</text>
+            <text x="627" y="114" text-anchor="middle" fill="#CBD5E1" font-size="10">Carbon / Ceramic / UV</text>
+          </g>
+
+          <g id="svgStage5" class="cursor-pointer">
+            <rect x="725" y="60" width="150" height="100" rx="10" fill="rgba(75,181,67,0.18)" stroke="#70C12C" stroke-width="1.5"/>
+            <text x="800" y="96" text-anchor="middle" fill="#86EFAC" font-size="12" font-weight="700">05 CLEAN OUTLET</text>
+            <text x="800" y="114" text-anchor="middle" fill="#E2E8F0" font-size="10">Fresh Discharged Air</text>
+            <path d="M745 135 H855" stroke="#70C12C" stroke-width="2.5" class="flow-dash"/>
+          </g>
+
+          <text x="450" y="34" text-anchor="middle" fill="#BAE6FD" font-size="12" font-weight="700" letter-spacing="2">AIRoTAKE MULTI-STAGE PURIFICATION — CLEAN AIR DIRECTION →</text>
+          <text x="450" y="196" text-anchor="middle" fill="#94A3B8" font-size="11">Tap any stage above or below to inspect its function</text>
+        </svg>
+      </div>
+
+      <!-- 5 Interactive Stage Cards -->
+      <div id="stageCards" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
+        <!-- Populated dynamically by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Applications Showcase (Interactive Tabs) -->
+  <section id="applications" class="py-16 lg:py-20 bg-[#E6F1FC] border-t border-blue-200/80 scroll-mt-20">
+    <div class="w-full max-w-[1680px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14">
+      <div class="max-w-2xl mb-8">
+        <span class="block text-lg sm:text-xl xl:text-2xl font-extrabold tracking-tight text-brandgreen-500">Scope of Application</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-brandblue-900 mt-1.5">Ideal for Commercial Kitchen &amp; Food Processing</h2>
+      </div>
+
+      <div class="flex flex-wrap gap-2 mb-6" role="tablist">
+        <button type="button" data-app-tab="kitchen" class="app-tab-btn px-4 py-2.5 rounded-xl text-sm font-bold bg-brandblue-900 text-white transition-colors">Restaurants &amp; Kitchens</button>
+        <button type="button" data-app-tab="hotel" class="app-tab-btn px-4 py-2.5 rounded-xl text-sm font-bold bg-white text-slate-700 border border-slate-200 hover:border-brandgreen-500 transition-colors">Hotels &amp; Canteens</button>
+        <button type="button" data-app-tab="cloud" class="app-tab-btn px-4 py-2.5 rounded-xl text-sm font-bold bg-white text-slate-700 border border-slate-200 hover:border-brandgreen-500 transition-colors">Food Courts &amp; Retail</button>
+        <button type="button" data-app-tab="industrial" class="app-tab-btn px-4 py-2.5 rounded-xl text-sm font-bold bg-white text-slate-700 border border-slate-200 hover:border-brandgreen-500 transition-colors">Food Processing &amp; Industrial</button>
+      </div>
+
+      <div id="appTabPanel" class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center shadow-sm">
+        <!-- Populated dynamically by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Weekly Insights & Google Sheet Live CMS Section -->
+  <section id="insights" class="py-16 lg:py-20 bg-[#DCEBFA] border-t border-blue-200/80 scroll-mt-20">
+    <div class="w-full max-w-[1680px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14">
+      <div class="max-w-2xl mb-8">
+        <span class="block text-lg sm:text-xl xl:text-2xl font-extrabold tracking-tight text-brandgreen-500">AIRoTAKE Knowledge Hub</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-brandblue-900 mt-1.5">Insights &amp; Technical Guides</h2>
+        <p class="text-slate-600 mt-2 text-sm sm:text-base">
+          Practical guides on commercial kitchen ventilation, electrostatic filtration, CMH sizing, odour control, and maintenance.
+        </p>
+      </div>
+
+      <!-- Category Filters + Keyword/Topic Search -->
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-6">
+        <div class="flex flex-wrap gap-2">
+          <button type="button" data-blog-cat="All" class="blog-cat-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-brandblue-900 text-white transition-colors">All Articles</button>
+          <button type="button" data-blog-cat="Kitchen Exhaust" class="blog-cat-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-white text-slate-700 border border-blue-200 hover:border-brandblue-500 transition-colors">Kitchen Exhaust</button>
+          <button type="button" data-blog-cat="Sizing Guide" class="blog-cat-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-white text-slate-700 border border-blue-200 hover:border-brandblue-500 transition-colors">Sizing Guide</button>
+          <button type="button" data-blog-cat="Odour Control" class="blog-cat-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-white text-slate-700 border border-blue-200 hover:border-brandblue-500 transition-colors">Odour Control</button>
+          <button type="button" data-blog-cat="Maintenance" class="blog-cat-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-white text-slate-700 border border-blue-200 hover:border-brandblue-500 transition-colors">Maintenance</button>
+        </div>
+        <div class="w-full sm:w-64">
+          <input id="blogSearchInput" type="search" placeholder="Filter by keyword or topic..." class="w-full px-3.5 py-2 rounded-xl border border-slate-300 text-xs font-medium focus:outline-none focus:ring-2 focus:ring-brandgreen-500" />
+        </div>
+      </div>
+
+      <!-- Articles Grid -->
+      <div id="blogGrid" class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Populated dynamically by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section id="faq" class="py-16 lg:py-20 bg-[#E6F1FC] border-t border-blue-200/80 scroll-mt-20">
+    <div class="w-full max-w-6xl mx-auto px-4 sm:px-6 lg:px-10">
+      <div class="text-center mb-10">
+        <span class="block text-lg sm:text-xl xl:text-2xl font-extrabold tracking-tight text-brandgreen-500">Technical FAQ</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-brandblue-900 mt-1.5">Frequently Asked Questions</h2>
+      </div>
+      <div id="faqList" class="space-y-3">
+        <!-- Populated dynamically by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Quotation Form -->
+  <section id="contact" class="py-16 lg:py-20 bg-gradient-to-br from-brandblue-950 via-brandblue-900 to-brandblue-800 text-white scroll-mt-20">
+    <div class="w-full max-w-[1680px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        <div class="lg:col-span-5 space-y-6">
+          <div>
+            <span class="block text-lg sm:text-xl xl:text-2xl font-extrabold tracking-tight text-brandgreen-400">Direct Engineering Support</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold mt-1.5">Request an AIRoTAKE Quotation</h2>
+            <p class="text-sky-100 text-sm sm:text-base mt-2 leading-relaxed">
+              Share your hood exhaust CMH, duct layout, or project requirements. Our Greater Noida engineering team will recommend the ideal AESP configuration and share a formal quotation.
+            </p>
+          </div>
+
+          <div class="space-y-4 text-sm">
+            <div class="flex items-start gap-3.5 bg-white/10 p-4 rounded-xl border border-white/15">
+           <div class="w-9 h-9 rounded-lg bg-brandgreen-500/20 text-brandgreen-400 flex items-center justify-center shrink-0 font-bold">☎</div>
+           <div>
+             <div class="text-xs text-sky-200">Phone &amp; WhatsApp</div>
+             <a href="tel:+916302104702" class="font-bold text-white hover:text-brandgreen-400 transition-colors">+91 6302 104 702</a>
+           </div>
+         </div>
+            <div class="flex items-start gap-3.5 bg-white/10 p-4 rounded-xl border border-white/15">
+              <div class="w-9 h-9 rounded-lg bg-brandgreen-500/20 text-brandgreen-400 flex items-center justify-center shrink-0 font-bold">✉</div>
+              <div>
+                <div class="text-xs text-sky-200">Business Emails</div>
+                <div class="font-bold text-white">sales@airotake.com · info@airotake.com</div>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-3.5 bg-white/10 p-4 rounded-xl border border-white/15">
+              <div class="w-9 h-9 rounded-lg bg-brandgreen-500/20 text-brandgreen-400 flex items-center justify-center shrink-0 font-bold">⌖</div>
+              <div>
+                <div class="text-xs text-sky-200">Assembly &amp; Technical Unit</div>
+                <div class="font-medium text-sky-50 leading-relaxed">
+                  Plot No. 26, Sector-1, Bisrakh (Near Yatharth Hospital),<br />
+                  Greater Noida, Uttar Pradesh – 203027
+                </div>
+              </div>
+            </div>
+
+            
+          </div>
+        </div>
+
+        <!-- Right Interactive Quote Form -->
+        <div class="lg:col-span-7 bg-white text-brandblue-950 rounded-2xl p-6 sm:p-8 shadow-2xl">
+          <form id="quoteForm" class="space-y-4" novalidate>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="qName" class="block text-xs font-bold text-slate-700 mb-1">Full Name *</label>
+                <input id="qName" type="text" required placeholder="e.g. Rajesh Verma" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brandgreen-500" />
+              </div>
+              <div>
+                <label for="qCompany" class="block text-xs font-bold text-slate-700 mb-1">Company / Kitchen Name</label>
+                <input id="qCompany" type="text" placeholder="e.g. Spice Route Hospitality" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brandgreen-500" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="qPhone" class="block text-xs font-bold text-slate-700 mb-1">Phone / WhatsApp *</label>
+                <input id="qPhone" type="tel" required placeholder="+91 98XXXXXXXX" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brandgreen-500" />
+              </div>
+              <div>
+                <label for="qEmail" class="block text-xs font-bold text-slate-700 mb-1">Email Address *</label>
+                <input id="qEmail" type="email" required placeholder="name@company.com" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brandgreen-500" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="qAirflow" class="block text-xs font-bold text-slate-700 mb-1">Required Airflow (CMH / CFM)</label>
+                <input id="qAirflow" type="text" placeholder="e.g. 10,000 CMH" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brandgreen-500" />
+              </div>
+              <div>
+                <label for="qProjectType" class="block text-xs font-bold text-slate-700 mb-1">Project Type</label>
+                <select id="qProjectType" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-brandgreen-500">
+                  <option value="Restaurant">Restaurant</option>
+                  <option value="Hotel">Hotel</option>
+                  <option value="Cloud Kitchen">Cloud Kitchen</option>
+                  <option value="Food Court">Food Court</option>
+                  <option value="Industrial Kitchen">Industrial Kitchen</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="qMessage" class="block text-xs font-bold text-slate-700 mb-1">Project Notes &amp; City</label>
+              <textarea id="qMessage" rows="3" placeholder="Mention site city, duct size, Smart ESP monitor, or odour control requirements..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brandgreen-500"></textarea>
+            </div>
+
+            <div id="formError" class="hidden text-xs font-semibold text-red-600 bg-red-50 border border-red-200 rounded-lg px-3 py-2"></div>
+
+            <div class="flex flex-wrap items-center gap-3 pt-1">
+              <button id="btnSubmit" type="submit" class="px-6 py-3 rounded-xl bg-gradient-to-r from-brandblue-900 to-brandblue-500 hover:from-brandgreen-600 hover:to-brandgreen-500 text-white font-bold text-sm transition-all shadow-md">
+                Submit Enquiry
+              </button>
+              <span class="text-xs text-slate-500">Same-day technical response from Team AIRoTAKE.</span>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-brandblue-950 text-slate-300 border-t border-white/10 py-10 text-xs">
+    <div class="w-full max-w-[1680px] mx-auto px-4 sm:px-6 lg:px-10 xl:px-14 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+      <div class="space-y-2">
+        <div class="inline-block bg-white px-3 py-1.5 rounded-lg">
+          <img src="./assets/airotake_logo.png" alt="AIRoTAKE Logo" class="h-8 w-auto object-contain" />
+        </div>
+        <p class="text-sky-200">Engineering Cleaner Air for a Better Tomorrow · www.airotake.com</p>
+        <p id="ownerSecretTrigger" class="text-slate-400 select-none cursor-default">© 2026 AIRoTAKE (Uniservice Solutions). All rights reserved.</p>
+      </div>
+      <div class="flex flex-wrap gap-5 font-semibold">
+        <a href="#simulation" class="hover:text-brandgreen-400 transition-colors">Simulation</a>
+        <a href="#selector" class="hover:text-brandgreen-400 transition-colors">Model Selector</a>
+        <a href="#models" class="hover:text-brandgreen-400 transition-colors">AESP Series</a>
+        <a href="#smart-esp" class="hover:text-brandgreen-400 transition-colors">Smart ESP</a>
+        <a href="#performance" class="hover:text-brandgreen-400 transition-colors">Performance</a>
+        <a href="#insights" class="hover:text-brandgreen-400 transition-colors">Insights</a>
+        <a href="#contact" class="hover:text-brandgreen-400 transition-colors">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- In-Page Confirmation Modal -->
+  <div id="quoteModal" class="hidden fixed inset-0 z-50 bg-brandblue-950/75 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-2xl border border-slate-200 space-y-4">
+      <div class="w-12 h-12 rounded-full bg-brandgreen-100 text-brandgreen-700 flex items-center justify-center text-xl font-bold">✓</div>
+      <h3 id="modalTitle" class="text-xl font-extrabold text-brandblue-900">Enquiry Ready to Send</h3>
+      <p id="modalSummary" class="text-sm text-slate-600 leading-relaxed"></p>
+      <div class="flex flex-wrap gap-2.5 pt-2">
+        <a id="modalWhatsappBtn" href="https://wa.me/916302104702" target="_blank" rel="noopener noreferrer" class="flex-1 text-center px-4 py-2.5 rounded-xl bg-brandgreen-600 hover:bg-brandgreen-500 text-white text-sm font-bold transition-colors">
+          Send on WhatsApp
+        </a>
+        <button id="closeModalBtn" type="button" class="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-brandblue-900 text-sm font-bold transition-colors">
+          Close
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      // ============================================================
+      // 1. GROUNDED AIRoTAKE AESP SERIES DATASET (Catalogue + Site)
+      // ============================================================
+      const AESP_MODELS = [
+        { id: 'AESP 35',  minCmh: 3000,  maxCmh: 4000,  l: 720,  w: 550, h: 680,  tier: 1, tierLabel: 'Single-Floor', power: '220/240V 50Hz 1ph' },
+        { id: 'AESP 70',  minCmh: 6500,  maxCmh: 7500,  l: 1240, w: 550, h: 680,  tier: 1, tierLabel: 'Single-Floor', power: '220/240V 50Hz 1ph' },
+        { id: 'AESP 105', minCmh: 10000, maxCmh: 10500, l: 1760, w: 550, h: 680,  tier: 1, tierLabel: 'Single-Floor', power: '220/240V 50Hz 1ph' },
+        { id: 'AESP 140', minCmh: 13500, maxCmh: 14500, l: 1240, w: 550, h: 1360, tier: 2, tierLabel: 'Double-Floor', power: '220/240V 50Hz 1ph' },
+        { id: 'AESP 210', minCmh: 20500, maxCmh: 21500, l: 1760, w: 550, h: 1360, tier: 2, tierLabel: 'Double-Floor', power: '220/240V 50Hz 1ph' },
+        { id: 'AESP 280', minCmh: 27500, maxCmh: 28500, l: 1760, w: 550, h: 2040, tier: 3, tierLabel: 'Three-Floor',  power: '220/240V 50Hz 1ph' },
+        { id: 'AESP 315', minCmh: 31000, maxCmh: 32000, l: 1760, w: 550, h: 2040, tier: 3, tierLabel: 'Three-Floor',  power: '220/240V 50Hz 1ph' },
+        { id: 'AESP 420', minCmh: 41500, maxCmh: 42500, l: 2280, w: 550, h: 2040, tier: 3, tierLabel: 'Three-Floor',  power: '220/240V 50Hz 1ph' },
+      ];
+
+      const CMH_TO_CFM = 0.588578;
+
+      const STAGES = [
+        { num: '01', title: 'Inlet Filter (Optional)', desc: 'Traps large oil droplets, coarse grease mist, dust, and debris before air enters the high-voltage zone.' },
+        { num: '02', title: 'High-Voltage Ionization', desc: 'Ionizes fine sub-micron oil fume and smoke particles using a controlled high-voltage electrostatic field.' },
+        { num: '03', title: 'Collector Plates', desc: 'Charged particles are strongly adsorbed onto grounded washable collector plates for ≥91% purification efficiency.' },
+        { num: '04', title: 'Optional Odour Stage', desc: 'Add Activated Carbon, Ceramic, or UV modules downstream to further remove cooking odours and harmful gases.' },
+        { num: '05', title: 'Clean Air Outlet', desc: 'Discharges clean, fresh exhaust air with <100 Pa system resistance for low fan energy consumption.' },
+      ];
+
+      const APPLICATIONS = {
+        kitchen: {
+          title: 'Restaurants (Large & Small) & Commercial Kitchens',
+          badge: 'Typical: AESP 35 – AESP 140',
+          desc: 'Installed inline between the exhaust hood and blower, AIRoTAKE ESP units remove heavy cooking smoke, oil fumes, and grease particles—supporting FSSAI compliance and cleaner surroundings.',
+          points: ['High-flame wok, tandoor & grill exhaust control', 'Compact 680 mm height fits limited kitchen ceiling voids', '1.5 years warranty + 1 complimentary cleaning service included'],
+          sampleCmh: 7000,
+          appVal: 'Commercial Kitchen / Restaurant',
+        },
+        hotel: {
+          title: 'Hotel Kitchens, Government & School Canteens',
+          badge: 'Typical: AESP 140 – AESP 420',
+          desc: 'Double- and three-floor modular AIRoTAKE configurations handle continuous high-volume exhaust from multi-station hotel kitchens and institutional canteens with low operating power.',
+          points: ['Continuous hospitality & institutional kitchen duty', 'Low system resistance (<100 Pa) keeps blower power down', 'Easy cell slide-out for scheduled kitchen maintenance'],
+          sampleCmh: 21000,
+          appVal: 'Hotel / Central Kitchen',
+        },
+        cloud: {
+          title: 'Food Courts, Retail Spaces & Cloud Kitchens',
+          badge: 'Typical: AESP 70 – AESP 210',
+          desc: 'Mall food courts and urban cloud kitchens require strict visible smoke and odour control. Pair AIRoTAKE ESP with Activated Carbon or UV stages and optional Smart ESP energy monitoring.',
+          points: ['Multi-hood common duct electrostatic filtration', 'Optional Activated Carbon / Ceramic / UV odour modules', 'WiFi Smart Life App monitoring available as an accessory'],
+          sampleCmh: 14000,
+          appVal: 'Cloud Kitchen / Food Court',
+        },
+        industrial: {
+          title: 'Food Processing Plants, Baking & Industrial Mist',
+          badge: 'Typical: AESP 35 – AESP 315',
+          desc: 'Designed for food processing plants, baking & cooked-food workshops, and industrial CNC oil-mist extraction where washable cells eliminate recurring disposable filter costs.',
+          points: ['Baking workshops, frying lines & food processing exhaust', 'Industrial oil mist & fine particulate collection', 'Modular scalability for expanding plant airflows'],
+          sampleCmh: 10000,
+          appVal: 'Food Processing / Baking Workshop',
+        },
+      };
+
+      const FAQS = [
+        {
+          q: 'What warranty and after-sales service does AIRoTAKE provide?',
+          a: 'Every AIRoTAKE ESP unit comes with a 1.5 Years Warranty, a 6 Months Free Replacement Guarantee on electrical components, and One Free Cleaning Service within the warranty period. Service response is 1 week in NCR and 2 weeks across the rest of India.',
+        },
+        {
+          q: 'How do I select the right AIRoTAKE AESP model?',
+          a: 'Enter your exhaust hood or blower airflow in CMH (m³/h) or CFM in the Model Selector above. Single units cover 3,000 to 42,500 CMH (AESP 35 through AESP 420). Standard manufacturing lead time is 2 weeks from our Greater Noida unit.',
+        },
+        {
+          q: 'What if my project requires more than 42,500 CMH?',
+          a: 'All AIRoTAKE AESP housings feature modular construction and can be linked in parallel so identical units share the total airflow equally—automatically calculated by our Model Selector above.',
+        },
+        {
+          q: 'Is the Smart ESP Real-Time Energy Monitor included by default?',
+          a: 'Smart ESP Energy Monitoring (showing live Voltage, Current, Active Power, Energy kWh, Power Factor, Frequency, and WiFi Smart Life App connectivity) is available as an optional accessory at an extra cost over the base ESP model.',
+        },
+        {
+          q: 'How often do the electrostatic collector cells need cleaning?',
+          a: 'AIRoTAKE collector cells are completely washable and reusable. Depending on cooking load, simply unlock the front door, slide out the cells, wash with mild detergent and water, dry, and reinstall—no expensive disposable filter replacements.',
+        },
+      ];
+
+      // ============================================================
+      // 2. MOBILE NAVIGATION
+      // ============================================================
+      const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+      const mobileMenu = document.getElementById('mobileMenu');
+      mobileMenuBtn.addEventListener('click', () => {
+        const isHidden = mobileMenu.classList.toggle('hidden');
+        mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+      });
+      document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      // ============================================================
+      // 3. HIGH-RESOLUTION HERO 3D ESP WORKING VIDEO CONTROLS
+      // ============================================================
+      const heroEspVideo = document.getElementById('heroEspVideo');
+      const videoPlayPauseBtn = document.getElementById('videoPlayPauseBtn');
+      const videoMuteBtn = document.getElementById('videoMuteBtn');
+      const videoPhaseBadge = document.getElementById('videoPhaseBadge');
+
+      if (videoPlayPauseBtn && heroEspVideo) {
+        videoPlayPauseBtn.addEventListener('click', () => {
+          if (heroEspVideo.paused) {
+            heroEspVideo.play().catch(() => {});
+            videoPlayPauseBtn.textContent = '⏸ Pause';
+          } else {
+            heroEspVideo.pause();
+            videoPlayPauseBtn.textContent = '▶ Play';
+          }
+        });
+      }
+
+      if (videoMuteBtn && heroEspVideo) {
+        videoMuteBtn.addEventListener('click', () => {
+          heroEspVideo.muted = !heroEspVideo.muted;
+          videoMuteBtn.textContent = heroEspVideo.muted ? '🔇 Unmute' : '🔊 Mute';
+        });
+      }
+
+      const videoFullscreenBtn = document.getElementById('videoFullscreenBtn');
+      const videoModePanelEl = document.getElementById('videoModePanel');
+      if (videoFullscreenBtn && heroEspVideo) {
+        videoFullscreenBtn.addEventListener('click', () => {
+          const target = videoModePanelEl || heroEspVideo;
+          if (document.fullscreenElement) {
+            document.exitFullscreen().catch(() => {});
+          } else if (target.requestFullscreen) {
+            target.requestFullscreen().catch(() => {});
+          } else if (heroEspVideo.webkitEnterFullscreen) {
+            heroEspVideo.webkitEnterFullscreen();
+          }
+        });
+      }
+
+      if (heroEspVideo && videoPhaseBadge) {
+        heroEspVideo.addEventListener('timeupdate', () => {
+          const t = heroEspVideo.currentTime || 0;
+          if (t < 4.2) {
+            videoPhaseBadge.textContent = 'SWITCH OFF · Unfiltered Smoke & Grease in Exhaust Duct';
+          } else {
+            videoPhaseBadge.textContent = 'SWITCH ON · AIRoTAKE ESP Capturing Smoke → Clean Air Out';
+          }
+        });
+      }
+
+      // ============================================================
+      // 4. INTERACTIVE AESP MODEL SELECTOR
+      // ============================================================
+      let selectorState = {
+        airflowCmh: 10000,
+        unit: 'CMH',
+        application: 'Commercial Kitchen / Restaurant',
+        odourStage: 'standard',
+        smartMonitor: false,
+      };
+
+      const airflowInput = document.getElementById('airflowInput');
+      const airflowSlider = document.getElementById('airflowSlider');
+      const unitCmhBtn = document.getElementById('unitCmhBtn');
+      const unitCfmBtn = document.getElementById('unitCfmBtn');
+      const unitSuffix = document.getElementById('unitSuffix');
+      const convertedAirflow = document.getElementById('convertedAirflow');
+      const sliderMinLabel = document.getElementById('sliderMinLabel');
+      const sliderMidLabel = document.getElementById('sliderMidLabel');
+      const sliderMaxLabel = document.getElementById('sliderMaxLabel');
+      const appSelect = document.getElementById('appSelect');
+      const smartAccessoryCheck = document.getElementById('smartAccessoryCheck');
+
+      const recModelTitle = document.getElementById('recModelTitle');
+      const recReason = document.getElementById('recReason');
+      const recTierBadge = document.getElementById('recTierBadge');
+      const recRange = document.getElementById('recRange');
+      const recDims = document.getElementById('recDims');
+      const recPower = document.getElementById('recPower');
+      const recLoadPct = document.getElementById('recLoadPct');
+      const recPerUnitLabel = document.getElementById('recPerUnitLabel');
+      const recAdvice = document.getElementById('recAdvice');
+      const ctaModelText = document.getElementById('ctaModelText');
+      const capacityMapBars = document.getElementById('capacityMapBars');
+      const whatsappQuoteLink = document.getElementById('whatsappQuoteLink');
+
+      function computeRecommendation(cmh) {
+        const safeCmh = Math.max(1500, Math.min(200000, Number(cmh) || 3000));
+        let count = 1;
+        let perUnit = safeCmh;
+        if (safeCmh > 42500) {
+          count = Math.ceil(safeCmh / 42500);
+          perUnit = Math.round(safeCmh / count);
+        }
+        let model = AESP_MODELS.find((m) => perUnit <= m.maxCmh);
+        if (!model) model = AESP_MODELS[AESP_MODELS.length - 1];
+        const loadPct = Math.round((perUnit / model.maxCmh) * 100);
+        return { model, count, perUnit, totalCmh: safeCmh, loadPct };
+      }
+
+      function getOdourLabel(stage) {
+        if (stage === 'carbon') return 'ESP + Activated Carbon / Ceramic Stage';
+        if (stage === 'uv') return 'ESP + UV Odour Module';
+        return 'Standard ESP Stage';
+      }
+
+      function renderSelector() {
+        const rec = computeRecommendation(selectorState.airflowCmh);
+        const { model, count, perUnit, totalCmh, loadPct } = rec;
+
+        const displayVal = selectorState.unit === 'CMH'
+          ? Math.round(totalCmh)
+          : Math.round(totalCmh * CMH_TO_CFM);
+
+        if (document.activeElement !== airflowInput) airflowInput.value = displayVal;
+        airflowSlider.value = Math.min(85000, Math.max(2000, Math.round(totalCmh)));
+
+        unitSuffix.textContent = selectorState.unit;
+        if (selectorState.unit === 'CMH') {
+          convertedAirflow.textContent = `${Math.round(totalCmh * CMH_TO_CFM).toLocaleString()} CFM`;
+          sliderMinLabel.textContent = '2,000 CMH';
+          sliderMidLabel.textContent = '42,500 CMH (Max Single)';
+          sliderMaxLabel.textContent = '85,000 CMH';
+        } else {
+          convertedAirflow.textContent = `${Math.round(totalCmh).toLocaleString()} CMH`;
+          sliderMinLabel.textContent = '1,177 CFM';
+          sliderMidLabel.textContent = '25,015 CFM (Max Single)';
+          sliderMaxLabel.textContent = '50,029 CFM';
+        }
+
+        const configTitle = `${count} × ${model.id}`;
+        recModelTitle.textContent = configTitle;
+        ctaModelText.textContent = configTitle;
+        recTierBadge.textContent = `${model.tierLabel} (${model.h} mm H)`;
+        recRange.textContent = `${model.minCmh.toLocaleString()}–${model.maxCmh.toLocaleString()} CMH`;
+        recDims.textContent = `${model.l} × ${model.w} × ${model.h} mm`;
+        recPower.textContent = model.power;
+        recLoadPct.textContent = `${loadPct}% of Rated Max`;
+        recPerUnitLabel.textContent = `${perUnit.toLocaleString()} CMH / unit`;
+
+        if (count > 1) {
+          recReason.textContent = `Total ${totalCmh.toLocaleString()} CMH exceeds a single unit; ${count} parallel ${model.id} modules share ${perUnit.toLocaleString()} CMH each.`;
+        } else if (perUnit >= model.minCmh && perUnit <= model.maxCmh) {
+          recReason.textContent = `Your ${totalCmh.toLocaleString()} CMH sits squarely inside ${model.id}'s rated range of ${model.minCmh.toLocaleString()}–${model.maxCmh.toLocaleString()} CMH.`;
+        } else {
+          recReason.textContent = `Your ${totalCmh.toLocaleString()} CMH operates comfortably below ${model.id}'s ${model.maxCmh.toLocaleString()} CMH ceiling for extra residence time.`;
+        }
+
+        const odourText = selectorState.odourStage === 'carbon'
+          ? ' Paired with Activated Carbon / Ceramic stage for odour & VOC control.'
+          : selectorState.odourStage === 'uv'
+          ? ' Paired with UV odour module for heavy spice/tandoor exhaust.'
+          : ' Standard washable ESP stage handles smoke, grease & oil mist.';
+        const smartText = selectorState.smartMonitor ? ' Includes optional Smart ESP Energy Monitor (WiFi + Smart Life App).' : '';
+
+        recAdvice.textContent = `Sized for ${selectorState.application}.${odourText}${smartText}`;
+
+        capacityMapBars.innerHTML = AESP_MODELS.map((m) => {
+          const isSelected = m.id === model.id;
+          const heightPct = Math.max(24, Math.round((m.maxCmh / 42500) * 100));
+          return `
+            <button type="button" data-pick-model="${m.id}" class="pick-map-btn group flex flex-col items-center justify-end p-1.5 rounded-lg transition-all ${isSelected ? 'bg-brandgreen-500/25 ring-1 ring-brandgreen-400' : 'hover:bg-white/5'}">
+              <div class="w-full h-14 flex items-end justify-center">
+                <div class="w-full rounded-t-md transition-all ${isSelected ? 'bg-brandgreen-400' : 'bg-sky-800 group-hover:bg-sky-500'}" style="height:${heightPct}%"></div>
+              </div>
+              <span class="text-[10px] font-bold mt-1.5 ${isSelected ? 'text-brandgreen-400' : 'text-sky-200'}">${m.id.replace('AESP ', '')}</span>
+            </button>
+          `;
+        }).join('');
+
+        capacityMapBars.querySelectorAll('.pick-map-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const target = AESP_MODELS.find((m) => m.id === btn.getAttribute('data-pick-model'));
+            if (target) {
+              selectorState.airflowCmh = Math.round((target.minCmh + target.maxCmh) / 2);
+              renderSelector();
+            }
+          });
+        });
+
+        const smartLabel = selectorState.smartMonitor ? ' + Smart ESP Energy Monitor' : '';
+        const waMsg = `Hello Team AIRoTAKE, I need a quotation for ${configTitle} (${getOdourLabel(selectorState.odourStage)}${smartLabel}) for ${totalCmh.toLocaleString()} CMH (${selectorState.application}).`;
+        whatsappQuoteLink.href = `https://wa.me/916302104702?text=${encodeURIComponent(waMsg)}`;
+      }
+
+      airflowInput.addEventListener('input', () => {
+        const raw = Number(airflowInput.value);
+        if (!Number.isFinite(raw) || raw <= 0) return;
+        selectorState.airflowCmh = selectorState.unit === 'CMH' ? raw : Math.round(raw / CMH_TO_CFM);
+        renderSelector();
+      });
+
+      airflowSlider.addEventListener('input', () => {
+        selectorState.airflowCmh = Number(airflowSlider.value);
+        renderSelector();
+      });
+
+      unitCmhBtn.addEventListener('click', () => {
+        selectorState.unit = 'CMH';
+        unitCmhBtn.className = 'px-3 py-1 rounded-md text-xs font-bold bg-brandblue-900 text-white transition-colors';
+        unitCfmBtn.className = 'px-3 py-1 rounded-md text-xs font-bold text-slate-600 hover:text-brandblue-900 transition-colors';
+        renderSelector();
+      });
+
+      unitCfmBtn.addEventListener('click', () => {
+        selectorState.unit = 'CFM';
+        unitCfmBtn.className = 'px-3 py-1 rounded-md text-xs font-bold bg-brandblue-900 text-white transition-colors';
+        unitCmhBtn.className = 'px-3 py-1 rounded-md text-xs font-bold text-slate-600 hover:text-brandblue-900 transition-colors';
+        renderSelector();
+      });
+
+      appSelect.addEventListener('change', () => {
+        selectorState.application = appSelect.value;
+        renderSelector();
+      });
+
+      smartAccessoryCheck.addEventListener('change', () => {
+        selectorState.smartMonitor = smartAccessoryCheck.checked;
+        renderSelector();
+      });
+
+      document.querySelectorAll('.odour-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          selectorState.odourStage = btn.getAttribute('data-odour');
+          document.querySelectorAll('.odour-btn').forEach((b) => {
+            const active = b.getAttribute('data-odour') === selectorState.odourStage;
+            b.className = active
+              ? 'odour-btn text-left px-3.5 py-2.5 rounded-xl border-2 border-brandgreen-600 bg-brandgreen-100/70 transition-all'
+              : 'odour-btn text-left px-3.5 py-2.5 rounded-xl border border-slate-200 bg-white hover:border-brandblue-500 transition-all';
+          });
+          renderSelector();
+        });
+      });
+
+      document.getElementById('prefillQuoteBtn').addEventListener('click', () => {
+        const rec = computeRecommendation(selectorState.airflowCmh);
+        const smartLabel = selectorState.smartMonitor ? ' + Smart ESP Monitor' : '';
+        document.getElementById('qAirflow').value = `${rec.totalCmh.toLocaleString()} CMH`;
+        const appStr = selectorState.application.toLowerCase();
+        const ptEl = document.getElementById('qProjectType');
+        if (appStr.includes('hotel')) ptEl.value = 'Hotel';
+        else if (appStr.includes('cloud')) ptEl.value = 'Cloud Kitchen';
+        else if (appStr.includes('food court')) ptEl.value = 'Food Court';
+        else if (appStr.includes('industrial') || appStr.includes('processing')) ptEl.value = 'Industrial Kitchen';
+        else ptEl.value = 'Restaurant';
+        document.getElementById('qMessage').value = `Interested in ${rec.count} × ${rec.model.id} (${getOdourLabel(selectorState.odourStage)}${smartLabel}). Please share quotation and datasheet.`;
+        document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+        if (typeof window.gtag === 'function') { window.gtag('event', 'select_model', { model: rec.model.id, quantity: rec.count, airflow_cmh: rec.totalCmh }); }
+        document.getElementById('qName').focus();
+      });
+
+      // ============================================================
+      // 5. DRAWN-TO-SCALE VISUALIZER & SPEC TABLE
+      // ============================================================
+      let activeTierFilter = 'all';
+      let highlightedModelId = 'AESP 105';
+      const scaleVisualizer = document.getElementById('scaleVisualizer');
+      const specTableBody = document.getElementById('specTableBody');
+
+      function renderModelsSection() {
+        const filtered = activeTierFilter === 'all'
+          ? AESP_MODELS
+          : AESP_MODELS.filter((m) => String(m.tier) === activeTierFilter);
+
+        scaleVisualizer.innerHTML = AESP_MODELS.map((m) => {
+          const isMatch = activeTierFilter === 'all' || String(m.tier) === activeTierFilter;
+          const isActive = m.id === highlightedModelId;
+          const boxH = Math.round((m.h / 2040) * 144);
+          const boxW = Math.max(46, Math.round((m.l / 2280) * 96));
+
+          return `
+            <button type="button" data-scale-id="${m.id}" class="scale-unit-btn flex flex-col items-center group transition-opacity ${isMatch ? 'opacity-100' : 'opacity-25'}">
+              <div class="relative rounded-lg border-2 flex flex-col justify-between p-1.5 transition-all ${isActive ? 'bg-brandblue-900 border-brandgreen-500 shadow-lg scale-[1.03]' : 'bg-surface border-slate-300 group-hover:border-brandblue-700'}" style="width:${boxW}px; height:${boxH}px;">
+                <div class="flex justify-between items-center">
+                  <span class="w-1.5 h-1.5 rounded-full ${isActive ? 'bg-brandgreen-400' : 'bg-brandgreen-600'}"></span>
+                  <span class="text-[8px] font-bold ${isActive ? 'text-brandgreen-400' : 'text-slate-500'}">${m.tier}F</span>
+                </div>
+                <div class="space-y-1 my-auto">
+                  ${Array.from({ length: m.tier }).map(() => `<div class="h-1.5 rounded-sm ${isActive ? 'bg-white/25' : 'bg-slate-300'}"></div>`).join('')}
+                </div>
+                <div class="text-[8px] font-bold text-center ${isActive ? 'text-white' : 'text-brandblue-950'}">${m.h}mm</div>
+              </div>
+              <div class="mt-2.5 text-center">
+                <div class="text-xs font-extrabold ${isActive ? 'text-brandgreen-600' : 'text-brandblue-950'}">${m.id}</div>
+                <div class="text-[10px] text-slate-500 font-medium">${(m.minCmh / 1000).toFixed(1)}k–${(m.maxCmh / 1000).toFixed(1)}k</div>
+              </div>
+            </button>
+          `;
+        }).join('');
+
+        scaleVisualizer.querySelectorAll('.scale-unit-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            highlightedModelId = btn.getAttribute('data-scale-id');
+            const m = AESP_MODELS.find((x) => x.id === highlightedModelId);
+            if (m) {
+              selectorState.airflowCmh = Math.round((m.minCmh + m.maxCmh) / 2);
+              renderSelector();
+            }
+            renderModelsSection();
+          });
+        });
+
+        specTableBody.innerHTML = filtered.map((m) => {
+          const isActive = m.id === highlightedModelId;
+          const minCfm = Math.round(m.minCmh * CMH_TO_CFM).toLocaleString();
+          const maxCfm = Math.round(m.maxCmh * CMH_TO_CFM).toLocaleString();
+          return `
+            <tr class="${isActive ? 'bg-brandgreen-100/50' : 'hover:bg-slate-50'} transition-colors">
+              <td class="py-3.5 px-4 font-extrabold text-brandblue-900">${m.id}</td>
+              <td class="py-3.5 px-4 font-semibold text-slate-700">${m.minCmh.toLocaleString()} – ${m.maxCmh.toLocaleString()}</td>
+              <td class="py-3.5 px-4 text-slate-600">${minCfm} – ${maxCfm}</td>
+              <td class="py-3.5 px-4 font-mono text-xs text-slate-700">${m.l} × ${m.w} × ${m.h} mm</td>
+              <td class="py-3.5 px-4 text-slate-600 text-xs">${m.power}</td>
+              <td class="py-3.5 px-4">
+                <span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-brandblue-100 text-brandblue-900">${m.tierLabel}</span>
+              </td>
+              <td class="py-3.5 px-4 text-right">
+                <button type="button" data-load-model="${m.id}" class="load-model-btn px-3 py-1.5 rounded-lg bg-brandblue-900 hover:bg-brandgreen-600 text-white text-xs font-bold transition-colors">
+                  Select
+                </button>
+              </td>
+            </tr>
+          `;
+        }).join('');
+
+        specTableBody.querySelectorAll('.load-model-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const m = AESP_MODELS.find((x) => x.id === btn.getAttribute('data-load-model'));
+            if (m) {
+              highlightedModelId = m.id;
+              selectorState.airflowCmh = Math.round((m.minCmh + m.maxCmh) / 2);
+              renderSelector();
+              renderModelsSection();
+              document.getElementById('selector').scrollIntoView({ behavior: 'smooth' });
+            }
+          });
+        });
+      }
+
+      document.querySelectorAll('.tier-filter-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          activeTierFilter = btn.getAttribute('data-tier');
+          document.querySelectorAll('.tier-filter-btn').forEach((b) => {
+            const active = b.getAttribute('data-tier') === activeTierFilter;
+            b.className = active
+              ? 'tier-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-brandblue-900 text-white transition-colors'
+              : 'tier-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold text-slate-600 hover:text-brandblue-900 transition-colors';
+          });
+          renderModelsSection();
+        });
+      });
+
+      // ============================================================
+      // 6. INTERACTIVE 5-STAGE WORKING PRINCIPLE
+      // ============================================================
+      let activeStageIndex = 0;
+      let tourTimer = null;
+      const stageCards = document.getElementById('stageCards');
+      const autoTourBtn = document.getElementById('autoTourBtn');
+      const autoTourIcon = document.getElementById('autoTourIcon');
+      const autoTourLabel = document.getElementById('autoTourLabel');
+
+      function renderStages() {
+        for (let i = 0; i < 5; i++) {
+          const g = document.getElementById(`svgStage${i + 1}`);
+          if (g) {
+            const rect = g.querySelector('rect');
+            if (rect) {
+              rect.setAttribute('stroke-width', i === activeStageIndex ? '3.2' : '1.5');
+              rect.setAttribute('opacity', i === activeStageIndex ? '1' : '0.55');
+            }
+          }
+        }
+
+        stageCards.innerHTML = STAGES.map((st, idx) => {
+          const active = idx === activeStageIndex;
+          return `
+            <button type="button" data-stage-idx="${idx}" class="stage-card-btn text-left p-4 rounded-xl border transition-all ${active ? 'bg-brandblue-900 text-white border-brandgreen-400 shadow-lg' : 'bg-white text-brandblue-950 border-blue-200/90 shadow-sm hover:border-brandblue-500'}">
+              <div class="text-xs font-extrabold ${active ? 'text-brandgreen-400' : 'text-brandgreen-600'}">STAGE ${st.num}</div>
+              <div class="text-sm font-bold mt-1">${st.title}</div>
+              <p class="text-xs mt-1.5 leading-relaxed ${active ? 'text-sky-100' : 'text-slate-600'}">${st.desc}</p>
+            </button>
+          `;
+        }).join('');
+
+        stageCards.querySelectorAll('.stage-card-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            activeStageIndex = Number(btn.getAttribute('data-stage-idx'));
+            renderStages();
+          });
+        });
+      }
+
+      for (let i = 0; i < 5; i++) {
+        const g = document.getElementById(`svgStage${i + 1}`);
+        if (g) {
+          g.addEventListener('click', () => {
+            activeStageIndex = i;
+            renderStages();
+          });
+        }
+      }
+
+      autoTourBtn.addEventListener('click', () => {
+        if (tourTimer) {
+          clearInterval(tourTimer);
+          tourTimer = null;
+          autoTourIcon.textContent = '▶';
+          autoTourLabel.textContent = 'Auto-Step Tour';
+        } else {
+          autoTourIcon.textContent = '⏸';
+          autoTourLabel.textContent = 'Pause Tour';
+          tourTimer = setInterval(() => {
+            activeStageIndex = (activeStageIndex + 1) % 5;
+            renderStages();
+          }, 2200);
+        }
+      });
+
+      // ============================================================
+      // 7. APPLICATIONS TABS
+      // ============================================================
+      let activeAppKey = 'kitchen';
+      const appTabPanel = document.getElementById('appTabPanel');
+
+      function renderAppTab() {
+        const data = APPLICATIONS[activeAppKey];
+        appTabPanel.innerHTML = `
+          <div class="lg:col-span-7 space-y-4">
+            <span class="inline-block px-4 py-1.5 rounded-full bg-brandgreen-100 text-brandgreen-500 text-base sm:text-lg font-extrabold tracking-tight">${data.badge}</span>
+            <h3 class="text-xl sm:text-2xl font-extrabold text-brandblue-900">${data.title}</h3>
+            <p class="text-slate-600 text-sm sm:text-base leading-relaxed">${data.desc}</p>
+            <ul class="space-y-2 pt-1">
+              ${data.points.map((pt) => `
+                <li class="flex items-start gap-2.5 text-sm text-brandblue-950 font-medium">
+                  <span class="w-5 h-5 rounded-full bg-brandgreen-100 text-brandgreen-700 flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">✓</span>
+                  <span>${pt}</span>
+                </li>
+              `).join('')}
+            </ul>
+            <div class="pt-2">
+              <button id="sizeForAppBtn" type="button" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-brandblue-900 hover:bg-brandgreen-600 text-white text-xs font-bold transition-colors">
+                Size Model for This Application (${data.sampleCmh.toLocaleString()} CMH Sample) →
+              </button>
+            </div>
+          </div>
+          <div class="lg:col-span-5 bg-brandblue-900 rounded-2xl p-6 text-white space-y-4 border border-brandblue-700">
+            <div class="text-xs font-bold uppercase tracking-wider text-brandgreen-400">Typical System Layout</div>
+            <div class="space-y-2.5 text-xs">
+              <div class="flex items-center gap-3 bg-white/10 p-3 rounded-xl border border-white/15">
+                <span class="w-6 h-6 rounded-lg bg-amber-500/20 text-amber-300 font-bold flex items-center justify-center">1</span>
+                <span>Source Capture Hood / Extraction Duct</span>
+              </div>
+              <div class="flex items-center gap-3 bg-brandgreen-600/30 p-3 rounded-xl border border-brandgreen-400/50">
+                <span class="w-6 h-6 rounded-lg bg-brandgreen-600 text-white font-bold flex items-center justify-center">2</span>
+                <span class="font-bold">AIRoTAKE AESP Unit (≥91% Capture)</span>
+              </div>
+              <div class="flex items-center gap-3 bg-white/10 p-3 rounded-xl border border-white/15">
+                <span class="w-6 h-6 rounded-lg bg-sky-500/30 text-sky-200 font-bold flex items-center justify-center">3</span>
+                <span>Optional Carbon / Ceramic / UV Odour Stage</span>
+              </div>
+              <div class="flex items-center gap-3 bg-white/10 p-3 rounded-xl border border-white/15">
+                <span class="w-6 h-6 rounded-lg bg-brandgreen-500/25 text-brandgreen-400 font-bold flex items-center justify-center">4</span>
+                <span>Exhaust Blower → Clean Outdoor Discharge</span>
+              </div>
+            </div>
+          </div>
+        `;
+
+        document.getElementById('sizeForAppBtn').addEventListener('click', () => {
+          selectorState.airflowCmh = data.sampleCmh;
+          selectorState.application = data.appVal;
+          appSelect.value = data.appVal;
+          renderSelector();
+          document.getElementById('selector').scrollIntoView({ behavior: 'smooth' });
+        });
+      }
+
+      document.querySelectorAll('.app-tab-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          activeAppKey = btn.getAttribute('data-app-tab');
+          document.querySelectorAll('.app-tab-btn').forEach((b) => {
+            const active = b.getAttribute('data-app-tab') === activeAppKey;
+            b.className = active
+              ? 'app-tab-btn px-4 py-2.5 rounded-xl text-sm font-bold bg-brandblue-900 text-white transition-colors'
+              : 'app-tab-btn px-4 py-2.5 rounded-xl text-sm font-bold bg-white text-slate-700 border border-slate-200 hover:border-brandgreen-500 transition-colors';
+          });
+          renderAppTab();
+        });
+      });
+
+      // ============================================================
+      // 8. FAQ ACCORDION
+      // ============================================================
+      const faqList = document.getElementById('faqList');
+      let openFaq = 0;
+
+      function renderFaqs() {
+        faqList.innerHTML = FAQS.map((item, idx) => {
+          const isOpen = idx === openFaq;
+          return `
+            <div class="bg-white rounded-xl border border-blue-200/90 shadow-sm overflow-hidden">
+              <button type="button" data-faq-idx="${idx}" class="faq-toggle-btn w-full px-5 py-4 text-left flex items-center justify-between gap-4 font-bold text-sm sm:text-base text-brandblue-950 hover:bg-brandblue-100/40 transition-colors">
+                <span>${item.q}</span>
+                <span class="text-brandgreen-600 text-lg font-bold shrink-0">${isOpen ? '−' : '+'}</span>
+              </button>
+              <div class="${isOpen ? 'block' : 'hidden'} px-5 pb-4 text-sm text-slate-600 leading-relaxed border-t border-slate-200/70 pt-3 bg-white">
+                ${item.a}
+              </div>
+            </div>
+          `;
+        }).join('');
+
+        faqList.querySelectorAll('.faq-toggle-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const idx = Number(btn.getAttribute('data-faq-idx'));
+            openFaq = openFaq === idx ? -1 : idx;
+            renderFaqs();
+          });
+        });
+      }
+
+      // ============================================================
+      // 9. PERFORMANCE CURVES (Chart.js - Grounded Catalogue Page 6)
+      // ============================================================
+      function initPerformanceCharts() {
+        if (typeof Chart === 'undefined') return;
+        const effCtx = document.getElementById('efficiencyChart');
+        const pressCtx = document.getElementById('pressureChart');
+
+        if (effCtx) {
+          new Chart(effCtx, {
+            type: 'line',
+            data: {
+              labels: ['80% Airflow', '100% Rated', '120% Airflow'],
+              datasets: [{
+                label: 'Purification Efficiency (%)',
+                data: [97, 91, 78],
+                borderColor: '#2EAA2E',
+                backgroundColor: 'rgba(46, 170, 46, 0.12)',
+                borderWidth: 3,
+                pointBackgroundColor: '#0B3D91',
+                pointRadius: 5,
+                fill: true,
+                tension: 0.25,
+              }],
+            },
+            options: {
+              responsive: true,
+              maintainAspectRatio: false,
+              plugins: { legend: { display: false } },
+              scales: {
+                y: { min: 40, max: 100, title: { display: true, text: 'Efficiency (%)' } },
+              },
+            },
+          });
+        }
+
+        if (pressCtx) {
+          new Chart(pressCtx, {
+            type: 'line',
+            data: {
+              labels: ['80% Airflow', '100% Rated', '120% Airflow'],
+              datasets: [{
+                label: 'ESP Pressure Drop (Pa)',
+                data: [29, 69, 100],
+                borderColor: '#0B3D91',
+                backgroundColor: 'rgba(0, 136, 232, 0.12)',
+                borderWidth: 3,
+                pointBackgroundColor: '#2EAA2E',
+                pointRadius: 5,
+                fill: true,
+                tension: 0.25,
+              }],
+            },
+            options: {
+              responsive: true,
+              maintainAspectRatio: false,
+              plugins: { legend: { display: false } },
+              scales: {
+                y: { min: 0, max: 110, title: { display: true, text: 'Pressure Drop (Pa)' } },
+              },
+            },
+          });
+        }
+      }
+
+      // ============================================================
+      // 10. QUOTE FORM & IN-PAGE MODAL
+      // ============================================================
+      const quoteForm = document.getElementById('quoteForm');
+      const formError = document.getElementById('formError');
+      const quoteModal = document.getElementById('quoteModal');
+      const modalSummary = document.getElementById('modalSummary');
+      const modalWhatsappBtn = document.getElementById('modalWhatsappBtn');
+      const closeModalBtn = document.getElementById('closeModalBtn');
+
+      // Paste your Apps Script Web App URL for "Airotake customer inquiry data" here when deploying:
+      const DEFAULT_ENQUIRY_WEBHOOK_URL = 'https://script.google.com/macros/s/AKfycbz9zCgNel1SFIceOjDVEJOGe1027GpZPrNwVnbkmcQckCZHVvfxFmQEAsuTFXTfLx6DGQ/exec';
+      const ENQUIRY_WEBHOOK_KEY = 'airotake_enquiry_webhook_v2';
+
+      function getEnquiryWebhook() {
+        try {
+          return localStorage.getItem(ENQUIRY_WEBHOOK_KEY) || DEFAULT_ENQUIRY_WEBHOOK_URL;
+        } catch (err) {
+          return DEFAULT_ENQUIRY_WEBHOOK_URL;
+        }
+      }
+
+      const enquiryWebhookInput = document.getElementById('enquiryWebhookInput');
+      if (enquiryWebhookInput) enquiryWebhookInput.value = getEnquiryWebhook();
+      const saveEnquiryWebhookBtn = document.getElementById('saveEnquiryWebhookBtn');
+      if (saveEnquiryWebhookBtn) {
+        saveEnquiryWebhookBtn.addEventListener('click', () => {
+          const u = enquiryWebhookInput.value.trim();
+          try { localStorage.setItem(ENQUIRY_WEBHOOK_KEY, u); } catch (err) {}
+          document.getElementById('webhookSavedMsg').classList.remove('hidden');
+        });
+      }
+
+      quoteForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const name = document.getElementById('qName').value.trim();
+        const company = document.getElementById('qCompany').value.trim();
+        const phone = document.getElementById('qPhone').value.trim();
+        const email = document.getElementById('qEmail').value.trim();
+        const airflow = document.getElementById('qAirflow').value.trim() || 'Not specified';
+        const projectType = document.getElementById('qProjectType').value;
+        const message = document.getElementById('qMessage').value.trim();
+
+        if (!name || !phone || !email) {
+          formError.textContent = 'Please fill in your Name, Phone/WhatsApp, and Email address.';
+          formError.classList.remove('hidden');
+          return;
+        }
+        formError.classList.add('hidden');
+
+        const webhookUrl = getEnquiryWebhook();
+        const submitBtn = document.getElementById('btnSubmit');
+        let syncedSheet = false;
+        if (webhookUrl && webhookUrl.startsWith('https://')) {
+          try {
+            if (submitBtn) {
+              submitBtn.textContent = 'Submitting...';
+              submitBtn.disabled = true;
+            }
+            const formData = {
+              name,
+              company,
+              email,
+              phone,
+              airflow,
+              projectType,
+              message,
+            };
+            await fetch(webhookUrl, {
+              method: 'POST',
+              mode: 'no-cors',
+              headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+              body: JSON.stringify(formData),
+            });
+            syncedSheet = true;
+          } catch (err) {
+          } finally {
+            if (submitBtn) {
+              submitBtn.textContent = 'Submit Enquiry';
+              submitBtn.disabled = false;
+            }
+          }
+        }
+
+        modalSummary.textContent = syncedSheet
+          ? `Thank you, ${name}. Your enquiry (${projectType} · ${airflow}) has been submitted to Team AIRoTAKE. You can also message us directly on WhatsApp (+91 6302 104 702) for an immediate quotation.`
+          : `Thank you, ${name}. Your enquiry (${projectType} · ${airflow}) is ready. Click below to send it directly to Team AIRoTAKE on WhatsApp (+91 6302 104 702) for a same-day quotation.`;
+        const waText = `New AIRoTAKE Enquiry\nName: ${name}\nCompany: ${company || 'N/A'}\nPhone: ${phone}\nEmail: ${email}\nAirflow: ${airflow}\nProject Type: ${projectType}\nNotes: ${message || 'N/A'}`;
+        modalWhatsappBtn.href = `https://wa.me/916302104702?text=${encodeURIComponent(waText)}`;
+        if (typeof window.gtag === 'function') { window.gtag('event', 'generate_lead', { project_type: projectType, airflow: airflow }); }
+        quoteModal.classList.remove('hidden');
+        quoteForm.reset();
+      });
+
+      closeModalBtn.addEventListener('click', () => quoteModal.classList.add('hidden'));
+      quoteModal.addEventListener('click', (e) => {
+        if (e.target === quoteModal) quoteModal.classList.add('hidden');
+      });
+
+      // ============================================================
+      // 10B. GOOGLE SHEET LIVE CMS & WEEKLY INSIGHTS STUDIO
+      // ============================================================
+      // Paste your Published Google Sheet CSV URL here when deploying to Vercel/GitHub:
+      const DEFAULT_GOOGLE_SHEET_CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vRXcLeUhWn-RNJ8s1C_x0jSg68a_LPWFPpmjKsOESvzI8zQQ3Rwu-JM6y1O-rKwtOvZa2GjHAaJsoc0/pub?gid=246315088&single=true&output=csv';
+      const BLOG_STORAGE_KEY = 'airotake_weekly_articles_v2';
+      const SHEET_URL_STORAGE_KEY = 'airotake_sheet_csv_url_v1';
+
+      const IMAGE_PRESETS = {
+        front: './assets/esp_unit_front.jpg',
+        kitchen: './assets/kitchen_install.jpg',
+        door: './assets/esp_open_door.jpg',
+        smart: './assets/smart_esp.jpg',
+      };
+
+      const DEFAULT_ARTICLES = [
+        {
+          id: 'art-1',
+          title: 'Domestic Chimney vs Commercial Kitchen ESP: Why Restaurants Need Electrostatic Filtration',
+          category: 'Kitchen Exhaust',
+          keywords: ['Commercial Kitchen ESP', 'Smoke Control', 'FSSAI Compliance', 'Grease Filtration'],
+          date: '2026-11-20',
+          readTime: '4 min read',
+          image: IMAGE_PRESETS.kitchen,
+          imageKey: 'kitchen',
+          excerpt: 'Understand why baffle filters alone cannot stop fine cooking smoke and grease mist—and how an AIRoTAKE ESP achieves ≥91% capture with <100 Pa pressure drop.',
+          content: 'Commercial Indian kitchens generate dense oil fumes, tandoor soot, and fine smoke aerosols (0.1 to 10 microns) that pass straight through standard baffle filters.\n\nAn AIRoTAKE Electrostatic Precipitator (ESP) ionizes these sub-micron particles using a controlled high-voltage field and captures them on grounded washable aluminum collector plates.\n\nKey benefits for restaurant owners:\n1. Cleaner exhaust discharge supporting FSSAI & local compliance.\n2. Washable collector cells eliminate recurring disposable filter costs.\n3. Low system resistance (<100 Pa) protects exhaust blowers and reduces power bills.',
+        },
+        {
+          id: 'art-2',
+          title: 'How to Size Your Commercial Kitchen ESP in CMH & CFM (AESP 35 to AESP 420)',
+          category: 'Sizing Guide',
+          keywords: ['CMH Sizing', 'CFM Calculator', 'AESP Series', 'MEP Consultants'],
+          date: '2026-11-13',
+          readTime: '5 min read',
+          image: IMAGE_PRESETS.front,
+          imageKey: 'front',
+          excerpt: 'A quick engineering walkthrough for MEP consultants and kitchen contractors on matching hood exhaust airflow to single-floor, double-floor, or modular parallel AESP units.',
+          content: 'Correct ESP sizing depends on matching your exhaust hood airflow (in CMH or CFM) to the optimal face velocity across the collector cells.\n\nSingle AIRoTAKE units cover 3,000 CMH (AESP 35) up to 42,500 CMH (AESP 420) on a standard 220/240V 50Hz single-phase supply.\n\nFor central hotel kitchens or food courts exceeding 42,500 CMH, multiple identical AESP units are linked in parallel so each unit handles an equal share of the exhaust load. Use our Model Selector tool above for an instant recommendation.',
+        },
+        {
+          id: 'art-3',
+          title: 'Smart ESP Energy Monitoring & Odour Control for Mall Food Courts',
+          category: 'Odour Control',
+          keywords: ['Odour Control', 'Activated Carbon V-Bank', 'Smart ESP', 'Food Courts'],
+          date: '2026-11-06',
+          readTime: '3 min read',
+          image: IMAGE_PRESETS.smart,
+          imageKey: 'smart',
+          excerpt: 'Learn how combining AIRoTAKE ESP with Activated Carbon V-Banks and the optional Smart Life WiFi energy monitor gives facility teams total visibility.',
+          content: 'In mall food courts and dense urban cloud kitchens, visible smoke removal is step one—neutralizing lingering spice and grilling odours is step two.\n\nPairing an AIRoTAKE AESP unit with a downstream Activated Carbon V-Bank or UV-Ozone stage breaks down odorous VOCs before discharge.\n\nWith the optional Smart ESP Energy Monitor accessory, facility engineers can also track real-time Voltage, Current, Active Power (W), cumulative kWh, and Power Factor remotely on Android or iOS via the Smart Life App.',
+        },
+      ];
+
+      const WEEKLY_TEMPLATES = {
+        guide: {
+          title: 'Commercial Kitchen Exhaust Guide: Controlling Smoke & Oil Mist Effectively',
+          category: 'Kitchen Exhaust',
+          keywords: 'Kitchen Exhaust, Oil Mist, Electrostatic Precipitator, Clean Air',
+          readTime: '4 min read',
+          excerpt: 'Practical engineering tips on hood capture velocity, washable ESP collector cells, and keeping kitchen ductwork grease-free.',
+          content: 'Introduction:\nCommercial kitchens operating tandoors, woks, and fryers face constant smoke and grease buildup inside exhaust ducts.\n\nWhy AIRoTAKE ESP Works:\n- ≥91% particulate filtration efficiency with <100 Pa system resistance.\n- Slide-out washable cells with zero recurring filter replacement cost.\n- Backed by 1.5 Years Warranty and 6 Months electrical component replacement guarantee.\n\nNeed Sizing Help?\nContact Team AIRoTAKE on +91 6302 104 702 or use our Model Selector above.',
+        },
+        case: {
+          title: 'Project Spotlight: Modular AIRoTAKE AESP Installation for High-Volume Kitchen',
+          category: 'Sizing Guide',
+          keywords: 'Case Study, Modular ESP, Greater Noida, Commercial Kitchen',
+          readTime: '3 min read',
+          excerpt: 'How our Greater Noida engineering team delivered a compact, low-noise ESP exhaust retrofit within a 2-week lead time.',
+          content: 'Project Challenge:\nA busy commercial kitchen needed to eliminate visible exhaust smoke and grease droplets in a tight ceiling void.\n\nAIRoTAKE Solution:\nWe supplied a compact AESP Series unit sized precisely to the hood exhaust CMH, complete with key-locked service access and digital voltage monitoring.\n\nResult:\nClean outdoor discharge, reduced duct cleaning frequency, and smooth 24/7 operation.',
+        },
+        maint: {
+          title: 'Monthly ESP Maintenance Checklist: Washing Your AIRoTAKE Collector Cells',
+          category: 'Maintenance',
+          keywords: 'ESP Cleaning, Washable Cells, Kitchen Maintenance, Warranty',
+          readTime: '3 min read',
+          excerpt: 'Simple step-by-step cleaning routine to maintain peak ≥91% efficiency and extend the service life of your electrostatic precipitator.',
+          content: 'Step 1: Switch off main power and wait 2 minutes before unlocking the front access door.\nStep 2: Slide out the coarse pre-filter and electrostatic collector cells.\nStep 3: Soak cells in warm water with mild alkaline detergent for 20–30 minutes, then rinse thoroughly.\nStep 4: Allow cells to dry completely before sliding back into the housing and powering ON.\n\nRemember: Every AIRoTAKE unit includes One Free Cleaning Service within the warranty period!',
+        },
+      };
+
+      let blogArticles = [];
+      let activeBlogCat = 'All';
+      let blogSearchQuery = '';
+      let currentReaderId = null;
+      let uploadedCoverDataUrl = '';
+
+      function countWords(text) {
+        const clean = String(text || '').trim();
+        return clean ? clean.split(/\s+/).length : 0;
+      }
+
+      // RFC-4180 compliant CSV parser for Google Sheets Published CSV
+      function parseCsv(text) {
+        const rows = [];
+        let row = [];
+        let cell = '';
+        let inQuotes = false;
+        for (let i = 0; i < text.length; i++) {
+          const ch = text[i];
+          const next = text[i + 1];
+          if (inQuotes) {
+            if (ch === '"' && next === '"') {
+              cell += '"';
+              i++;
+            } else if (ch === '"') {
+              inQuotes = false;
+            } else {
+              cell += ch;
+            }
+          } else {
+            if (ch === '"') {
+              inQuotes = true;
+            } else if (ch === ',') {
+              row.push(cell);
+              cell = '';
+            } else if (ch === '\n' || (ch === '\r' && next === '\n')) {
+              if (ch === '\r') i++;
+              row.push(cell);
+              rows.push(row);
+              row = [];
+              cell = '';
+            } else {
+              cell += ch;
+            }
+          }
+        }
+        if (cell.length > 0 || row.length > 0) {
+          row.push(cell);
+          rows.push(row);
+        }
+        return rows;
+      }
+
+      function articlesFromCsv(csvText) {
+        const rows = parseCsv(csvText).filter((r) => r.some((c) => String(c || '').trim() !== ''));
+        if (rows.length < 2) return [];
+        const headers = rows[0].map((h) => String(h || '').trim().toLowerCase());
+        const idx = (name) => headers.findIndex((h) => h === name || h.includes(name));
+        const iDate = idx('date');
+        const iTitle = idx('title');
+        const iCat = idx('category');
+        const iKw = idx('keyword');
+        const iRead = idx('read');
+        const iImg = idx('image');
+        const iExc = idx('excerpt');
+        const iBody = idx('content');
+        const iStatus = idx('status');
+
+        const parsed = [];
+        for (let r = 1; r < rows.length; r++) {
+          const cols = rows[r];
+          const title = iTitle >= 0 ? String(cols[iTitle] || '').trim() : '';
+          if (!title) continue;
+          const status = iStatus >= 0 ? String(cols[iStatus] || '').trim().toLowerCase() : 'published';
+          if (status && status !== 'published' && status !== 'live' && status !== 'yes') continue;
+
+          const rawImg = iImg >= 0 ? String(cols[iImg] || '').trim() : '';
+          const presetOrder = [IMAGE_PRESETS.kitchen, IMAGE_PRESETS.front, IMAGE_PRESETS.smart, IMAGE_PRESETS.door];
+          let image = '';
+          if (rawImg.startsWith('http') || rawImg.startsWith('data:')) {
+            const gdMatch = rawImg.match(/drive\.google\.com\/(?:file\/d\/|open\?id=|uc\?[^#]*id=)([a-zA-Z0-9_-]+)/);
+            image = gdMatch ? `https://lh3.googleusercontent.com/d/${gdMatch[1]}` : rawImg;
+          } else if (rawImg && IMAGE_PRESETS[rawImg.toLowerCase()]) {
+            image = IMAGE_PRESETS[rawImg.toLowerCase()];
+          } else {
+            image = presetOrder[(r - 1) % presetOrder.length];
+          }
+
+          const kwRaw = iKw >= 0 ? String(cols[iKw] || '') : '';
+          const keywords = kwRaw.split(',').map((k) => k.trim()).filter(Boolean);
+
+          parsed.push({
+            id: 'sheet-' + r + '-' + Date.now(),
+            date: (iDate >= 0 && cols[iDate]) ? String(cols[iDate]).trim() : new Date().toISOString().slice(0, 10),
+            title,
+            category: (iCat >= 0 && cols[iCat]) ? String(cols[iCat]).trim() : 'Kitchen Exhaust',
+            keywords,
+            readTime: (iRead >= 0 && cols[iRead]) ? String(cols[iRead]).trim() : '4 min read',
+            image,
+            excerpt: (iExc >= 0 && cols[iExc]) ? String(cols[iExc]).trim() : title,
+            content: (iBody >= 0 && cols[iBody]) ? String(cols[iBody]).trim().replace(/\\n/g, '\n') : '',
+          });
+        }
+        return parsed;
+      }
+
+      function saveArticles() {
+        try {
+          localStorage.setItem(BLOG_STORAGE_KEY, JSON.stringify(blogArticles));
+        } catch (err) {}
+      }
+
+      async function syncFromGoogleSheet(url, showStatus) {
+        const statusEl = document.getElementById('sheetSyncStatus');
+        if (!url || !url.startsWith('https://')) {
+          if (showStatus && statusEl) {
+            statusEl.textContent = 'Please enter a valid https:// Published Google Sheet CSV URL.';
+            statusEl.className = 'mt-2 text-xs font-semibold px-3 py-2 rounded-lg bg-red-50 text-red-600 border border-red-200';
+          }
+          return false;
+        }
+        try {
+          if (showStatus && statusEl) {
+            statusEl.textContent = 'Fetching live rows from Google Sheet...';
+            statusEl.className = 'mt-2 text-xs font-semibold px-3 py-2 rounded-lg bg-brandblue-100 text-brandblue-900';
+          }
+          const resp = await fetch(url);
+          if (!resp.ok) throw new Error('HTTP ' + resp.status);
+          const csv = await resp.text();
+          const sheetPosts = articlesFromCsv(csv);
+          if (sheetPosts.length === 0) {
+            throw new Error('No Published rows found in CSV.');
+          }
+          blogArticles = sheetPosts;
+          saveArticles();
+          try { localStorage.setItem(SHEET_URL_STORAGE_KEY, url); } catch (e) {}
+          renderBlogGrid();
+          if (showStatus && statusEl) {
+            statusEl.textContent = `Success! Synced ${sheetPosts.length} live article(s) from your Google Sheet.`;
+            statusEl.className = 'mt-2 text-xs font-semibold px-3 py-2 rounded-lg bg-brandgreen-100 text-brandgreen-700 border border-brandgreen-400/40';
+          }
+          return true;
+        } catch (err) {
+          if (showStatus && statusEl) {
+            statusEl.textContent = 'Could not load that URL right now. Ensure the sheet is Published to Web as CSV (File → Share → Publish to web → CSV), or test using "Test Local CSV File".';
+            statusEl.className = 'mt-2 text-xs font-semibold px-3 py-2 rounded-lg bg-amber-50 text-amber-800 border border-amber-200';
+          }
+          return false;
+        }
+      }
+
+      function loadArticles() {
+        let savedSheetUrl = DEFAULT_GOOGLE_SHEET_CSV_URL;
+        try {
+          const storedUrl = localStorage.getItem(SHEET_URL_STORAGE_KEY);
+          if (storedUrl) savedSheetUrl = storedUrl;
+        } catch (err) {}
+
+        const urlInput = document.getElementById('sheetCsvUrlInput');
+        if (urlInput && savedSheetUrl) urlInput.value = savedSheetUrl;
+
+        try {
+          const saved = localStorage.getItem(BLOG_STORAGE_KEY);
+          if (saved) {
+            const parsed = JSON.parse(saved);
+            if (Array.isArray(parsed) && parsed.length > 0) {
+              blogArticles = parsed;
+            }
+          }
+        } catch (err) {}
+
+        if (blogArticles.length === 0) {
+          blogArticles = DEFAULT_ARTICLES.slice();
+        }
+
+        if (savedSheetUrl) {
+          syncFromGoogleSheet(savedSheetUrl, false);
+        }
+      }
+
+      const blogGrid = document.getElementById('blogGrid');
+      const articleReaderModal = document.getElementById('articleReaderModal');
+      const blogAdminModal = document.getElementById('blogAdminModal');
+
+      function renderBlogGrid() {
+        const q = blogSearchQuery.toLowerCase();
+        const list = blogArticles.filter((a) => {
+          const catOk = activeBlogCat === 'All' || a.category === activeBlogCat;
+          if (!catOk) return false;
+          if (!q) return true;
+          const hay = [a.title, a.category, a.excerpt, (a.keywords || []).join(' ')].join(' ').toLowerCase();
+          return hay.includes(q);
+        });
+
+        if (list.length === 0) {
+          blogGrid.innerHTML = `<div class="col-span-full text-center py-10 bg-surface rounded-2xl border border-slate-200 text-sm text-slate-500">No articles match your filter. Add a new row in your Google Sheet or click <strong>Google Sheet Sync &amp; Post</strong>!</div>`;
+          return;
+        }
+
+        blogGrid.innerHTML = list.map((art) => {
+          const kwList = Array.isArray(art.keywords) ? art.keywords : [];
+          const words = countWords(art.content);
+          return `
+            <article class="bg-white rounded-2xl border border-blue-200/90 overflow-hidden shadow-sm hover:shadow-md transition-all flex flex-col">
+              <div class="aspect-[16/10] bg-slate-200 overflow-hidden">
+                <img src="${art.image}" alt="${art.title.replace(/"/g, '&quot;')}" class="w-full h-full object-cover" />
+              </div>
+              <div class="p-5 flex-1 flex flex-col">
+                <div class="flex items-center justify-between gap-2 text-[11px] mb-2">
+                  <span class="px-2.5 py-0.5 rounded-full bg-brandgreen-100 text-brandgreen-700 font-bold">${art.category}</span>
+                </div>
+                <h3 class="text-base font-extrabold text-brandblue-950 leading-snug">${art.title}</h3>
+                <p class="text-xs text-slate-600 mt-2 leading-relaxed flex-1">${art.excerpt}</p>
+                ${kwList.length ? `<div class="flex flex-wrap gap-1 mt-3">${kwList.slice(0, 4).map((k) => `<span class="px-2 py-0.5 rounded-md bg-white border border-slate-200 text-[10px] font-semibold text-brandblue-900">#${k}</span>`).join('')}</div>` : ''}
+                <div class="mt-4 pt-3 border-t border-slate-200/80 flex items-center justify-between">
+                  <button type="button" data-read-art="${art.id}" class="read-art-btn text-xs font-bold text-brandblue-900 hover:text-brandgreen-600 transition-colors">
+                    Read Full Article →
+                  </button>
+                  <span class="text-[11px] text-slate-400 font-medium">${art.readTime}</span>
+                </div>
+              </div>
+            </article>
+          `;
+        }).join('');
+
+        blogGrid.querySelectorAll('.read-art-btn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const art = blogArticles.find((a) => a.id === btn.getAttribute('data-read-art'));
+            if (!art) return;
+            currentReaderId = art.id;
+            document.getElementById('readerImg').src = art.image;
+            document.getElementById('readerCat').textContent = art.category;
+            document.getElementById('readerMeta').textContent = `${art.readTime}`;
+            document.getElementById('readerTitle').textContent = art.title;
+            const kwBox = document.getElementById('readerKeywords');
+            kwBox.innerHTML = (art.keywords || []).map((k) => `<span class="px-2.5 py-0.5 rounded-full bg-brandblue-100 text-brandblue-900 text-[11px] font-bold">#${k}</span>`).join('');
+            document.getElementById('readerBody').textContent = art.content;
+            document.getElementById('readerWaShare').href = `https://wa.me/916302104702?text=${encodeURIComponent('Hello Team AIRoTAKE, I read your article "' + art.title + '" and have a query.')}`;
+            articleReaderModal.classList.remove('hidden');
+          });
+        });
+      }
+
+      document.getElementById('blogSearchInput').addEventListener('input', (e) => {
+        blogSearchQuery = e.target.value.trim();
+        renderBlogGrid();
+      });
+
+      document.querySelectorAll('.blog-cat-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          activeBlogCat = btn.getAttribute('data-blog-cat');
+          document.querySelectorAll('.blog-cat-btn').forEach((b) => {
+            const active = b.getAttribute('data-blog-cat') === activeBlogCat;
+            b.className = active
+              ? 'blog-cat-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-brandblue-900 text-white transition-colors'
+              : 'blog-cat-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-surface text-slate-700 border border-slate-200 hover:border-brandblue-500 transition-colors';
+          });
+          renderBlogGrid();
+        });
+      });
+
+      document.getElementById('closeReaderBtn').addEventListener('click', () => articleReaderModal.classList.add('hidden'));
+      articleReaderModal.addEventListener('click', (e) => {
+        if (e.target === articleReaderModal) articleReaderModal.classList.add('hidden');
+      });
+
+
+
+      // Modal Tabs (Sheet Sync vs Quick Draft)
+      const tabSheetConnectBtn = document.getElementById('tabSheetConnectBtn');
+      const tabQuickDraftBtn = document.getElementById('tabQuickDraftBtn');
+      const sheetConnectPanel = document.getElementById('sheetConnectPanel');
+      const quickDraftPanel = document.getElementById('quickDraftPanel');
+
+      function setBlogModalTab(tab) {
+        if (tab === 'sheet') {
+          sheetConnectPanel.classList.remove('hidden');
+          quickDraftPanel.classList.add('hidden');
+          tabSheetConnectBtn.className = 'flex-1 sm:flex-none px-4 py-2 rounded-lg text-xs font-bold bg-brandblue-900 text-white transition-colors';
+          tabQuickDraftBtn.className = 'flex-1 sm:flex-none px-4 py-2 rounded-lg text-xs font-bold text-slate-600 hover:text-brandblue-900 transition-colors';
+        } else {
+          sheetConnectPanel.classList.add('hidden');
+          quickDraftPanel.classList.remove('hidden');
+          tabQuickDraftBtn.className = 'flex-1 sm:flex-none px-4 py-2 rounded-lg text-xs font-bold bg-brandblue-900 text-white transition-colors';
+          tabSheetConnectBtn.className = 'flex-1 sm:flex-none px-4 py-2 rounded-lg text-xs font-bold text-slate-600 hover:text-brandblue-900 transition-colors';
+        }
+      }
+
+      tabSheetConnectBtn.addEventListener('click', () => setBlogModalTab('sheet'));
+      tabQuickDraftBtn.addEventListener('click', () => setBlogModalTab('draft'));
+
+      const OWNER_PIN_KEY = 'airotake_owner_pin_v1';
+      const DEFAULT_OWNER_PIN = '2026';
+      const adminPinModal = document.getElementById('adminPinModal');
+      const adminPinInput = document.getElementById('adminPinInput');
+      const pinErrorMsg = document.getElementById('pinErrorMsg');
+
+      function getOwnerPin() {
+        try {
+          return localStorage.getItem(OWNER_PIN_KEY) || DEFAULT_OWNER_PIN;
+        } catch (err) {
+          return DEFAULT_OWNER_PIN;
+        }
+      }
+
+      function requestOwnerAccess() {
+        pinErrorMsg.classList.add('hidden');
+        adminPinInput.value = '';
+        adminPinModal.classList.remove('hidden');
+        setTimeout(() => adminPinInput.focus(), 50);
+      }
+
+      function openUnlockedAdminStudio() {
+        uploadedCoverDataUrl = '';
+        document.getElementById('blogFormError').classList.add('hidden');
+        document.getElementById('copyRowFeedback').classList.add('hidden');
+        document.getElementById('pinSavedMsg').classList.add('hidden');
+        setBlogModalTab('sheet');
+        blogAdminModal.classList.remove('hidden');
+      }
+
+      // Secret Trigger 1: Keyboard shortcut Ctrl + Shift + A
+      document.addEventListener('keydown', (e) => {
+        if ((e.ctrlKey || e.metaKey) && e.shiftKey && e.key.toLowerCase() === 'a') {
+          e.preventDefault();
+          requestOwnerAccess();
+        }
+      });
+
+      // Secret Trigger 2: 5 quick taps on © 2026 AIRoTAKE footer copyright (works on mobile too)
+      let secretTapCount = 0;
+      let secretTapTimer = null;
+      const ownerSecretTrigger = document.getElementById('ownerSecretTrigger');
+      if (ownerSecretTrigger) {
+        ownerSecretTrigger.addEventListener('click', () => {
+          secretTapCount++;
+          clearTimeout(secretTapTimer);
+          if (secretTapCount >= 5) {
+            secretTapCount = 0;
+            requestOwnerAccess();
+          } else {
+            secretTapTimer = setTimeout(() => { secretTapCount = 0; }, 1600);
+          }
+        });
+      }
+
+      document.getElementById('closePinModalBtn').addEventListener('click', () => adminPinModal.classList.add('hidden'));
+      adminPinModal.addEventListener('click', (e) => {
+        if (e.target === adminPinModal) adminPinModal.classList.add('hidden');
+      });
+
+      document.getElementById('adminPinForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (adminPinInput.value.trim() === getOwnerPin()) {
+          adminPinModal.classList.add('hidden');
+          openUnlockedAdminStudio();
+        } else {
+          pinErrorMsg.classList.remove('hidden');
+          adminPinInput.value = '';
+          adminPinInput.focus();
+        }
+      });
+
+      document.getElementById('saveNewPinBtn').addEventListener('click', () => {
+        const val = document.getElementById('newPinInput').value.trim();
+        if (val.length < 4) return;
+        try { localStorage.setItem(OWNER_PIN_KEY, val); } catch (err) {}
+        document.getElementById('newPinInput').value = '';
+        document.getElementById('pinSavedMsg').classList.remove('hidden');
+      });
+      document.getElementById('closeBlogAdminBtn').addEventListener('click', () => blogAdminModal.classList.add('hidden'));
+      blogAdminModal.addEventListener('click', (e) => {
+        if (e.target === blogAdminModal) blogAdminModal.classList.add('hidden');
+      });
+
+      document.getElementById('syncSheetNowBtn').addEventListener('click', () => {
+        const url = document.getElementById('sheetCsvUrlInput').value.trim();
+        syncFromGoogleSheet(url, true);
+      });
+
+      function downloadCsvTemplate() {
+        const esc = (v) => '"' + String(v || '').replace(/"/g, '""').replace(/\n/g, '\\n') + '"';
+        const header = ['Date', 'Title', 'Category', 'Keywords', 'ReadTime', 'ImageURL', 'Excerpt', 'Content', 'Status'].join(',');
+        const lines = DEFAULT_ARTICLES.map((a) => [
+          esc(a.date),
+          esc(a.title),
+          esc(a.category),
+          esc((a.keywords || []).join(', ')),
+          esc(a.readTime),
+          esc(a.imageKey || 'front'),
+          esc(a.excerpt),
+          esc(a.content),
+          esc('Published'),
+        ].join(','));
+        const csvContent = [header].concat(lines).join('\n');
+        const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'airotake_blog_sheet_template.csv';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+      }
+
+            document.getElementById('modalDownloadTplBtn').addEventListener('click', downloadCsvTemplate);
+
+      document.getElementById('csvFileUploadInput').addEventListener('change', (e) => {
+        const file = e.target.files && e.target.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = () => {
+          const parsed = articlesFromCsv(String(reader.result || ''));
+          const statusEl = document.getElementById('sheetSyncStatus');
+          if (parsed.length > 0) {
+            blogArticles = parsed;
+            saveArticles();
+            renderBlogGrid();
+            
+            statusEl.textContent = `Loaded ${parsed.length} published article(s) from ${file.name}!`;
+            statusEl.className = 'mt-2 text-xs font-semibold px-3 py-2 rounded-lg bg-brandgreen-100 text-brandgreen-700 border border-brandgreen-400/40';
+          } else {
+            statusEl.textContent = 'No valid Published rows found in CSV. Use the template headers.';
+            statusEl.className = 'mt-2 text-xs font-semibold px-3 py-2 rounded-lg bg-red-50 text-red-600 border border-red-200';
+          }
+        };
+        reader.readAsText(file);
+      });
+
+      const bContentEl = document.getElementById('bContent');
+      const liveWordCountEl = document.getElementById('liveWordCount');
+      bContentEl.addEventListener('input', () => {
+        liveWordCountEl.textContent = `${countWords(bContentEl.value)} words`;
+      });
+
+      document.querySelectorAll('.blog-tpl-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const tpl = WEEKLY_TEMPLATES[btn.getAttribute('data-tpl')];
+          if (!tpl) return;
+          document.getElementById('bTitle').value = tpl.title;
+          document.getElementById('bKeywords').value = tpl.keywords;
+          document.getElementById('bCategory').value = tpl.category;
+          document.getElementById('bReadTime').value = tpl.readTime;
+          document.getElementById('bExcerpt').value = tpl.excerpt;
+          bContentEl.value = tpl.content;
+          liveWordCountEl.textContent = `${countWords(tpl.content)} words`;
+        });
+      });
+
+      document.getElementById('bImageUpload').addEventListener('change', (e) => {
+        const file = e.target.files && e.target.files[0];
+        if (!file) {
+          uploadedCoverDataUrl = '';
+          return;
+        }
+        const reader = new FileReader();
+        reader.onload = () => { uploadedCoverDataUrl = String(reader.result || ''); };
+        reader.readAsDataURL(file);
+      });
+
+      document.getElementById('copySheetRowBtn').addEventListener('click', () => {
+        const today = new Date().toISOString().slice(0, 10);
+        const cols = [
+          today,
+          document.getElementById('bTitle').value.trim() || 'Untitled Article',
+          document.getElementById('bCategory').value,
+          document.getElementById('bKeywords').value.trim() || 'Kitchen ESP, Clean Air',
+          document.getElementById('bReadTime').value.trim() || '4 min read',
+          document.getElementById('bImagePreset').value,
+          document.getElementById('bExcerpt').value.trim().replace(/\t|\n/g, ' '),
+          bContentEl.value.trim().replace(/\t/g, ' ').replace(/\n/g, '\\n'),
+          'Published',
+        ];
+        const tsv = cols.join('\t');
+        const fb = document.getElementById('copyRowFeedback');
+        const done = () => {
+          fb.textContent = 'Copied! Now open your Google Sheet, click an empty row in Column A, and press Ctrl+V (or Paste).';
+          fb.classList.remove('hidden');
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(tsv).then(done).catch(() => {
+            const ta = document.createElement('textarea');
+            ta.value = tsv;
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand('copy');
+            document.body.removeChild(ta);
+            done();
+          });
+        } else {
+          const ta = document.createElement('textarea');
+          ta.value = tsv;
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+          done();
+        }
+      });
+
+      document.getElementById('blogPublishForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const title = document.getElementById('bTitle').value.trim();
+        const keywords = document.getElementById('bKeywords').value.split(',').map((k) => k.trim()).filter(Boolean);
+        const category = document.getElementById('bCategory').value;
+        const readTime = document.getElementById('bReadTime').value.trim() || '4 min read';
+        const presetKey = document.getElementById('bImagePreset').value;
+        const excerpt = document.getElementById('bExcerpt').value.trim();
+        const content = bContentEl.value.trim();
+        const errBox = document.getElementById('blogFormError');
+
+        if (!title || !excerpt || !content) {
+          errBox.textContent = 'Please fill in Article Headline, Short Summary, and Full Article Content.';
+          errBox.classList.remove('hidden');
+          return;
+        }
+        errBox.classList.add('hidden');
+
+        const today = new Date().toISOString().slice(0, 10);
+        const newArt = {
+          id: 'art-' + Date.now(),
+          title,
+          category,
+          keywords,
+          date: today,
+          readTime,
+          image: uploadedCoverDataUrl || IMAGE_PRESETS[presetKey] || IMAGE_PRESETS.front,
+          excerpt,
+          content,
+        };
+        blogArticles.unshift(newArt);
+        saveArticles();
+        activeBlogCat = 'All';
+        renderBlogGrid();
+        document.getElementById('blogPublishForm').reset();
+        liveWordCountEl.textContent = '0 words';
+        uploadedCoverDataUrl = '';
+        blogAdminModal.classList.add('hidden');
+      });
+
+
+
+      // ============================================================
+      // 10C. CATALOGUE PDF DOWNLOAD HANDLER
+      // ============================================================
+      const CATALOGUE_PDF_SRC = "./assets/Airotake_ESP_Catalogue_2.0.pdf";
+      const catalogueToast = document.getElementById('catalogueToast');
+      let toastTimer = null;
+
+      function triggerCatalogueDownload() {
+        try {
+          if (CATALOGUE_PDF_SRC.startsWith('data:')) {
+            const parts = CATALOGUE_PDF_SRC.split(',');
+            const bin = atob(parts[1]);
+            const bytes = new Uint8Array(bin.length);
+            for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+            const blob = new Blob([bytes], { type: 'application/pdf' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'Airotake_ESP_Catalogue_2.0.pdf';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            setTimeout(() => URL.revokeObjectURL(url), 4000);
+          } else {
+            const a = document.createElement('a');
+            a.href = CATALOGUE_PDF_SRC;
+            a.download = 'Airotake_ESP_Catalogue_2.0.pdf';
+            a.target = '_blank';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+          }
+          if (catalogueToast) {
+            catalogueToast.classList.remove('hidden');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => catalogueToast.classList.add('hidden'), 3200);
+          }
+        } catch (err) {}
+      }
+
+      document.querySelectorAll('.download-catalogue-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', 'false');
+          triggerCatalogueDownload();
+        });
+      });
+
+      // ============================================================
+      // 10C. OFFICIAL CATALOGUE PDF MODAL
+      // ============================================================
+      const catalogueModal = document.getElementById('catalogueModal');
+      document.querySelectorAll('.download-catalogue-btn').forEach((btn) => {
+        btn.addEventListener('click', () => catalogueModal.classList.remove('hidden'));
+      });
+      document.getElementById('closeCatModalBtn').addEventListener('click', () => catalogueModal.classList.add('hidden'));
+      document.getElementById('printCatalogueBtn').addEventListener('click', () => { catalogueModal.classList.add('hidden'); window.print(); });
+      catalogueModal.addEventListener('click', (e) => {
+        if (e.target === catalogueModal) catalogueModal.classList.add('hidden');
+      });
+
+      // ============================================================
+      // 11. INITIALIZE APP
+      // ============================================================
+      renderSelector();
+      renderModelsSection();
+      renderStages();
+      renderAppTab();
+      renderFaqs();
+      loadArticles();
+      renderBlogGrid();
+      initPerformanceCharts();
+    })();
+  </script>
+</body>
+</html>
