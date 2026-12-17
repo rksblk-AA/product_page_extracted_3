@@ -1,0 +1,18 @@
+.crumb{gap:.65rem}
+h1 span{display:block;font-size:.64em;margin-top:.15em;color:var(--sea)}
+.duty{border-left:4px solid #57a43d;padding-left:1rem;margin-top:1.4rem}
+.duty strong{display:block;font-size:clamp(1.2rem,2vw,1.55rem);color:var(--ink)}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);border-radius:16px;background:white;overflow:hidden;box-shadow:0 14px 40px #0b396415;position:relative}
+.gallery img{grid-area:1/1/2/-1;display:none;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain}
+.gallery input{position:absolute;opacity:0;width:1px;height:1px}
+.gallery label{grid-row:2;text-align:center;color:var(--ink);cursor:pointer;font-weight:bold;padding:.75rem .15rem;font-size:.9rem;border-top:3px solid var(--line)}
+.gallery input:checked+label{background:var(--pale);border-color:var(--leaf)}
+.gallery input:focus-visible+label{outline:2px solid var(--sea);outline-offset:-3px}
+.gallery input:checked+label+img{display:block}
+.gallery small{grid-column:1/-1;background:var(--ink);color:white;padding:.75rem 1rem;text-align:center}
+.specs{white-space:normal}
+.specs th{width:43%;background:#edf6fe;color:var(--ink)}
+.specs td{background:white}
+.fine{font-size:.94rem}
+@media(max-width:500px){.specs :is(td,th){padding:.6rem .35rem;font-size:.86rem}.gallery label{font-size:.8rem}.actions{gap:1rem}}
+

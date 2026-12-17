@@ -1,0 +1,135 @@
+// Each entry contains navigation, metadata, buyer guidance, FAQs and related page indexes.
+export default [
+{
+slug:'commercial-kitchen-esp', label:'Commercial kitchen ESP', image:'esp_unit_front',
+title:'Commercial Kitchen ESP Systems | AESP Series', heading:'Commercial kitchen electrostatic precipitators',
+description:'Compare eight AIRoTAKE AESP models for commercial kitchen exhaust. Review airflow ranges, collector access and duct requirements before requesting a quote.',
+intro:'AESP units collect airborne grease and smoke particles downstream of the kitchen hood. The range covers eight models with airflow bands from 3,000 to 42,500 CMH.',
+topic:'Specifying an AESP unit',
+notes:[
+['Start with the hood schedule','Use the exhaust volume for the duct serving the proposed ESP. A kitchen with two separate exhaust routes may need two different selections. Record the units alongside each value.'],
+['Review the airflow path','The ionising stage charges particles and the collector plates capture them. Include the resistance of the complete filtration train when reviewing the fan duty with your HVAC consultant.'],
+['Check the service side','Compare the cabinet envelope with the plant space. Ask for the door swing and cell withdrawal dimensions before finalising adjacent pipework or walls.']],
+faq:[['Which model covers 10,000 CMH?','The listed AESP 105 band is 10,000–10,500 CMH. Confirm the cooking load, duct transitions and available space before ordering.'],['What if my airflow falls between model bands?','Send the design airflow and fan schedule for review. Rounding down may leave the unit operating above its listed range.']],
+related:[1,7,9]},
+{
+slug:'dry-scrubber-for-kitchen',label:'Kitchen dry scrubber',image:'kitchen_install',
+title:'Dry Scrubber for Kitchen Exhaust in India',heading:'Commercial Kitchen Dry Scrubber (ESP + Carbon Filtration)',
+description:'Compare dry and wet kitchen scrubbers. See how an AESP collector and optional activated carbon address different parts of a kitchen exhaust problem.',
+intro:'A kitchen dry scrubber uses electrostatic collection for smoke particles and oil mist. An optional activated carbon stage can help with selected odour compounds.',
+topic:'How the filtration stages work',
+notes:[
+['Grease separation','Hood filters intercept larger grease droplets upstream. Check access to the filters and the grease collection path when reviewing the layout.'],
+['Electrostatic collection','Air passes through an ionising section and a bank of collector plates. The plates retain charged particles and need periodic cleaning.'],
+['Optional carbon treatment','Downstream carbon adsorbs some gaseous compounds. Media selection depends on the cooking process, contact time and exhaust conditions. Allow space for replacement.']],
+faq:[['Does a dry scrubber need a continuous water supply?','The ESP uses an electrical field during filtration. Cleaning removable cells may still require water and suitable wash facilities.'],['Will the ESP remove cooking smells?','Particle collection can reduce grease carried in the exhaust. Gaseous odours may remain. Discuss carbon media and the discharge location separately.'],['How do I size the carbon section?','Share the exhaust volume, operating hours and main odour sources. Media contact time and the additional pressure drop affect the housing and fan selection.']],
+related:[0,2,7]},
+{
+slug:'restaurant-smoke-filter',label:'Restaurants',image:'kitchen_install',
+title:'Restaurant Smoke Filters for Kitchen Exhaust',heading:'Smoke filtration for restaurant kitchens',
+description:'Plan a restaurant kitchen smoke filter for wok, fryer and grill exhaust. Check hood capture, grease loading and the duct route before selecting an ESP.',
+intro:'A fryer line and a wok station can share a kitchen but produce very different exhaust loads. Trace the smoke from each appliance to its hood before choosing filtration.',
+topic:'Where does the smoke appear?',
+notes:[
+['At the cooking line','Smoke spilling into the dining area points to a capture problem. Ask the ventilation designer to review hood coverage, make-up air and cross-draughts. A downstream ESP treats air that enters the duct.'],
+['At the discharge','For a visible plume during peak service, record which appliances are running and how long the plume lasts. Pair those observations with the branch airflow and existing grease filter details.'],
+['Near neighbouring premises','If odour remains after visible smoke subsides, include the outlet location and nearby windows on the layout. A separate odour stage may be relevant.']],
+faq:[['Can one ESP serve a fryer and a wok?','First establish whether the hoods share a duct. A common unit requires review of simultaneous exhaust volume and the combined grease load.'],['What information helps with a retrofit?','Send photos of the hood, the proposed cabinet location and discharge point, plus the measured duct size and airflow if available.']],
+related:[0,1,4]},
+{
+slug:'hotel-kitchen-exhaust',label:'Hotels',image:'esp_unit_front',
+title:'Hotel Kitchen Exhaust Filtration for HVAC Projects',heading:'Hotel kitchen exhaust filtration',
+description:'Prepare a hotel ESP schedule for banquet kitchens, restaurants and room service. Coordinate peak airflow, service access and exhaust discharge locations.',
+intro:'A banquet kitchen reaches peak load around events, while an all-day kitchen may run through several shifts. Specify each exhaust route against its own operating pattern.',
+topic:'Coordinate the hotel service areas',
+notes:[
+['Map kitchens to risers','Mark each hood, branch and riser on the mechanical drawing. Give each proposed ESP a location reference so the equipment schedule can be checked against the correct fan.'],
+['Check simultaneous operation','Review a banquet changeover alongside normal restaurant service. Ask the consultant which hoods and fans run together and how airflow changes under partial operation.'],
+['Plan around occupied rooms','Identify fresh-air intakes, guest terraces and service corridors near the discharge. Reserve a route for removing cells that keeps cleaning work clear of guest circulation.']],
+faq:[['Should every hotel kitchen use the same model?','Select by duct airflow and space at each location. Similar menus can still require different cabinet sizes.'],['What should go into the equipment schedule?','Include the kitchen name, fan reference, duty airflow, duct size, service side and any requirement for odour treatment.']],
+related:[0,1,5]},
+{
+slug:'cloud-kitchen-filtration',label:'Cloud kitchens',image:'esp_open_door',
+title:'Cloud Kitchen Filtration and ESP Layout Planning',heading:'Cloud kitchen exhaust filtration',
+description:'Review compact ESP layouts for delivery kitchens. Plan access for washable cells, overlapping cooking shifts and changes to tenant equipment.',
+intro:'In a compact delivery kitchen, the space needed to pull out a collector cell can decide where the ESP fits. Check the service route at the same time as the duct route.',
+topic:'Fit filtration into a compact kitchen',
+notes:[
+['Measure the usable envelope','Record clear width, height and length between fixed services. Mark beams, cable trays and the direction in which a service door can open.'],
+['Account for overlapping orders','List the cooking stations used together at lunch and dinner. Several brands may share appliances, so order counts alone do not establish the required airflow.'],
+['Allow for menu changes','A tenant replacing an oven with a fryer changes the grease load. Revisit the hood duty, filtration stages and maintenance access before changing the line.']],
+faq:[['Can the cabinet sit above a ceiling?','Have the project engineer review support, access panels and the path for removing full-size cells. A cabinet that fits the void may still be inaccessible.'],['Can I select by kitchen floor area?','Use the design exhaust volume from the hood schedule. Floor area does not describe the appliance load or hood capture requirements.']],
+related:[0,2,7]},
+{
+slug:'food-court-kitchen-exhaust',label:'Food courts',image:'kitchen_install',
+title:'Food Court Kitchen Exhaust and ESP Planning',heading:'Food court kitchen exhaust systems',
+description:'Compare tenant-level and shared exhaust filtration for food courts. Map branch airflows, responsibility for maintenance and space for ESP equipment.',
+intro:'Food court projects often split responsibility between the mall operator and individual tenants. Establish where each tenancy ends and the common exhaust system begins.',
+topic:'Choose the filtration location',
+notes:[
+['Tenant branches','A unit on a tenant branch can be selected for that outlet’s cooking process. Confirm available space within the lease area and who can access the cabinet after trading hours.'],
+['Shared exhaust','For a proposed common collector, obtain the landlord’s approved combined airflow and operating scenarios. Branch balancing and changing tenant loads need coordinated engineering review.'],
+['Handover records','Keep a register of tenant references, fan IDs, design flows and cleaning responsibilities. Update it when a kiosk changes equipment or joins an existing branch.']],
+faq:[['Can a new tenant use an existing ESP?','Review the revised branch flow, cooking load and available fan pressure with the mall engineer before connecting the outlet.'],['Who should request a quotation?','A tenant can send the branch design for an individual unit. A common system needs the landlord or consultant’s coordinated exhaust schedule.']],
+related:[0,4,3]},
+{
+slug:'industrial-kitchen-filtration',label:'Industrial kitchens',image:'esp_open_door',
+title:'Industrial Kitchen Filtration for Bulk Cooking',heading:'Industrial kitchen filtration for bulk cooking',
+description:'Assess ESP suitability for central kitchens, canteens and bulk frying lines. Review batch loads, process conditions and maintenance windows.',
+intro:'Central kitchens and canteens may run long batches with short breaks. A useful specification describes what enters the duct during each part of the production cycle.',
+topic:'Build a process-specific enquiry',
+notes:[
+['Describe the source','Separate frying oil mist from steam-heavy cooking and other process emissions. Identify any unusual contaminants so the team can assess whether kitchen ESP equipment is appropriate.'],
+['Record the duty cycle','Provide the extraction volume, cooking hours and peak batch duration for each line. Include known temperature and moisture conditions at the proposed equipment location.'],
+['Plan maintenance windows','Identify planned shutdowns and the route from the cabinet to the cleaning area. Ask for cell access details before fixing the equipment position on a platform.']],
+faq:[['Can a kitchen ESP treat industrial dust or chemical vapours?','This range is presented for cooking exhaust. Other process emissions need a separate suitability assessment by a qualified specialist.'],['How should parallel cooking lines be quoted?','Send one row per line with its fan, duct, airflow and operating period. Identify which branches share a manifold.']],
+related:[0,7,1]},
+{
+slug:'esp-service-maintenance',label:'Service and maintenance',image:'esp_open_door',
+title:'Kitchen ESP Service and Maintenance Enquiries',heading:'ESP service and maintenance planning',
+description:'Prepare an AIRoTAKE service enquiry with the AESP model, site location, operating history and symptoms. Plan access to washable collector cells.',
+intro:'A clear service history helps distinguish a change in cooking load from a change in filtration performance. Start with the equipment reference and the last recorded inspection.',
+topic:'What to include in a service request',
+notes:[
+['Identify the equipment','Share the model, serial number if available, project city and a photo of the external identification plate. Include the number of cabinets on the affected line.'],
+['Describe the change','Record visible smoke, unusual indications on the external display and when they first appeared. Mention recent changes to the fan, menu or operating hours.'],
+['Plan the visit','Describe the access route and available downtime. Internal inspection and electrical work require qualified personnel following the equipment instructions. Confirm service coverage before scheduling.']],
+faq:[['How often should cells be cleaned?','The interval depends on grease loading and operating hours. Ask for the model-specific maintenance instructions and keep inspection records to guide the schedule.'],['Is on-site service available in my city?','Send the postcode, model and issue to AIRoTAKE. The team can confirm available options, charges and timing for the location.']],
+related:[0,9,10]},
+{
+slug:'about-us',label:'About AIRoTAKE',image:'esp_unit_front',
+title:'About AIRoTAKE and Uniservice Solutions',heading:'AIRoTAKE by Uniservice Solutions',
+description:'Learn how Uniservice Solutions assembles AIRoTAKE kitchen ESP systems in Greater Noida, India. Discuss inspection requirements and after-sales support.',
+intro:'AIRoTAKE is the commercial kitchen exhaust filtration brand of Uniservice Solutions. We assemble AESP electrostatic precipitators in Greater Noida, Uttar Pradesh, India.',
+topic:'How we approach kitchen exhaust design',
+notes:[
+['Airflow and cabinet fit','Start with the exhaust volume for each duct. Compare the AESP airflow bands and cabinet dimensions with the space available at the proposed installation point.'],
+['Product focus','Our AESP range addresses smoke particles and oil mist in commercial kitchen exhaust. We discuss odour concerns separately because the treatment depends on the compounds involved.'],
+['Service access','A kitchen team needs a practical route from the cabinet to the cleaning area. Check that route with the contractor while the duct layout is still open to changes.']],
+faq:[['Who should I contact about AESP equipment?','Contact Uniservice Solutions through the AIRoTAKE enquiry form or sales@airotake.com. Include a project reference so drawings and correspondence can be matched.'],['Can I enquire from outside India?','Yes. Share the destination, design airflow and local documentation requirements so the team can assess supply feasibility.']],
+related:[0,7,10]},
+{
+slug:'downloads',label:'Downloads',image:'esp_unit_front',
+title:'AESP Catalogue PDF and Kitchen ESP Demo',heading:'AESP catalogue and technical resources',
+description:'Download the AIRoTAKE ESP Catalogue 2.0 PDF, watch the working demonstration and find model selection information for kitchen exhaust projects.',
+intro:'Use the catalogue to shortlist AESP units, then review the airflow and cabinet dimensions against your project drawings.',
+topic:'Using the technical information',
+notes:[
+['Read the airflow bands','Match the CMH value on the fan schedule to a listed model range. Keep CFM and CMH clearly labelled when sharing a schedule with suppliers.'],
+['Check drawing requirements','The cabinet dimensions are a starting point for layout planning. Request confirmation of the connection faces, service side and withdrawal clearance for your selected unit.'],
+['Watch the demonstration','The animation illustrates particle collection with the ESP switched off and on. It explains the operating principle and does not establish a measured capture rate.']],
+faq:[['Can I request a model-specific drawing?','Send the model reference and required drawing format. AIRoTAKE can confirm what is available for your project.'],['Which file should I share with a consultant?','Share the AESP catalogue along with your hood schedule. For final approval, request confirmation of the selected equipment and project-specific data.']],
+related:[0,1,7]},
+{
+slug:'contact-us',label:'Contact',image:'esp_open_door',
+title:'Contact AIRoTAKE | ESP Quotations and Support',heading:'Contact AIRoTAKE',
+description:'Reach Uniservice Solutions in Greater Noida for kitchen ESP quotes, service requests and international enquiries. Share the site location and exhaust duty.',
+intro:'For a quotation, send your project location and the airflow for each exhaust line. If you are still planning the kitchen, a hood schedule or layout will help us understand the requirement.',
+topic:'Route your enquiry',
+notes:[
+['Equipment quotations','Include the kitchen type, cooking equipment, airflow in CMH or CFM and duct dimensions. Mention whether the concern is visible smoke, odour or both.'],
+['Existing installations','Use the AESP model and site name as your reference. Describe the issue, operating hours and any recent changes to the exhaust system.'],
+['International and trade enquiries','Include the destination city and country, power supply, project timeline and documentation requirements. Dealers can also share the territory and type of projects they serve.']],
+faq:[['How can I share a drawing?','Email the layout to sales@airotake.com with the site name in the subject. Use the same reference in the quotation form.'],['Can I arrange a visit?','Please contact the Greater Noida team before travelling to confirm the appointment and location.']],
+related:[0,7,8]}
+];

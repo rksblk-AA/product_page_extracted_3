@@ -1,0 +1,7 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Keep the uninitialised 300px canvas within the card before Chart.js loads. */
+#performance canvas { display: block; max-width: 100%; }
+#performance .grid > div { min-width: 0; }

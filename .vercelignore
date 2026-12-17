@@ -1,0 +1,12 @@
+.env*
+.git/
+dist/
+node_modules/
+*.md
+*.log
+server/*.test.mjs
+server/setup.mjs
+server/check-build.mjs
+server/receipt.gs
+pages/*.test.mjs
+pages/check-seo.mjs
