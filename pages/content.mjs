@@ -14,9 +14,9 @@ faq:[['Which model covers 10,000 CMH?','The listed AESP 105 band is 10,000–10,
 related:[1,7,9]},
 {
 slug:'dry-scrubber-for-kitchen',label:'Kitchen dry scrubber',image:'kitchen_install',
-title:'Dry Scrubber for Kitchen Exhaust in India',heading:'Commercial Kitchen Dry Scrubber (ESP + Carbon Filtration)',
+title:'Dry Scrubber Manufacturer in India for Kitchens',heading:'Commercial Kitchen Dry Scrubber (ESP + Carbon Filtration)',
 description:'Compare dry and wet kitchen scrubbers. See how an AESP collector and optional activated carbon address different parts of a kitchen exhaust problem.',
-intro:'A kitchen dry scrubber uses electrostatic collection for smoke particles and oil mist. An optional activated carbon stage can help with selected odour compounds.',
+intro:'AIRoTAKE is a dry scrubber manufacturer in India based in Greater Noida. Our AESP systems use electrostatic collection to capture smoke particles and oil mist from commercial kitchen exhaust. An optional activated carbon stage can help with selected odour compounds.',
 topic:'How the filtration stages work',
 notes:[
 ['Grease separation','Hood filters intercept larger grease droplets upstream. Check access to the filters and the grease collection path when reviewing the layout.'],
