@@ -43,3 +43,24 @@ for(const p of found)for(const target of links.get(p))found.add(target);
 assert.deepEqual(paths.filter(p=>!found.has(p)),[]);
 console.log('SEO and internal links passed for '+paths.length+' pages');
 
+const modelPaths=paths.filter(p=>p.startsWith('/products/'));
+assert.equal(modelPaths.length,8);
+for (const path of paths){
+  const html=read(path+'index.html');
+  assert.equal(html.match(/name="twitter:card"/g)?.length,1,path);
+  assert.ok(!/<img\b(?![^>]*\balt=)[^>]*>/i.test(html),path);
+  const graph=JSON.parse(html.match(/<script type="application\/ld\+json">([^]*?)<\/script>/)[1])['@graph'];
+  const products=graph.filter(e=>e['@type']==='Product');
+  assert.equal(products.length,modelPaths.includes(path)?1:0,path);
+  if(!path.includes('/products/') && path==='/'){
+    const list=graph.find(e=>e['@type']==='ItemList');
+    assert.deepEqual(list.itemListElement.map(e=>new URL(e.url).pathname).sort(),[...modelPaths].sort());
+  }
+  for(const product of products){
+    assert.equal(product.url,site+path);
+    assert.ok(product.manufacturer.legalName && product.description && product.model);
+    for(const src of product.image) assert.ok(existsSync('dist'+new URL(src).pathname),src);
+    assert.ok(!product.offers && !product.aggregateRating && !product.review);
+  }
+}
+console.log('Product, social card and image checks passed');

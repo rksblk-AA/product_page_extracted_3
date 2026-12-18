@@ -55,7 +55,8 @@ export function generateProducts({site,tag,headNav}){
   const description='Review the AIRoTAKE '+m.id+' kitchen ESP for '+cmh(m)+' CMH. Check cabinet dimensions, supply and service access, compare models and request a quote.';
   const url=site+m.url;
   const schema={'@context':'https://schema.org','@graph':[
-    {'@type':'Product',name:'AIRoTAKE '+m.id+' kitchen electrostatic precipitator',model:m.id,url,description,
+    {'@type':'ItemPage','@id':url+'#page',url,name:title,description,mainEntity:{'@id':url+'#product'}},
+    {'@type':'Product','@id':url+'#product',mainEntityOfPage:{'@id':url+'#page'},name:'AIRoTAKE '+m.id+' kitchen electrostatic precipitator',model:m.id,url,description,
      brand:{'@type':'Brand',name:'AIRoTAKE'},manufacturer:company,
      image:photos.slice(0,2).map(([pic])=>site+'/assets/'+pic+'.jpg'),
      additionalProperty:specs.slice(1).map(([name,value])=>({'@type':'PropertyValue',name,value}))},
@@ -65,10 +66,15 @@ export function generateProducts({site,tag,headNav}){
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${title}</title><meta name="description" content="${description}"><link rel="canonical" href="${url}">
-<meta property="og:title" content="${title}"><meta property="og:description" content="${description}">
+<meta property="og:title" content="${title}">
+<meta name="twitter:title" content="${title}"><meta property="og:description" content="${description}">
+<meta name="twitter:description" content="${description}">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:type" content="website"><meta property="og:url" content="${url}">
 <meta property="og:image" content="${site}/assets/esp_unit_front.jpg">
+<meta name="twitter:image" content="${site}/assets/esp_unit_front.jpg">
 <meta property="og:site_name" content="AIRoTAKE"><meta property="og:image:alt" content="AESP series cabinet with control panel">
+<meta name="twitter:image:alt" content="AESP series cabinet with control panel">
 <link rel="icon" href="/assets/airotake_logo.png">
 <link rel="stylesheet" href="/guide.css"><link rel="stylesheet" href="/products.css">
 <script type="application/ld+json">${JSON.stringify(schema)}</script>
@@ -94,7 +100,7 @@ ${photos.map(([pic,label,alt],i)=>`<input type="radio" id="view${i}" name="view"
 <aside><h2>Technical files</h2>
 <a href="${m.url+file}" download>${m.id} specifications (CSV)</a>
 <a href="/assets/Airotake_ESP_Catalogue_2.0.pdf" download>Series catalogue (PDF)</a>
-<p>For fan selection and electrical design, request model-specific pressure drop, efficiency and power consumption at the design airflow.</p>
+<p>Review the <a href="/kitchen-esp-engineering-guide/">airflow and fan pressure guide</a>. For fan selection and electrical design, request model-specific pressure drop, efficiency and power consumption at the design airflow.</p>
 <a href="${quote}">Request technical data →</a></aside></section>
 <section class="block"><h2>Planning for ${m.id}</h2><div class="grid">
 <article><h3><a href="/${guide}/">${application}</a></h3><p>${advice}</p></article>

@@ -1,3 +1,4 @@
+import {planning} from './planning.mjs';
 // Run node pages/build.mjs from the project root after editing content.
 import {mkdirSync,readFileSync,writeFileSync} from 'node:fs';
 import pages from './content.mjs';
@@ -53,9 +54,14 @@ for(const [i,p] of pages.entries()){
 <link rel="canonical" href="${url}">
 <meta property="og:site_name" content="AIRoTAKE"><link rel="icon" href="/assets/airotake_logo.png">
 <meta property="og:title" content="${title}">
+<meta name="twitter:title" content="${title}">
 <meta property="og:description" content="${p.description}">
+<meta name="twitter:description" content="${p.description}">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:type" content="website"><meta property="og:url" content="${url}">
-<meta property="og:image" content="${site+img}"><meta property="og:image:alt" content="${gallery[p.image]}">
+<meta property="og:image" content="${site+img}">
+<meta name="twitter:image" content="${site+img}"><meta property="og:image:alt" content="${gallery[p.image]}">
+<meta name="twitter:image:alt" content="${gallery[p.image]}">
 <link rel="stylesheet" href="/guide.css">
 <script type="application/ld+json">${JSON.stringify(schema)}</script>
 ${tag}
@@ -84,6 +90,7 @@ ${p.notes.map(([h,t])=>'<article><h3>'+h+'</h3><p>'+t+'</p></article>').join('\n
 </div></section>
 ${p===international?regionalNotes:p===engineering?articles:companySections[p.slug] || ''}
 ${i===1?specials[1]:i===0?'<section class="block" id="models"><h2>Explore all eight AESP models</h2>'+models+'</section>':''}
+${planning(p.slug)}
 <div class="block lower"><section id="faq"><h2>Frequently asked questions</h2>
 ${p.faq.map(([q,a])=>'<details><summary>'+q+'</summary><p>'+a+'</p></details>').join('\n')}
 </section><aside><h2>Related guides</h2>${p.related.map(link).join('\n')}

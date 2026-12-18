@@ -2,19 +2,23 @@
 <html lang="en" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" href="/assets/esp-demo-poster-848.webp" as="image">
+  <link rel="preload" href="/assets/esp-demo-poster-848.webp" as="image" fetchpriority="high">
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Commercial Kitchen ESP Manufacturer in India | AIRoTAKE</title>
   <meta name="description" content="AIRoTAKE manufactures electrostatic precipitators in Greater Noida, India, for commercial kitchen exhaust. Compare 3,000–42,500 CMH models and request a quote." />
   <link rel="canonical" href="https://www.airotake.com/" />
-  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website" />
   <meta property="og:title" content="Commercial Kitchen ESP Manufacturer in India | AIRoTAKE" />
+<meta name="twitter:title" content="Commercial Kitchen ESP Manufacturer in India | AIRoTAKE">
   <meta property="og:description" content="AIRoTAKE manufactures electrostatic precipitators in Greater Noida, India, for commercial kitchen exhaust. Compare 3,000–42,500 CMH models and request a quote." />
+<meta name="twitter:description" content="AIRoTAKE manufactures electrostatic precipitators in Greater Noida, India, for commercial kitchen exhaust. Compare 3,000–42,500 CMH models and request a quote.">
   <meta property="og:url" content="https://www.airotake.com/" />
   <meta property="og:image" content="https://www.airotake.com/assets/esp_unit_front.jpg" />
+<meta name="twitter:image" content="https://www.airotake.com/assets/esp_unit_front.jpg">
   <meta property="og:site_name" content="AIRoTAKE" />
   <meta property="og:image:alt" content="Front view of the AIRoTAKE AESP kitchen exhaust filtration cabinet" />
+<meta name="twitter:image:alt" content="Front view of the AIRoTAKE AESP kitchen exhaust filtration cabinet">
   <link rel="icon" href="/assets/airotake_logo.png" />
   <!-- Google tag (gtag.js) - AIRoTAKE GA4 -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-4VJJPXP4TM"></script>
@@ -59,19 +63,59 @@
       }
     },
     {
-      "@type": "Product",
-      "name": "AIRoTAKE AESP Series Electrostatic Precipitator (Dry Scrubber for Commercial Kitchen)",
-      "brand": {
-        "@type": "Brand",
-        "name": "AIRoTAKE"
-      },
-      "description": "AIRoTAKE manufactures electrostatic precipitators in Greater Noida, India, for commercial kitchen exhaust. Compare 3,000–42,500 CMH models and request a quote.",
-      "image": "https://www.airotake.com/assets/esp_unit_front.jpg",
-      "url": "https://www.airotake.com/",
-      "category": "Commercial Kitchen Exhaust Filtration & Dry Scrubber",
-      "manufacturer": {
-        "@id": "https://www.airotake.com/#organization"
-      }
+      "@type": "ItemList",
+      "@id": "https://www.airotake.com/#models",
+      "name": "AIRoTAKE AESP models",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "AESP 35",
+          "url": "https://www.airotake.com/products/aesp-35/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "AESP 70",
+          "url": "https://www.airotake.com/products/aesp-70/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "AESP 105",
+          "url": "https://www.airotake.com/products/aesp-105/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "AESP 140",
+          "url": "https://www.airotake.com/products/aesp-140/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "AESP 210",
+          "url": "https://www.airotake.com/products/aesp-210/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "AESP 280",
+          "url": "https://www.airotake.com/products/aesp-280/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "AESP 315",
+          "url": "https://www.airotake.com/products/aesp-315/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "AESP 420",
+          "url": "https://www.airotake.com/products/aesp-420/"
+        }
+      ]
     },
     {
       "@type": "FAQPage",
@@ -137,11 +181,12 @@
   ]
 }
 </script>
+  <link rel="preload" as="font" type="font/woff2" href="/assets/inter-latin-wght-normal.woff2" crossorigin>
   <link rel="stylesheet" href="/site.css">
   <script defer src="/events.js"></script>
 
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
 
     body {
       font-family: 'Inter', system-ui, -apple-system, sans-serif;
@@ -212,7 +257,7 @@
   <div id="articleReaderModal" class="hidden fixed inset-0 z-50 bg-brandblue-950/75 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="readerTitle">
     <div class="bg-white rounded-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto shadow-2xl border border-slate-200">
       <div class="relative h-56 sm:h-64 bg-slate-100">
-        <img id="readerImg" src="./assets/esp_unit_front.jpg" alt="Article Cover" class="w-full h-full object-cover" />
+        <img id="readerImg" loading="lazy" src="/assets/kitchen-esp-cabinet-960.webp" alt="Article Cover" class="w-full h-full object-cover" />
         <button id="closeReaderBtn" type="button" class="absolute top-3 right-3 w-9 h-9 rounded-full bg-brandblue-950/80 text-white font-bold hover:bg-brandblue-900 transition-colors" aria-label="Close article">✕</button>
       </div>
       <div class="p-6 sm:p-8 space-y-4">
@@ -406,7 +451,7 @@
 
             <!-- High-Resolution Full-Area Video Viewport -->
             <div id="videoModePanel" class="relative w-full aspect-video bg-black overflow-hidden">
-              <video id="heroEspVideo" src="./assets/airotake_esp_demo.mp4" preload="metadata" poster="/assets/esp-demo-poster-848.webp" aria-label="AESP demonstration showing smoke flow with the ESP switched off and on" loop muted playsinline class="w-full h-full object-contain bg-black"></video>
+              <video id="heroEspVideo" src="./assets/airotake_esp_demo.mp4" preload="none" poster="/assets/esp-demo-poster-848.webp" aria-label="AESP demonstration showing smoke flow with the ESP switched off and on" loop muted playsinline class="w-full h-full object-contain bg-black"></video>
               <div class="absolute bottom-2.5 left-2.5 right-2.5 z-20 flex items-center justify-between gap-2 pointer-events-none">
                 <span id="videoPhaseBadge" class="px-2.5 py-1 rounded-lg bg-brandblue-950/85 backdrop-blur-sm border border-white/15 text-[10px] sm:text-[11px] font-semibold text-white">
                   SWITCH OFF → SWITCH ON: AESP demonstration
@@ -577,10 +622,10 @@
           </p>
         </div>
         <div class="inline-flex flex-wrap gap-1.5 bg-white p-1 rounded-xl border border-slate-200">
-          <button type="button" data-tier="all" class="tier-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-brandblue-900 text-white transition-colors">All Models (8)</button>
-          <button type="button" data-tier="1" class="tier-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold text-slate-600 hover:text-brandblue-900 transition-colors">Single-Floor</button>
-          <button type="button" data-tier="2" class="tier-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold text-slate-600 hover:text-brandblue-900 transition-colors">Double-Floor</button>
-          <button type="button" data-tier="3" class="tier-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold text-slate-600 hover:text-brandblue-900 transition-colors">Three-Floor</button>
+          <button type="button" data-tier="all" aria-pressed="true" class="tier-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-brandblue-900 text-white transition-colors">All Models (8)</button>
+          <button type="button" data-tier="1" aria-pressed="false" class="tier-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold text-slate-600 hover:text-brandblue-900 transition-colors">Single-Floor</button>
+          <button type="button" data-tier="2" aria-pressed="false" class="tier-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold text-slate-600 hover:text-brandblue-900 transition-colors">Double-Floor</button>
+          <button type="button" data-tier="3" aria-pressed="false" class="tier-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold text-slate-600 hover:text-brandblue-900 transition-colors">Three-Floor</button>
         </div>
       </div>
 
@@ -710,15 +755,15 @@
           <div>
             <div class="text-sm font-bold text-brandblue-950 mb-2">Optional Filtration Modules</div>
             <div class="grid grid-cols-1 gap-2">
-              <button type="button" data-odour="standard" class="odour-btn text-left px-3.5 py-2.5 rounded-xl border-2 border-brandgreen-600 bg-brandgreen-100/70 transition-all">
+              <button type="button" data-odour="standard" aria-pressed="true" class="odour-btn text-left px-3.5 py-2.5 rounded-xl border-2 border-brandgreen-600 bg-brandgreen-100/70 transition-all">
                 <div class="text-xs font-bold text-brandblue-950">Standard ESP Stage</div>
                 <div class="text-[11px] text-slate-600">Collection of smoke particles and oil mist</div>
               </button>
-              <button type="button" data-odour="carbon" class="odour-btn text-left px-3.5 py-2.5 rounded-xl border border-slate-200 bg-white hover:border-brandblue-500 transition-all">
+              <button type="button" data-odour="carbon" aria-pressed="false" class="odour-btn text-left px-3.5 py-2.5 rounded-xl border border-slate-200 bg-white hover:border-brandblue-500 transition-all">
                 <div class="text-xs font-bold text-brandblue-950">ESP + Activated Carbon / Ceramic Stage</div>
                 <div class="text-[11px] text-slate-600">Review carbon media for selected odour compounds</div>
               </button>
-              <button type="button" data-odour="uv" class="odour-btn text-left px-3.5 py-2.5 rounded-xl border border-slate-200 bg-white hover:border-brandblue-500 transition-all">
+              <button type="button" data-odour="uv" aria-pressed="false" class="odour-btn text-left px-3.5 py-2.5 rounded-xl border border-slate-200 bg-white hover:border-brandblue-500 transition-all">
                 <div class="text-xs font-bold text-brandblue-950">ESP + UV Odour Control Module</div>
                 <div class="text-[11px] text-slate-600">Subject to application and engineering review</div>
               </button>
@@ -874,11 +919,11 @@
         <h2 class="text-2xl sm:text-3xl font-extrabold text-brandblue-900 mt-1.5">Ideal for Commercial Kitchen &amp; Food Processing</h2>
       </div>
 
-      <div class="flex flex-wrap gap-2 mb-6" role="tablist">
-        <button type="button" data-app-tab="kitchen" class="app-tab-btn px-4 py-2.5 rounded-xl text-sm font-bold bg-brandblue-900 text-white transition-colors">Restaurants &amp; Kitchens</button>
-        <button type="button" data-app-tab="hotel" class="app-tab-btn px-4 py-2.5 rounded-xl text-sm font-bold bg-white text-slate-700 border border-slate-200 hover:border-brandgreen-500 transition-colors">Hotels &amp; Canteens</button>
-        <button type="button" data-app-tab="cloud" class="app-tab-btn px-4 py-2.5 rounded-xl text-sm font-bold bg-white text-slate-700 border border-slate-200 hover:border-brandgreen-500 transition-colors">Food Courts &amp; Retail</button>
-        <button type="button" data-app-tab="industrial" class="app-tab-btn px-4 py-2.5 rounded-xl text-sm font-bold bg-white text-slate-700 border border-slate-200 hover:border-brandgreen-500 transition-colors">Food Processing &amp; Industrial</button>
+      <div class="flex flex-wrap gap-2 mb-6" role="group" aria-label="Choose a kitchen application">
+        <button type="button" data-app-tab="kitchen" aria-pressed="true" class="app-tab-btn px-4 py-2.5 rounded-xl text-sm font-bold bg-brandblue-900 text-white transition-colors">Restaurants &amp; Kitchens</button>
+        <button type="button" data-app-tab="hotel" aria-pressed="false" class="app-tab-btn px-4 py-2.5 rounded-xl text-sm font-bold bg-white text-slate-700 border border-slate-200 hover:border-brandgreen-500 transition-colors">Hotels &amp; Canteens</button>
+        <button type="button" data-app-tab="cloud" aria-pressed="false" class="app-tab-btn px-4 py-2.5 rounded-xl text-sm font-bold bg-white text-slate-700 border border-slate-200 hover:border-brandgreen-500 transition-colors">Food Courts &amp; Retail</button>
+        <button type="button" data-app-tab="industrial" aria-pressed="false" class="app-tab-btn px-4 py-2.5 rounded-xl text-sm font-bold bg-white text-slate-700 border border-slate-200 hover:border-brandgreen-500 transition-colors">Food Processing &amp; Industrial</button>
       </div>
 
       <div id="appTabPanel" class="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center shadow-sm">
@@ -984,10 +1029,10 @@
       <!-- Category Filters + Keyword/Topic Search -->
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-6">
         <div class="flex flex-wrap gap-2">
-          <button type="button" data-blog-cat="All" class="blog-cat-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-brandblue-900 text-white transition-colors">All Articles</button>
-          <button type="button" data-blog-cat="Kitchen Exhaust" class="blog-cat-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-white text-slate-700 border border-blue-200 hover:border-brandblue-500 transition-colors">Kitchen Exhaust</button>
-          <button type="button" data-blog-cat="Sizing Guide" class="blog-cat-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-white text-slate-700 border border-blue-200 hover:border-brandblue-500 transition-colors">Sizing Guide</button>
-          <button type="button" data-blog-cat="Odour Control" class="blog-cat-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-white text-slate-700 border border-blue-200 hover:border-brandblue-500 transition-colors">Odour Control</button>
+          <button type="button" data-blog-cat="All" aria-pressed="true" class="blog-cat-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-brandblue-900 text-white transition-colors">All Articles</button>
+          <button type="button" data-blog-cat="Kitchen Exhaust" aria-pressed="false" class="blog-cat-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-white text-slate-700 border border-blue-200 hover:border-brandblue-500 transition-colors">Kitchen Exhaust</button>
+          <button type="button" data-blog-cat="Sizing Guide" aria-pressed="false" class="blog-cat-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-white text-slate-700 border border-blue-200 hover:border-brandblue-500 transition-colors">Sizing Guide</button>
+          <button type="button" data-blog-cat="Odour Control" aria-pressed="false" class="blog-cat-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-white text-slate-700 border border-blue-200 hover:border-brandblue-500 transition-colors">Odour Control</button>
           
         </div>
         <div class="w-full sm:w-64">
@@ -1341,7 +1386,7 @@
       // 4. INTERACTIVE AESP MODEL SELECTOR
       // ============================================================
       let selectorState = {
-        airflowCmh: 10000,
+        airflowCmh: enquiryModel ? Math.round((enquiryModel.minCmh + enquiryModel.maxCmh) / 2) : 10000,
         unit: 'CMH',
         application: 'Commercial Kitchen / Restaurant',
         odourStage: 'standard',
@@ -1546,6 +1591,7 @@
           selectorState.odourStage = btn.getAttribute('data-odour');
           document.querySelectorAll('.odour-btn').forEach((b) => {
             const active = b.getAttribute('data-odour') === selectorState.odourStage;
+            b.setAttribute('aria-pressed',String(active));
             b.className = active
               ? 'odour-btn text-left px-3.5 py-2.5 rounded-xl border-2 border-brandgreen-600 bg-brandgreen-100/70 transition-all'
               : 'odour-btn text-left px-3.5 py-2.5 rounded-xl border border-slate-200 bg-white hover:border-brandblue-500 transition-all';
@@ -1593,7 +1639,7 @@
               <div class="relative rounded-lg border-2 flex flex-col justify-between p-1.5 transition-all ${isActive ? 'bg-brandblue-900 border-brandgreen-500 shadow-lg scale-[1.03]' : 'bg-surface border-slate-300 group-hover:border-brandblue-700'}" style="width:${boxW}px; height:${boxH}px;">
                 <div class="flex justify-between items-center">
                   <span class="w-1.5 h-1.5 rounded-full ${isActive ? 'bg-brandgreen-400' : 'bg-brandgreen-600'}"></span>
-                  <span class="text-[8px] font-bold ${isActive ? 'text-brandgreen-400' : 'text-slate-500'}">${m.tier}F</span>
+                  <span class="text-[8px] font-bold ${isActive ? 'text-brandgreen-400' : 'text-slate-700'}">${m.tier}F</span>
                 </div>
                 <div class="space-y-1 my-auto">
                   ${Array.from({ length: m.tier }).map(() => `<div class="h-1.5 rounded-sm ${isActive ? 'bg-white/25' : 'bg-slate-300'}"></div>`).join('')}
@@ -1662,6 +1708,7 @@
           activeTierFilter = btn.getAttribute('data-tier');
           document.querySelectorAll('.tier-filter-btn').forEach((b) => {
             const active = b.getAttribute('data-tier') === activeTierFilter;
+            b.setAttribute('aria-pressed',String(active));
             b.className = active
               ? 'tier-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold bg-brandblue-900 text-white transition-colors'
               : 'tier-filter-btn px-3 py-1.5 rounded-lg text-xs font-bold text-slate-600 hover:text-brandblue-900 transition-colors';
@@ -1801,6 +1848,7 @@
           activeAppKey = btn.getAttribute('data-app-tab');
           document.querySelectorAll('.app-tab-btn').forEach((b) => {
             const active = b.getAttribute('data-app-tab') === activeAppKey;
+            b.setAttribute('aria-pressed',String(active));
             b.className = active
               ? 'app-tab-btn px-4 py-2.5 rounded-xl text-sm font-bold bg-brandblue-900 text-white transition-colors'
               : 'app-tab-btn px-4 py-2.5 rounded-xl text-sm font-bold bg-white text-slate-700 border border-slate-200 hover:border-brandgreen-500 transition-colors';
@@ -2138,7 +2186,12 @@
         }
 
         if (savedSheetUrl) {
-          syncFromGoogleSheet(savedSheetUrl, false);
+          const feed = new IntersectionObserver(([entry]) => {
+            if (!entry.isIntersecting) return;
+            feed.disconnect();
+            syncFromGoogleSheet(savedSheetUrl, false);
+          }, {rootMargin:'800px'});
+          feed.observe(document.getElementById('insights'));
         }
       }
 
@@ -2203,7 +2256,7 @@
                   <button type="button" data-read-art="${escapeText(art.id)}" class="read-art-btn text-xs font-bold text-brandblue-900 hover:text-brandgreen-600 transition-colors">
                     Read Full Article →
                   </button>
-                  <span class="text-[11px] text-slate-400 font-medium">${escapeText(art.readTime)}</span>
+                  <span class="text-[11px] text-slate-600 font-medium">${escapeText(art.readTime)}</span>
                 </div>
               </div>
             </article>
@@ -2238,6 +2291,7 @@
           activeBlogCat = btn.getAttribute('data-blog-cat');
           document.querySelectorAll('.blog-cat-btn').forEach((b) => {
             const active = b.getAttribute('data-blog-cat') === activeBlogCat;
+            b.setAttribute('aria-pressed',String(active));
             b.className = active
               ? 'blog-cat-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-brandblue-900 text-white transition-colors'
               : 'blog-cat-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-surface text-slate-700 border border-slate-200 hover:border-brandblue-500 transition-colors';

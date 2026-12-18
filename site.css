@@ -5,3 +5,17 @@
 /* Keep the uninitialised 300px canvas within the card before Chart.js loads. */
 #performance canvas { display: block; max-width: 100%; }
 #performance .grid > div { min-width: 0; }
+
+/* Local Inter variable font, licensed under OFL in assets/Inter-LICENSE.txt. */
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('/assets/inter-latin-wght-normal.woff2') format('woff2');
+}
+/* Accessible green variants for text and labelled controls. */
+.text-brandgreen-500, .text-brandgreen-600 {color:#196b24}
+.text-brandgreen-400 {color:#84d338}
+.bg-brandgreen-600.text-white {background-color:#1f7a1f}
+.bg-brandgreen-600.text-white:hover {background-color:#196b24}
