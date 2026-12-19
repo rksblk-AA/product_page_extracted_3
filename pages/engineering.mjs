@@ -1,6 +1,6 @@
 export const engineering = {
   slug:'kitchen-esp-engineering-guide',label:'Engineering guide',image:'esp_open_door',
-  title:'Kitchen ESP Engineering Guide | Filtration and Airflow',
+  title:'Kitchen ESP Engineering Guide to Airflow',
   heading:'Kitchen ESP engineering guide',
   description:'Follow grease and smoke through a kitchen ESP. Compare filtration methods, convert CMH and CFM, and plan fan pressure, service access and rooftop layouts.',
   intro:'Start with the problem at the cooking line. Smoke escaping the hood, a visible plume at the outlet and a lingering smell each call for a different check.',
