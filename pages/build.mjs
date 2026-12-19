@@ -32,7 +32,7 @@ const specials={
     <p><a href="/kitchen-esp-engineering-guide/">Engineering guide</a> · <a href="/kitchen-esp-engineering-guide/#layout">Request a project drawing</a></p>
     <p>See page 2 for the 18-month warranty and service terms. Check the online model pages for current specifications, including the preliminary AESP 420 listing.</p>
     <div class="actions"><a class="btn" href="/assets/Airotake_ESP_Catalogue_2.0.pdf" download>Download catalogue</a><a href="/#simulation">Watch ESP demo</a><a href="/#models">Compare models</a></div></section>`,
-  10:`<section class="panel"><h2>Uniservice Solutions</h2><p>Plot No. 26, Sector-1, Bisrakh, near Yatharth Hospital, Greater Noida, Uttar Pradesh, India</p>
+  10:`<section class="panel"><h2>AiroTake Team</h2><p>Uniservice Solutions<br>Plot No. 26, Sector-1, Bisrakh, near Yatharth Hospital, Greater Noida, Uttar Pradesh, India</p>
     <div class="actions"><a href="tel:+916302104702">+91 6302 104 702</a><a href="mailto:sales@airotake.com">sales@airotake.com</a><a href="mailto:info@airotake.com">info@airotake.com</a></div></section>`
 };
 const tag=readFileSync('index.html','utf8').match(/<script async src="https:\/\/www.googletagmanager.com[^]*?<\/script>\s*<script>[^]*?<\/script>/)[0];
@@ -45,7 +45,7 @@ for(const [i,p] of pages.entries()){
     {'@type':'BreadcrumbList',itemListElement:['Home',p.label].map((name,j)=>({'@type':'ListItem',position:j+1,name,item:j?url:site+'/'}))},
     {'@type':'FAQPage',mainEntity:p.faq.map(([name,text])=>({'@type':'Question',name,acceptedAnswer:{'@type':'Answer',text}}))}
   ]};
-  const wa=encodeURIComponent('Hello AIRoTAKE, my enquiry concerns '+p.heading+'.');
+  const wa=encodeURIComponent('Hello AiroTake Team, my enquiry concerns '+p.heading+'.');
   const html=`<!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
