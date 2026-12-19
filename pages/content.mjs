@@ -10,19 +10,19 @@ notes:[
 ['Start with the hood schedule','Use the exhaust volume for the duct serving the proposed ESP. A kitchen with two separate exhaust routes may need two different selections. Record the units alongside each value.'],
 ['Review the airflow path','The ionising stage charges particles and the collector plates capture them. Include the resistance of the complete filtration train when reviewing the fan duty with your HVAC consultant.'],
 ['Check the service side','Compare the cabinet envelope with the plant space. Ask for the door swing and cell withdrawal dimensions before finalising adjacent pipework or walls.']],
-faq:[['Which model covers 10,000 CMH?','The listed AESP 105 band is 10,000–10,500 CMH. Confirm the cooking load, duct transitions and available space before ordering.'],['What if my airflow falls between model bands?','Send the design airflow and fan schedule for review. Rounding down may leave the unit operating above its listed range.']],
+faq:[['What does a commercial kitchen ESP remove?','An electrostatic precipitator (ESP) charges airborne particles and collects them on plates. It targets smoke particles and oil mist. Gaseous odours may need a separate treatment stage.'],['Which model covers 10,000 CMH?','The listed AESP 105 band is 10,000–10,500 CMH. Confirm the cooking load, duct transitions and available space before ordering.'],['What if my airflow falls between model bands?','Send the design airflow and fan schedule for review. Rounding down may leave the unit operating above its listed range.']],
 related:[1,7,9]},
 {
 slug:'dry-scrubber-for-kitchen',label:'Kitchen dry scrubber',image:'kitchen_install',
 title:'Dry Scrubber Manufacturer in India for Kitchens',heading:'Commercial Kitchen Dry Scrubber (ESP + Carbon Filtration)',
-description:'Compare dry and wet kitchen scrubbers. See how an AESP collector and optional activated carbon address different parts of a kitchen exhaust problem.',
+description:'AIRoTAKE manufactures kitchen dry scrubbers in Greater Noida, India. Compare dry and wet systems, check AESP airflow ranges and request a project quote.',
 intro:'AIRoTAKE is a dry scrubber manufacturer in India based in Greater Noida. Our AESP systems use electrostatic collection to capture smoke particles and oil mist from commercial kitchen exhaust. An optional activated carbon stage can help with selected odour compounds.',
 topic:'How the filtration stages work',
 notes:[
 ['Grease separation','Hood filters intercept larger grease droplets upstream. Check access to the filters and the grease collection path when reviewing the layout.'],
 ['Electrostatic collection','Air passes through an ionising section and a bank of collector plates. The plates retain charged particles and need periodic cleaning.'],
 ['Optional carbon treatment','Downstream carbon adsorbs some gaseous compounds. Media selection depends on the cooking process, contact time and exhaust conditions. Allow space for replacement.']],
-faq:[['Does a dry scrubber need a continuous water supply?','The ESP uses an electrical field during filtration. Cleaning removable cells may still require water and suitable wash facilities.'],['Will the ESP remove cooking smells?','Particle collection can reduce grease carried in the exhaust. Gaseous odours may remain. Discuss carbon media and the discharge location separately.'],['How do I size the carbon section?','Share the exhaust volume, operating hours and main odour sources. Media contact time and the additional pressure drop affect the housing and fan selection.']],
+faq:[['What determines the price of a kitchen dry scrubber in India?','The quote depends on exhaust airflow, the selected ESP model and any carbon stage. Send the airflow in CMH or CFM, duct dimensions and project location. Ask for separate prices for equipment, freight and installation so you can compare bids.'],['Which dry scrubber fits a kitchen exhaust of 3,500 CMH?','The AIRoTAKE AESP-35 covers 3,000 to 4,000 CMH. At 3,500 CMH it is a candidate for selection. Confirm the fan pressure available, duct transitions and clearance for removing the collector cells before ordering.'],['Does a dry scrubber need a continuous water supply?','The ESP uses an electrical field during filtration. Cleaning removable cells may still require water and suitable wash facilities.'],['Will the ESP remove cooking smells?','Particle collection can reduce grease carried in the exhaust. Gaseous odours may remain. Discuss carbon media and the discharge location separately.'],['How do I size the carbon section?','Share the exhaust volume, operating hours and main odour sources. Media contact time and the additional pressure drop affect the housing and fan selection.']],
 related:[0,2,7]},
 {
 slug:'restaurant-smoke-filter',label:'Restaurants',image:'kitchen_install',
@@ -70,7 +70,7 @@ notes:[
 ['Tenant branches','A unit on a tenant branch can be selected for that outlet’s cooking process. Confirm available space within the lease area and who can access the cabinet after trading hours.'],
 ['Shared exhaust','For a proposed common collector, obtain the landlord’s approved combined airflow and operating scenarios. Branch balancing and changing tenant loads need coordinated engineering review.'],
 ['Handover records','Keep a register of tenant references, fan IDs, design flows and cleaning responsibilities. Update it when a kiosk changes equipment or joins an existing branch.']],
-faq:[['Can a new tenant use an existing ESP?','Review the revised branch flow, cooking load and available fan pressure with the mall engineer before connecting the outlet.'],['Who should request a quotation?','A tenant can send the branch design for an individual unit. A common system needs the landlord or consultant’s coordinated exhaust schedule.']],
+faq:[['Can a new tenant use an existing ESP?','Review the revised branch flow, cooking load and available fan pressure with the mall engineer before connecting the outlet.'],['Who manufactures AIRoTAKE kitchen dry scrubbers in India?','Uniservice Solutions manufactures AESP kitchen dry scrubbers under the AIRoTAKE brand in Greater Noida, Uttar Pradesh, India.'],['Who should request a quotation?','A tenant can send the branch design for an individual unit. A common system needs the landlord or consultant’s coordinated exhaust schedule.']],
 related:[0,4,3]},
 {
 slug:'industrial-kitchen-filtration',label:'Industrial kitchens',image:'esp_open_door',
@@ -118,7 +118,7 @@ notes:[
 ['Read the airflow bands','Match the CMH value on the fan schedule to a listed model range. Keep CFM and CMH clearly labelled when sharing a schedule with suppliers.'],
 ['Check drawing requirements','The cabinet dimensions are a starting point for layout planning. Request confirmation of the connection faces, service side and withdrawal clearance for your selected unit.'],
 ['Watch the demonstration','The animation illustrates particle collection with the ESP switched off and on. It explains the operating principle and does not establish a measured capture rate.']],
-faq:[['Can I request a model-specific drawing?','Send the model reference and required drawing format. AIRoTAKE can confirm what is available for your project.'],['Which file should I share with a consultant?','Share the AESP catalogue along with your hood schedule. For final approval, request confirmation of the selected equipment and project-specific data.']],
+faq:[['What should I check in an ESP performance test report?','Match the model and test airflow to your project. Check the test method, particle size range, inlet and outlet concentrations and pressure drop. A particle removal result does not establish odour removal.'],['Can I request a model-specific drawing?','Send the model reference and required drawing format. AIRoTAKE can confirm what is available for your project.'],['Which file should I share with a consultant?','Share the AESP catalogue along with your hood schedule. For final approval, request confirmation of the selected equipment and project-specific data.']],
 related:[0,1,7]},
 {
 slug:'contact-us',label:'Contact',image:'esp_open_door',
