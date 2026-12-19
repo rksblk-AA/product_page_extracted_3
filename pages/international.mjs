@@ -1,6 +1,6 @@
 export const international = {
   slug:'kitchen-esp-project-enquiries',label:'India and international projects',image:'esp_unit_front',
-  title:'Kitchen ESP Price and Project Enquiries | India and Middle East',
+  title:'Kitchen ESP Pricing for India and the Middle East',
   heading:'Kitchen ESP quotations for India and international projects',
   description:'Prepare a kitchen ESP quotation request for India or the Middle East. Compare equipment scope, site requirements, documentation and delivery terms.',
   intro:'Uniservice Solutions assembles AIRoTAKE equipment in Greater Noida, India. We welcome enquiries from HVAC contractors, consultants and distributors. Supply and service options depend on the destination.',
