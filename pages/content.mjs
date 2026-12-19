@@ -2,7 +2,7 @@
 export default [
 {
 slug:'commercial-kitchen-esp', label:'Commercial kitchen ESP', image:'esp_unit_front',
-title:'Commercial Kitchen ESP Systems | AESP Series', heading:'Commercial kitchen electrostatic precipitators',
+title:'Electrostatic Precipitator Manufacturer in India', heading:'Commercial kitchen electrostatic precipitators',
 description:'Compare eight AIRoTAKE AESP models for commercial kitchen exhaust. Review airflow ranges, collector access and duct requirements before requesting a quote.',
 intro:'AESP units collect airborne grease and smoke particles downstream of the kitchen hood. The range covers eight models with airflow bands from 3,000 to 42,500 CMH.',
 topic:'Specifying an AESP unit',
