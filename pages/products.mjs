@@ -50,7 +50,7 @@ export function generateProducts({site,tag,headNav}){
   const csv=[...specs,['Selection note',note],['Power consumption, pressure drop and efficiency','Request model-specific data from AIRoTAKE'],['Product page',site+m.url]];
   writeFileSync(dir+file,'\uFEFF'+csv.map(r=>r.map(v=>'"'+v.replaceAll('"','""')+'"').join(',')).join('\r\n'));
   const quote='/?model='+m.slug+'#contact';
-  const wa='https://wa.me/916302104702?text='+encodeURIComponent('Hello AIRoTAKE, please share a quotation and confirm specifications for '+m.id+' ('+cmh(m)+' CMH).');
+  const wa='https://wa.me/916302104702?text='+encodeURIComponent('Hello AiroTake Team, please share a quotation and confirm specifications for '+m.id+' ('+cmh(m)+' CMH).');
   const title=m.id+' Kitchen ESP | '+cmh(m)+' CMH | AIRoTAKE';
   const description='Review the AIRoTAKE '+m.id+' kitchen ESP for '+cmh(m)+' CMH. Check cabinet dimensions, supply and service access, compare models and request a quote.';
   const url=site+m.url;
