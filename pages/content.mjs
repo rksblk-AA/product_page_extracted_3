@@ -106,7 +106,7 @@ notes:[
 ['Airflow and cabinet fit','Start with the exhaust volume for each duct. Compare the AESP airflow bands and cabinet dimensions with the space available at the proposed installation point.'],
 ['Product focus','Our AESP range addresses smoke particles and oil mist in commercial kitchen exhaust. We discuss odour concerns separately because the treatment depends on the compounds involved.'],
 ['Service access','A kitchen team needs a practical route from the cabinet to the cleaning area. Check that route with the contractor while the duct layout is still open to changes.']],
-faq:[['Who should I contact about AESP equipment?','Contact Uniservice Solutions through the AIRoTAKE enquiry form or sales@airotake.com. Include a project reference so drawings and correspondence can be matched.'],['Can I enquire from outside India?','Yes. Share the destination, design airflow and local documentation requirements so the team can assess supply feasibility.']],
+faq:[['Who should I contact about AESP equipment?','Contact the AiroTake Team through the AIRoTAKE enquiry form or sales@airotake.com. Include a project reference so drawings and correspondence can be matched.'],['Can I enquire from outside India?','Yes. Share the destination, design airflow and local documentation requirements so the team can assess supply feasibility.']],
 related:[0,7,10]},
 {
 slug:'downloads',label:'Downloads',image:'esp_unit_front',
@@ -122,7 +122,7 @@ faq:[['What should I check in an ESP performance test report?','Match the model 
 related:[0,1,7]},
 {
 slug:'contact-us',label:'Contact',image:'esp_open_door',
-title:'Contact AIRoTAKE | ESP Quotations and Support',heading:'Contact AIRoTAKE',
+title:'Contact AIRoTAKE | ESP Quotations and Support',heading:'Contact AiroTake Team',
 description:'Reach Uniservice Solutions in Greater Noida for kitchen ESP quotes, service requests and international enquiries. Share the site location and exhaust duty.',
 intro:'For a quotation, send your project location and the airflow for each exhaust line. If you are still planning the kitchen, a hood schedule or layout will help us understand the requirement.',
 topic:'Route your enquiry',
