@@ -38,7 +38,7 @@ faq:[['Can one ESP serve a fryer and a wok?','First establish whether the hoods 
 related:[0,1,4]},
 {
 slug:'hotel-kitchen-exhaust',label:'Hotels',image:'esp_unit_front',
-title:'Hotel Kitchen Exhaust Filtration for HVAC Projects',heading:'Hotel kitchen exhaust filtration',
+title:'Hotel Kitchen Exhaust Filtration for HVAC',heading:'Hotel kitchen exhaust filtration',
 description:'Prepare a hotel ESP schedule for banquet kitchens, restaurants and room service. Coordinate peak airflow, service access and exhaust discharge locations.',
 intro:'A banquet kitchen reaches peak load around events, while an all-day kitchen may run through several shifts. Specify each exhaust route against its own operating pattern.',
 topic:'Coordinate the hotel service areas',
