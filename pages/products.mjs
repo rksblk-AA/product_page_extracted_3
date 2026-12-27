@@ -34,6 +34,9 @@ const photos=[
 ];
 export function generateProducts({site,tag,headNav}){
  for(const m of range){
+  const iso=m.id==='AESP 105';
+  const gallery=iso? [['aesp-105-isometric','Isometric','AESP 105 kitchen ESP viewed from above showing the control door and collector cells'],...photos.slice(1)] : photos;
+  const asset=pic=>'/assets/'+pic+(pic==='aesp-105-isometric'?'.webp':'.jpg');
   const [guide,application,advice]=applications[m.number];
   const note=notes[m.number] || 'Confirm the duct connections and service clearance for your site.';
   const status = m.review ? 'Engineering review required' : 'Preliminary selection';
@@ -61,7 +64,7 @@ export function generateProducts({site,tag,headNav}){
     {'@type':'ItemPage','@id':url+'#page',url,name:title,description,mainEntity:{'@id':url+'#product'}},
     {'@type':'Product','@id':url+'#product',mainEntityOfPage:{'@id':url+'#page'},name:'AIRoTAKE '+m.id+' kitchen electrostatic precipitator',model:m.id,url,description,
      brand:{'@type':'Brand',name:'AIRoTAKE'},manufacturer:company,
-     image:photos.slice(0,2).map(([pic])=>site+'/assets/'+pic+'.jpg'),
+     image:gallery.slice(0,iso?1:2).map(([pic])=>site+asset(pic)),
      additionalProperty:specs.slice(1).filter(([k])=>!m.review || k==='Status').map(([name,value])=>({'@type':'PropertyValue',name,value}))},
     {'@type':'BreadcrumbList',itemListElement:[['Home','/'],['Kitchen ESP','/commercial-kitchen-esp/'],[m.id,m.url]].map(([name,path],i)=>({'@type':'ListItem',position:i+1,name,item:site+path}))}
   ]};
@@ -74,10 +77,10 @@ export function generateProducts({site,tag,headNav}){
 <meta name="twitter:description" content="${description}">
 <meta name="twitter:card" content="summary_large_image">
 <meta property="og:type" content="website"><meta property="og:url" content="${url}">
-<meta property="og:image" content="${site}/assets/esp_unit_front.jpg">
-<meta name="twitter:image" content="${site}/assets/esp_unit_front.jpg">
-<meta property="og:site_name" content="AIRoTAKE"><meta property="og:image:alt" content="AESP series cabinet with control panel">
-<meta name="twitter:image:alt" content="AESP series cabinet with control panel">
+<meta property="og:image" content="${site+asset(gallery[0][0])}">
+<meta name="twitter:image" content="${site+asset(gallery[0][0])}">
+<meta property="og:site_name" content="AIRoTAKE"><meta property="og:image:alt" content="${gallery[0][2]}">
+<meta name="twitter:image:alt" content="${gallery[0][2]}">
 <link rel="icon" href="/assets/airotake_logo.png">
 <link rel="stylesheet" href="/guide.css"><link rel="stylesheet" href="/products.css">
 <script type="application/ld+json">${JSON.stringify(schema)}</script>
@@ -87,15 +90,15 @@ ${headNav}<details><summary>Menu</summary>${headNav}</details><a class="btn" hre
 <main><div class="hero"><div class="wrap">
 <nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/commercial-kitchen-esp/">Kitchen ESP</a> / <span aria-current="page">${m.id}</span></nav>
 <div class="split"><div><span class="tag">AIRoTAKE · ${m.pending?'AESP series':m.tierLabel+' · AESP series'}</span>
-<h1>${m.id} <span>Kitchen ESP</span></h1>
-<p>Electrostatic precipitator for smoke particles and oil mist in commercial kitchen exhaust.</p>
+<h1>${m.id} ${m.id==='AESP 105'?`<span style="font-size:clamp(1.1rem,3vw,1.65rem);overflow-wrap:anywhere">Electrostatic Precipitator for Commercial Kitchens</span>`:`<span>Kitchen ESP</span>`}</h1>
+<p>${m.id==='AESP 105'?`Captures oil mist and smoke particles in kitchen exhaust.`:`Electrostatic precipitator for smoke particles and oil mist in commercial kitchen exhaust.`}</p>
 <div class="duty${m.review?' review':''}">${m.review?'<strong>Engineering review required</strong>':''}
 ${m.pending?'<span>Send your design airflow and duct size. We will check availability and cabinet dimensions before quoting.</span>':m.review?`<span>Reference only · ${cmh(m)} CMH (approx. ${cfm(m)} CFM). Confirm the specifications before selection.</span>`:`<strong>${cmh(m)} CMH</strong><span>Approx. ${cfm(m)} CFM</span>`}</div>
 <div class="actions"><a class="btn" href="${quote}">${m.review?'Request review of':'Get a quote for'} ${m.id}</a><a href="${wa}">WhatsApp enquiry</a></div>
 <div class="actions"><a href="#specs">Specifications ↓</a><a href="#compare">Compare models ↓</a></div></div>
 <div class="gallery" role="group" aria-label="Series gallery">
-${photos.map(([pic,label,alt],i)=>`<input type="radio" id="view${i}" name="view" ${i===0?'checked':''}><label for="view${i}">${label}</label><img ${i?'loading="lazy"':''} src="/assets/${pic}.jpg" alt="${alt}">`).join('\n')}
-<small>Series reference images. Cabinet configuration varies by model.</small></div></div>
+${gallery.map(([pic,label,alt],i)=>`<input type="radio" id="view${i}" name="view" ${i===0?'checked':''}><label for="view${i}">${label}</label><img ${i?'loading="lazy"':''} src="${asset(pic)}" alt="${alt}">`).join('\n')}
+<small>${iso?'AESP 105 isometric view. Interior and duct layout are reference images.':'Series reference images. Cabinet configuration varies by model.'}</small></div></div>
 </div></div>
 <div class="wrap">
 <section class="block lower" id="specs"><div><h2>${m.id} specifications</h2>
@@ -106,7 +109,7 @@ ${photos.map(([pic,label,alt],i)=>`<input type="radio" id="view${i}" name="view"
 <a href="/assets/Airotake_ESP_Catalogue_2.0.pdf" download>Series catalogue (PDF)</a>
 <p>Review the <a href="/kitchen-esp-engineering-guide/">airflow and fan pressure guide</a>. For fan selection and electrical design, request model-specific pressure drop, efficiency and power consumption at the design airflow.</p>
 <a href="${quote}">Request technical data →</a></aside></section>
-<section class="block"><h2>Planning for ${m.id}</h2><div class="grid">
+<section class="block">${m.id==='AESP 105'?`<h2>Planning for AESP 105</h2><p><strong>Is 6,000 CFM a fit?</strong> At about 10,194 CMH, it falls within the AESP 105 airflow range. Share your duct size, fan schedule and project city so we can check space and available fan pressure before quoting.</p>`:`<h2>Planning for ${m.id}</h2>`}<div class="grid">
 <article><h3><a href="/${guide}/">${application}</a></h3><p>${advice}</p></article>
 <article><h3>Installation space</h3><p>${m.review?'Confirm the cabinet size for your site. Allow space for transitions, door swing and cell withdrawal.':`Allow for the ${size(m)} cabinet plus transitions, service door swing and cell withdrawal.`} Confirm airflow direction and support requirements with the project engineer.</p></article>
 <article><h3>Maintenance access</h3><p>Keep the service side accessible and plan cleaning around grease loading and operating hours. Arrange internal work through qualified personnel.</p><a href="/esp-service-maintenance/">Service planning →</a></article>
