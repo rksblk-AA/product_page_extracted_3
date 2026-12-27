@@ -5,10 +5,11 @@
 - Main Site: https://www.airotake.com/
 - Catalogue PDF: https://www.airotake.com/assets/Airotake_ESP_Catalogue_2.0.pdf
 
-## Product Lineup (AESP Series — 220/240V 50Hz 1ph)
+## AESP series
 - AESP 35: 3,000–4,000 CMH | 720 × 550 × 680 mm (Single-Floor)
 - AESP 70: 6,500–7,500 CMH | 1240 × 550 × 680 mm (Single-Floor)
 - AESP 105: 10,000–10,500 CMH | 1760 × 550 × 680 mm (Single-Floor)
+
 - AESP 140: 13,500–14,500 CMH | 1240 × 550 × 1360 mm (Double-Floor)
 - AESP 210: 20,500–21,500 CMH | 1760 × 550 × 1360 mm (Double-Floor)
 - AESP 280: 27,500–28,500 CMH | 1760 × 550 × 2040 mm (Three-Floor)

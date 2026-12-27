@@ -2,6 +2,7 @@
 h1 span{display:block;font-size:.64em;margin-top:.15em;color:var(--sea)}
 .duty{border-left:4px solid #57a43d;padding-left:1rem;margin-top:1.4rem}
 .duty strong{display:block;font-size:clamp(1.2rem,2vw,1.55rem);color:var(--ink)}
+.duty.review{border-color:#b96913;background:#fff8e9;padding:.85rem 1rem;border-radius:0 8px 8px 0}.duty.review strong{color:#784003;font-size:1.12rem}
 .gallery{display:grid;grid-template-columns:repeat(3,1fr);border-radius:16px;background:white;overflow:hidden;box-shadow:0 14px 40px #0b396415;position:relative}
 .gallery img{grid-area:1/1/2/-1;display:none;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain}
 .gallery input{position:absolute;opacity:0;width:1px;height:1px}

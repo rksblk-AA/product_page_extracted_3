@@ -4,7 +4,7 @@ export default [
 slug:'commercial-kitchen-esp', label:'Commercial kitchen ESP', image:'esp_unit_front',
 title:'Electrostatic Precipitator Manufacturer in India', heading:'Commercial kitchen electrostatic precipitators',
 description:'Compare eight AIRoTAKE AESP models for commercial kitchen exhaust. Review airflow ranges, collector access and duct requirements before requesting a quote.',
-intro:'AESP units collect airborne grease and smoke particles downstream of the kitchen hood. The range covers eight models with airflow bands from 3,000 to 42,500 CMH.',
+intro:'AESP units collect airborne grease and smoke particles downstream of the kitchen hood. Compare airflow and cabinet dimensions for all eight models, from AESP 35 to AESP 420.',
 topic:'Specifying an AESP unit',
 notes:[
 ['Start with the hood schedule','Use the exhaust volume for the duct serving the proposed ESP. A kitchen with two separate exhaust routes may need two different selections. Record the units alongside each value.'],
@@ -43,7 +43,7 @@ description:'Prepare a hotel ESP schedule for banquet kitchens, restaurants and 
 intro:'A banquet kitchen reaches peak load around events, while an all-day kitchen may run through several shifts. Specify each exhaust route against its own operating pattern.',
 topic:'Coordinate the hotel service areas',
 notes:[
-['Map kitchens to risers','Mark each hood, branch and riser on the mechanical drawing. Give each proposed ESP a location reference so the equipment schedule can be checked against the correct fan.'],
+['Map kitchens to risers','Mark each hood, branch and riser on the kitchen layout. Give each proposed ESP a location reference so the equipment schedule can be checked against the correct fan.'],
 ['Check simultaneous operation','Review a banquet changeover alongside normal restaurant service. Ask the consultant which hoods and fans run together and how airflow changes under partial operation.'],
 ['Plan around occupied rooms','Identify fresh-air intakes, guest terraces and service corridors near the discharge. Reserve a route for removing cells that keeps cleaning work clear of guest circulation.']],
 faq:[['Should every hotel kitchen use the same model?','Select by duct airflow and space at each location. Similar menus can still require different cabinet sizes.'],['What should go into the equipment schedule?','Include the kitchen name, fan reference, duty airflow, duct size, service side and any requirement for odour treatment.']],
@@ -106,19 +106,19 @@ notes:[
 ['Airflow and cabinet fit','Start with the exhaust volume for each duct. Compare the AESP airflow bands and cabinet dimensions with the space available at the proposed installation point.'],
 ['Product focus','Our AESP range addresses smoke particles and oil mist in commercial kitchen exhaust. We discuss odour concerns separately because the treatment depends on the compounds involved.'],
 ['Service access','A kitchen team needs a practical route from the cabinet to the cleaning area. Check that route with the contractor while the duct layout is still open to changes.']],
-faq:[['Who should I contact about AESP equipment?','Contact the AiroTake Team through the AIRoTAKE enquiry form or sales@airotake.com. Include a project reference so drawings and correspondence can be matched.'],['Can I enquire from outside India?','Yes. Share the destination, design airflow and local documentation requirements so the team can assess supply feasibility.']],
+faq:[['Who should I contact about AESP equipment?','Contact the AiroTake Team through the AIRoTAKE enquiry form or sales@airotake.com. Include a project reference so we can match your enquiry with the correct site.'],['Can I enquire from outside India?','Yes. Share the destination, design airflow and local documentation requirements so the team can assess supply feasibility.']],
 related:[0,7,10]},
 {
 slug:'downloads',label:'Downloads',image:'esp_unit_front',
 title:'AESP Catalogue PDF and Kitchen ESP Demo',heading:'AESP catalogue and technical resources',
 description:'Download the AIRoTAKE ESP Catalogue 2.0 PDF, watch the working demonstration and find model selection information for kitchen exhaust projects.',
-intro:'Use the catalogue to shortlist AESP units, then review the airflow and cabinet dimensions against your project drawings.',
+intro:'Use the catalogue to shortlist AESP units, then review the airflow and cabinet dimensions against your site requirements.',
 topic:'Using the technical information',
 notes:[
 ['Read the airflow bands','Match the CMH value on the fan schedule to a listed model range. Keep CFM and CMH clearly labelled when sharing a schedule with suppliers.'],
-['Check drawing requirements','The cabinet dimensions are a starting point for layout planning. Request confirmation of the connection faces, service side and withdrawal clearance for your selected unit.'],
+['Check connection sizes','The cabinet dimensions are a starting point for layout planning. Request confirmation of the connection faces, service side and withdrawal clearance for your selected unit.'],
 ['Watch the demonstration','The animation illustrates particle collection with the ESP switched off and on. It explains the operating principle and does not establish a measured capture rate.']],
-faq:[['What should I check in an ESP performance test report?','Match the model and test airflow to your project. Check the test method, particle size range, inlet and outlet concentrations and pressure drop. A particle removal result does not establish odour removal.'],['Can I request a model-specific drawing?','Send the model reference and required drawing format. AIRoTAKE can confirm what is available for your project.'],['Which file should I share with a consultant?','Share the AESP catalogue along with your hood schedule. For final approval, request confirmation of the selected equipment and project-specific data.']],
+faq:[['What should I check in an ESP performance test report?','Match the model and test airflow to your project. Check the test method, particle size range, inlet and outlet concentrations and pressure drop. A particle removal result does not establish odour removal.'],['Where can I find the specifications for each model?','Open a model page to view the specifications and download the CSV. If a model needs engineering review, send your airflow and available space to Team AiroTake.'],['Which file should I share with a consultant?','Share the AESP catalogue along with your hood schedule. For final approval, request confirmation of the selected equipment and project-specific data.']],
 related:[0,1,7]},
 {
 slug:'contact-us',label:'Contact',image:'esp_open_door',
@@ -130,6 +130,6 @@ notes:[
 ['Equipment quotations','Include the kitchen type, cooking equipment, airflow in CMH or CFM and duct dimensions. Mention whether the concern is visible smoke, odour or both.'],
 ['Existing installations','Use the AESP model and site name as your reference. Describe the issue, operating hours and any recent changes to the exhaust system.'],
 ['International and trade enquiries','Include the destination city and country, power supply, project timeline and documentation requirements. Dealers can also share the territory and type of projects they serve.']],
-faq:[['How can I share a drawing?','Email the layout to sales@airotake.com with the site name in the subject. Use the same reference in the quotation form.'],['Can I arrange a visit?','Please contact the Greater Noida team before travelling to confirm the appointment and location.']],
+faq:[['How can I share project details?','Email your airflow and duct sizes to sales@airotake.com with the site name in the subject. Use the same reference in the quotation form.'],['Can I arrange a visit?','Please contact the Greater Noida team before travelling to confirm the appointment and location.']],
 related:[0,7,8]}
 ];

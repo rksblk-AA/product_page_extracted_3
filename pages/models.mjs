@@ -1,4 +1,4 @@
-// The project brief and existing site take precedence over conflicting catalogue rows.
+// Website specifications confirmed by the manufacturer on 27 December 2026.
 // Catalogue 2.0 p.5 agrees through 315. Page 7 differs. Neither table lists 420.
 export const CMH_TO_CFM = 1 / (60 * 0.3048 ** 3);
 const rows = [
@@ -14,12 +14,16 @@ const rows = [
 ];
 const supply = '220/240V 50Hz 1ph';
 export const AESP_MODELS = rows.map(([number,minCmh,maxCmh,l,w,h]) => {
-  const tier = h / 680;
+  const pending = minCmh == null;
+  const tier = pending ? null : h / 680;
   const slug = 'aesp-' + number;
   return {
     number, id:'AESP '+number, slug, url:'/products/'+slug+'/',
-    minCmh,maxCmh,l,w,h,tier,power:supply,
-    tierLabel:['','Single-Floor','Double-Floor','Three-Floor'][tier],
-    minCfm:Math.round(minCmh*CMH_TO_CFM), maxCfm:Math.round(maxCmh*CMH_TO_CFM)
+    suction:number===105 ? {inner:'1500 × 490 mm',outer:'1600 × 590 mm'} : null,
+    pending, review:pending,
+    minCmh,maxCmh,l,w,h,tier,power:pending ? null : supply,
+    tierLabel:pending ? null : ['','Single-Floor','Double-Floor','Three-Floor'][tier],
+    minCfm:pending ? null : Math.round(minCmh*CMH_TO_CFM), maxCfm:pending ? null : Math.round(maxCmh*CMH_TO_CFM)
   };
 });
+export const SIZED_MODELS = AESP_MODELS.filter(m=>!m.pending);

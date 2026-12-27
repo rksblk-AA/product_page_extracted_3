@@ -19,13 +19,13 @@ export const international = {
 };
 export const regionalNotes=`
 <section class="block lower" id="india"><div><h2>Projects in India</h2>
-<p>For a retrofit, include the city, PIN code, fan nameplate details and a marked-up drawing of the available duct run. Identify who will measure the airflow and arrange access to the plant area.</p>
+<p>For a retrofit, include the city, PIN code, fan nameplate details and the dimensions of the available duct run. Identify who will measure the airflow and arrange access to the plant area.</p>
 <p>For a new kitchen, share the mechanical schedule and cooking equipment list. Note the delivery floor and any lift or stair restrictions so the cabinet route can be reviewed.</p></div>
 <aside class="company-note"><h3>Greater Noida assembly unit</h3><p>Uniservice Solutions<br>Bisrakh, Greater Noida<br>Uttar Pradesh, India</p><a href="/contact-us/">Contact the team →</a></aside></section>
 <section class="block" id="international"><h2>Middle East and other international enquiries</h2>
 <div class="grid">
 <article><h3>Electrical compatibility</h3><p>Provide voltage, frequency and phase at the installation. The listed AESP supply is 220/240 V, 50 Hz, single phase. If the site uses 60 Hz, request written compatibility confirmation before shortlisting.</p></article>
 <article><h3>Environmental conditions</h3><p>For a rooftop proposal, include the expected ambient temperature, dust exposure, weather protection and access route. Confirm enclosure suitability for that site.</p></article>
-<article><h3>Submittals and logistics</h3><p>List required approvals, test reports, drawing formats and the receiving port or city. Agree on delivery responsibilities, spare parts and local support before placing an order.</p></article>
+<article><h3>Submittals and logistics</h3><p>List required approvals, test reports, required specifications and the receiving port or city. Agree on delivery responsibilities, spare parts and local support before placing an order.</p></article>
 </div><div class="actions"><a class="btn" href="/#contact">Request a project quotation</a><a href="/contact-us/#technical">Send a technical schedule</a></div></section>`;
 

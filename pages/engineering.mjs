@@ -44,7 +44,7 @@ export const articles=`
 <a href="/products/aesp-105/">Review the AESP 105 cabinet →</a></div>
 <aside class="company-note"><h3>Airflow conversion</h3>
 <p>CMH × 0.588578 ≈ CFM</p><p>CFM × 1.699011 ≈ CMH</p>
-<p>Round only the displayed result. Keep the original units on the drawing.</p>
+<p>Round only the displayed result. Keep the original units in your project notes.</p>
 <a href="/#selector">Use the model selector →</a></aside></section>
 <section class="block" id="pressure"><h2>Pressure drop and energy use</h2>
 <div class="grid">
@@ -56,9 +56,9 @@ export const articles=`
 <p>Conceptual airflow path for discussion with the project engineer. Actual fan position and duct routing depend on the site.</p>
 <ol class="airpath"><li>Hood and baffle</li><li>ESP collector</li><li>Optional carbon</li><li>Extract fan</li><li>Discharge</li></ol>
 <div class="grid">
-<article><h3>Indoor plant space</h3><p>Check the delivery route, door swing, full withdrawal length of the collector cells and the route to a wash area. Mark nearby pipework and cable trays on the section drawing.</p></article>
+<article><h3>Indoor plant space</h3><p>Check the delivery route, door swing, full withdrawal length of the collector cells and the route to a wash area. Check for obstructions from nearby pipework and cable trays.</p></article>
 <article><h3>Rooftop proposal</h3><p>Confirm outdoor suitability in writing for the selected unit. Ask the project engineer to review weather protection, structural support, drainage, access and separation from air intakes.</p></article>
-<article><h3>Drawing request</h3><p>Send the model, airflow direction, connection sizes, service side and required file format. Confirm drawing availability and revision before fabrication.</p><a href="/contact-us/#technical">Request a project drawing →</a></article>
+<article><h3>Connection details</h3><p>Share the model, airflow direction, duct opening and service side. Confirm the connection sizes and available clearances before fabrication.</p><a href="/contact-us/#technical">Request technical details →</a></article>
 </div></section>
 <section class="block" id="maintenance"><h2>Plan maintenance around the cooking load</h2>
 <p>A fryer that runs through two shifts may load the collector differently from a banquet line used on weekends. Record the menu, hours and visible changes at the discharge. Ask qualified service personnel to set inspection intervals using the equipment instructions and observed grease build-up.</p>

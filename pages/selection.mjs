@@ -1,4 +1,4 @@
-import { AESP_MODELS as models } from './models.mjs';
+import { SIZED_MODELS as models } from './models.mjs';
 
 // A candidate must meet both limits. The enclosure check excludes duct transitions,
 // service clearances and the combined footprint of any parallel arrangement.
@@ -18,7 +18,7 @@ export function shortlist(flow, space = [], kitchen = true) {
     options.push({model,count,perUnit:flow/count});
   }
   options.sort((a,b) => a.count-b.count || a.model.maxCmh-b.model.maxCmh);
-  const status = direct ? (fits(direct) ? 'single' : 'fit') :
+  const status = direct ? (!fits(direct) ? 'fit' : direct.review ? 'review' : 'single') :
     flow < models[0].minCmh ? 'below' : flow > models.at(-1).maxCmh ? 'above' : 'gap';
   return {status,options};
 }

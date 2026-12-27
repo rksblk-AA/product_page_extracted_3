@@ -19,7 +19,7 @@ export const companySections = {
       <span class="tag">Greater Noida · Uttar Pradesh</span>
       <h2>From sheet metal to a finished ESP</h2>
       <p>Uniservice Solutions arranges sheet metal fabrication for the cabinets and imports selected components. At our Greater Noida facility, we assemble the cabinets and components into finished AESP units.</p>
-      <p>The service door gives access to the washable collector cells. On a layout drawing, leave room for the door to open and for the full length of a cell to slide out.</p>
+      <p>The service door gives access to the washable collector cells. Leave room for the door to open and for the full length of a cell to slide out.</p>
       <a href="/commercial-kitchen-esp/#models">Compare cabinet dimensions →</a>
     </div>
   </div>
@@ -29,12 +29,12 @@ export const companySections = {
     <h2>Pre-Dispatch Quality Inspection</h2>
     <p>Each AIRoTAKE ESP unit undergoes a visual inspection before dispatch to check its overall condition and assembly.</p>
     <p>If your project requires an inspection before dispatch, send the acceptance criteria with your enquiry. Specify the model, cabinet dimensions, supply voltage and any checks your consultant needs to witness.</p>
-    <p>List the drawings, reports or certificates your client requires. Ask us to confirm in writing which checks and documents can be included before you place an order.</p>
+    <p>List the technical details, reports or certificates your client requires. Ask us to confirm in writing which checks and documents can be included before you place an order.</p>
     <a href="/contact-us/#technical">Discuss project requirements →</a>
   </div>
   <aside class="company-note">
     <h3>Our mission</h3><p>Help kitchen operators control smoke and oil mist with equipment that fits their ductwork and can be accessed for cleaning.</p>
-    <h3>Our vision</h3><p>Make airflow, service access and maintenance part of kitchen planning from the first layout drawing.</p>
+    <h3>Our vision</h3><p>Make airflow, service access and maintenance part of kitchen planning from the start.</p>
   </aside>
 </section>
 <section class="panel"><h2>Working with AIRoTAKE</h2>
@@ -57,8 +57,8 @@ export const companySections = {
 </section>`,
   'contact-us':`
 <section class="block lower" id="technical">
-  <div><span class="tag">Technical support</span><h2>Send the project drawings</h2>
-    <p>Email your hood schedule and duct layout with the project name. Mark the proposed cabinet position, airflow direction and available service clearance. Include the country of installation and any inspection or documentation requirements.</p>
+  <div><span class="tag">Technical support</span><h2>Share your project details</h2>
+    <p>Email the project name, hood airflow and duct dimensions. Include the proposed cabinet position, airflow direction and available service clearance. Tell us the country of installation and any inspection or documentation requirements.</p>
     <a href="mailto:sales@airotake.com?subject=AESP%20project%20review">Email project details →</a>
   </div>
   <aside class="company-note"><h3>Already have an AESP unit?</h3>
