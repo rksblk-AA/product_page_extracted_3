@@ -1113,33 +1113,33 @@
 
         <!-- Right Interactive Quote Form -->
         <div class="lg:col-span-7 bg-white text-brandblue-950 rounded-2xl p-6 sm:p-8 shadow-2xl">
-          <form id="quoteForm" class="space-y-4" novalidate>
+          <style>#quoteForm [aria-invalid]{border:2px solid #b91c1c}#quoteForm #qAirflow:disabled{display:none}@media(max-width:640px){#quoteForm :is(input,textarea,select){font-size:16px}}</style><form id="quoteForm" class="space-y-4" novalidate>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
-                <label for="qName" class="block text-xs font-bold text-slate-700 mb-1">Full Name *</label>
-                <input id="qName" type="text" required placeholder="e.g. Rajesh Verma" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brandgreen-500" />
+                <label for="qName" class="block text-xs font-bold text-slate-700 mb-1">Company or name *</label>
+                <input type="hidden" id="qCompany"><input id="qName" type="text" required placeholder="Your company or full name" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brandgreen-500" />
               </div>
               <div>
-                <label for="qCompany" class="block text-xs font-bold text-slate-700 mb-1">Company / Kitchen Name</label>
-                <input id="qCompany" type="text" placeholder="e.g. Spice Route Hospitality" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brandgreen-500" />
+                <label for="qCity" class="block text-xs font-bold text-slate-700 mb-1">Project city *</label>
+                <input id="qCity" required type="text" placeholder="e.g. Noida" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brandgreen-500" />
+              </div>
+            </div>
+
+            <p style="font-size:14px;font-weight:600">Enter a phone number or email address *</p><div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label for="qPhone" class="block text-xs font-bold text-slate-700 mb-1">Phone / WhatsApp</label>
+                <input id="qPhone" type="tel" placeholder="+91 98XXXXXXXX" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brandgreen-500" />
+              </div>
+              <div>
+                <label for="qEmail" class="block text-xs font-bold text-slate-700 mb-1">Email</label>
+                <input id="qEmail" type="email" placeholder="name@company.com" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brandgreen-500" />
               </div>
             </div>
 
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
-                <label for="qPhone" class="block text-xs font-bold text-slate-700 mb-1">Phone / WhatsApp *</label>
-                <input id="qPhone" type="tel" required placeholder="+91 98XXXXXXXX" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brandgreen-500" />
-              </div>
-              <div>
-                <label for="qEmail" class="block text-xs font-bold text-slate-700 mb-1">Email Address *</label>
-                <input id="qEmail" type="email" required placeholder="name@company.com" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brandgreen-500" />
-              </div>
-            </div>
-
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-              <div>
-                <label for="qAirflow" class="block text-xs font-bold text-slate-700 mb-1">Required Airflow (CMH / CFM)</label>
-                <input id="qAirflow" type="text" placeholder="e.g. 10,000 CMH" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brandgreen-500" />
+                <label for="qAirflow" class="block text-xs font-bold text-slate-700 mb-1">Airflow</label>
+                <select id="flowUnit" aria-label="Airflow unit" style="width:100%;padding:9px;border:1px solid #cbd5e1;border-radius:12px;margin-bottom:5px"><option value="unknown">Airflow unknown</option><option>CMH</option><option>CFM</option></select><input inputmode="decimal" id="qAirflow" type="text" placeholder="e.g. 10,000 CMH" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brandgreen-500" />
               </div>
               <div>
                 <label for="qProjectType" class="block text-xs font-bold text-slate-700 mb-1">Project Type</label>
@@ -1155,8 +1155,8 @@
             </div>
 
             <div>
-              <label for="qMessage" class="block text-xs font-bold text-slate-700 mb-1">Project Notes &amp; City</label>
-              <textarea id="qMessage" rows="3" placeholder="Mention site city, duct size, Smart ESP monitor, or odour control requirements..." class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brandgreen-500"></textarea>
+              <label for="qMessage" class="block text-xs font-bold text-slate-700 mb-1">Requirement *</label>
+              <textarea id="qMessage" required maxlength="1900" rows="3" placeholder="What do you need for this project?" class="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-brandgreen-500"></textarea>
             </div>
 
             <label hidden aria-hidden="true">Website<input type="text" id="companyWebsite" autocomplete="off" tabindex="-1"></label>
