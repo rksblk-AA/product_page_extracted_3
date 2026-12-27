@@ -5,6 +5,28 @@ export function installEnquiry(){
   const form=el('quoteForm'), submit=el('btnSubmit'), error=el('formError'), modal=el('quoteModal');
   const fields=Object.fromEntries(Object.keys(limits).map(k=>[k,el('q'+k[0].toUpperCase()+k.slice(1))]));
   for(const [key,input] of Object.entries(fields))if(input.tagName!=='SELECT')input.maxLength=limits[key];
+  const city=el('qCity'), flow=fields.airflow, unit=el('flowUnit');
+  function sync(){
+    flow.disabled=unit.value==='unknown';
+    flow.placeholder=flow.disabled?'Airflow unknown':'e.g. 6000';
+  }
+  unit.onchange=sync;
+  sync();
+  el('prefillQuoteBtn').addEventListener('click',()=>{
+    if(flow.value.includes('CMH')){
+      flow.value=flow.value.split(' ')[0].replace(/,/g,'');
+      unit.value='CMH';
+      sync();
+    }
+  });
+  function flag(input,text){
+    input.setAttribute('aria-invalid','true');
+    input.setAttribute('aria-describedby','formError');
+    error.textContent=text;
+    error.classList.remove('hidden');
+    input.focus();
+    input.scrollIntoView({block:'center'});
+  }
   let busy=false,previous='',requestId='',message='';
   function close(){
     modal.classList.add('hidden');
@@ -21,10 +43,21 @@ export function installEnquiry(){
     event.preventDefault();
     if(busy)return;
     const data=Object.fromEntries(Object.entries(fields).map(([k,input])=>[k,input.value.trim()]));
+    form.querySelectorAll('[aria-invalid]').forEach(i=>{i.removeAttribute('aria-invalid');i.removeAttribute('aria-describedby')});
+    const raw=JSON.stringify([data,city.value,unit.value]);
+    const place=city.value.trim();
+    if(!data.name)return flag(fields.name,'Enter your company or name.');
+    if(!place)return flag(city,'Enter the project city.');
+    if(!data.phone&&!data.email)return flag(fields.phone,'Enter a phone number or email address.');
+    if(!flow.disabled && (!/^\d+(\.\d+)?$/.test(data.airflow)||Number(data.airflow)<=0))return flag(flow,'Enter a positive airflow or choose Airflow unknown.');
+    data.airflow=flow.disabled?'unknown':data.airflow+' '+unit.value;
+    if(!data.message)return flag(fields.message,'Describe your requirement.');
+    const notes=data.message;
+    data.message='City: '+place+'\n'+notes;
     const issue=validate(data);
     error.textContent=issue;
     error.classList.toggle('hidden',!issue);
-    if(issue)return;
+    if(issue)return flag(/email/.test(issue)?fields.email:/phone/.test(issue)?fields.phone:fields.message,issue);
     const key=JSON.stringify(data);
     if(previous!==key){
       requestId=crypto.randomUUID();
@@ -64,13 +97,13 @@ export function installEnquiry(){
     el('modalTitle').textContent=saved?'Enquiry received':'Delivery not confirmed';
     el('modalSummary').textContent=saved?'Thank you. Your enquiry has been recorded by AIRoTAKE.':
       (errors[status]||'We could not verify that the enquiry was saved. Your details are still in the form. Please check with us on WhatsApp before resending.');
-    message=['AIRoTAKE enquiry',data.name,data.company,data.phone,data.email,data.projectType,data.airflow,data.message].filter(Boolean).join('\n');
+    message='Hello Team AiroTake, I need a kitchen ESP for a project in '+place+'. Airflow is '+data.airflow+'. Please confirm the model, GA drawing, supply scope and lead time. '+notes;
     modal.classList.remove('hidden');
     el('closeModalBtn').focus();
     if(saved){
-      if(Object.entries(fields).every(([k,input])=>data[k]===input.value.trim()))form.reset();
+      if(raw===JSON.stringify([Object.fromEntries(Object.entries(fields).map(([k,i])=>[k,i.value.trim()])),city.value,unit.value])){form.reset();sync();}
       previous='';
-      if(typeof window.gtag==='function')window.gtag('event','generate_lead',{project_type:data.projectType});
+      if(!/TEST-AESP105/i.test(data.name+' '+notes) && typeof window.gtag==='function')window.gtag('event','generate_lead',{project_type:data.projectType});
     }
   });
 }
