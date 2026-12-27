@@ -40,7 +40,7 @@ export const articles=`
 <section id="airflow" class="block lower"><div>
 <span class="tag">Worked example</span><h2>From a fan schedule to a model shortlist</h2>
 <p>CMH means cubic metres per hour. CFM means cubic feet per minute. Use the design flow through the proposed cabinet. Keep each separate exhaust branch on its own row.</p>
-<p><strong>Example:</strong> A branch carrying 6,000 CFM moves about 10,194 CMH. That falls within the listed AESP 105 range of 10,000–10,500 CMH. The next checks are the duct connections, access space and fan duty.</p>
+<p><strong>Example:</strong> A branch carrying 6,000 CFM moves about 10,194 CMH. That falls within the listed AESP 105 range of 10,000–10,500 CMH. The next checks are the duct connections, access space and fan duty.</p><p><a href="/commercial-kitchen-esp/"><strong>Compare kitchen ESP models →</strong></a></p>
 <a href="/products/aesp-105/">Review the AESP 105 cabinet →</a></div>
 <aside class="company-note"><h3>Airflow conversion</h3>
 <p>CMH × 0.588578 ≈ CFM</p><p>CFM × 1.699011 ≈ CMH</p>
