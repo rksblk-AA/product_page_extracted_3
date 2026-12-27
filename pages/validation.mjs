@@ -6,10 +6,11 @@ export function validate(data) {
     if(typeof value !== 'string' || value.length>max || /[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f]/.test(value) ||
       (field!=='message' && /[\n\r\t]/.test(value))) return 'Check the '+field+' field (maximum '+max+' characters).';
   }
-  if (!data.name.trim()) return 'Enter your name.';
-  if (!/^[+]?\d[\d() .-]*$/.test(data.phone) || !/^\d{7,15}$/.test(data.phone.replace(/\D/g,'')))
+  if (!data.name.trim()) return 'Enter your company or name.';
+  if (!data.phone && !data.email) return 'Enter your phone or email.';
+  if (data.phone && (!/^[+]?\d[\d() .-]*$/.test(data.phone) || !/^\d{7,15}$/.test(data.phone.replace(/\D/g,''))))
     return 'Enter a phone number with 7 to 15 digits, including the country code where applicable.';
-  if (!/^[^\s@]+@[^\s@.]+(?:\.[^\s@.]+)+$/.test(data.email)) return 'Enter a valid email address.';
+  if (data.email && !/^[^\s@]+@[^\s@.]+(?:\.[^\s@.]+)+$/.test(data.email)) return 'Enter a valid email address.';
   if (!types.includes(data.projectType)) return 'Choose a project type.';
   return '';
 }
