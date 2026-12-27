@@ -18,7 +18,7 @@ const gallery={
   esp_open_door:'Open AESP cabinet showing the collector chamber',
   kitchen_install:'Commercial kitchen exhaust duct and filtration unit'
 };
-const headNav=`<nav aria-label="Main"><a href="/">Home</a>${link(0)}<a href="/#applications">Applications</a>${link(9)}${link(8)}${link(10)}</nav>`;
+const headNav=`<nav aria-label="Main"><a href="/">Home</a><a href="/commercial-kitchen-esp/">Kitchen ESP</a><a href="/dry-scrubber-for-kitchen/">Kitchen Dry Scrubber</a><a href="/#applications">Applications</a>${link(9)}${link(8)}${link(10)}</nav>`;
 const models=comparison();
 const specials={
   1:`<section id="comparison" class="block"><h2>Dry vs wet kitchen scrubbers</h2>
@@ -89,7 +89,7 @@ ${i===9?'<a href="#files">View downloads ↓</a>':i===8?'<a href="#assembly">Our
 ${p.notes.map(([h,t])=>'<article><h3>'+h+'</h3><p>'+t+'</p></article>').join('\n')}
 </div></section>
 ${p===international?regionalNotes:p===engineering?articles:companySections[p.slug] || ''}
-${i===1?specials[1]:i===0?'<section class="block" id="models"><h2>Explore all eight AESP models</h2>'+models+'</section>':''}
+${i===1?specials[1]:i===0?'<section class="block" id="models"><h2>Explore all eight AESP models</h2><p>Open a model to request its GA drawing or quotation. For a breakdown of equipment and site costs, see the <a href="/kitchen-esp-project-enquiries/#boq">sample bill of quantities</a>.</p>'+models+'</section>':''}
 ${planning(p.slug)}
 <div class="block lower"><section id="faq"><h2>Frequently asked questions</h2>
 ${p.faq.map(([q,a])=>'<details><summary>'+q+'</summary><p>'+a+'</p></details>').join('\n')}

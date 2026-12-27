@@ -58,6 +58,7 @@ export const companySections = {
   'contact-us':`
 <section class="block lower" id="technical">
   <div><span class="tag">Technical support</span><h2>Share your project details</h2>
+    <p>For delivery or service availability in Delhi NCR or elsewhere in India, <a href="https://wa.me/916302104702?text=Hello%20Team%20AiroTake%2C%20please%20confirm%20delivery%20and%20service%20availability%20for%20my%20project.%20City%20or%20PIN%20code%3A%20">send your city or PIN code via WhatsApp</a>.</p>
     <p>Email the project name, hood airflow and duct dimensions. Include the proposed cabinet position, airflow direction and available service clearance. Tell us the country of installation and any inspection or documentation requirements.</p>
     <a href="mailto:sales@airotake.com?subject=AESP%20project%20review">Email project details →</a>
   </div>

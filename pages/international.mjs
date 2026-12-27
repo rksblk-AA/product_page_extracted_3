@@ -18,6 +18,16 @@ export const international = {
   related:[0,8,10]
 };
 export const regionalNotes=`
+<section class="block" id="boq"><h2>Sample bill of quantities for an Indian kitchen project</h2>
+<p>For one common duct at 6,000 CFM, ask for separate prices on these six lines. Confirm the scope in writing before placing an order.</p>
+<div class="grid">
+<article><h3>1. ESP cabinet</h3><p>1 × <a href="/products/aesp-105/">AESP 105</a> for review at 10,194 CMH. Ask for the ex-works price and list optional carbon separately.</p></article>
+<article><h3>2. Exhaust fan</h3><p>Confirm flow and static pressure. Mark this line as existing if the current fan can meet the duty.</p></article>
+<article><h3>3. Ductwork</h3><p>Measure the duct run and list transitions, supports and access panels from the approved layout.</p></article>
+<article><h3>4. Freight</h3><p>Specify the delivery PIN code and identify who handles unloading and lifting.</p></article>
+<article><h3>5. Installation</h3><p>Identify who will mount the unit, connect power and commission the system. Request a separate site labour price.</p></article>
+<article><h3>6. GST</h3><p>Show the taxable amount, applicable GST and final payable total on the quotation.</p></article>
+</div><a href="/?model=aesp-105#contact">Request an AESP 105 quotation →</a></section>
 <section class="block lower" id="india"><div><h2>Projects in India</h2>
 <p>For a retrofit, include the city, PIN code, fan nameplate details and the dimensions of the available duct run. Identify who will measure the airflow and arrange access to the plant area.</p>
 <p>For a new kitchen, share the mechanical schedule and cooking equipment list. Note the delivery floor and any lift or stair restrictions so the cabinet route can be reviewed.</p></div>

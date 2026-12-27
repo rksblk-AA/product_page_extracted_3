@@ -53,6 +53,12 @@ export function generateProducts({site,tag,headNav}){
   const file=m.slug+'-specifications.csv';
   const csv=[...specs,['Selection note',note],['Power consumption, pressure drop and efficiency','Request model-specific data from AIRoTAKE'],['Product page',site+m.url]];
   writeFileSync(dir+file,'\uFEFF'+csv.map(r=>r.map(v=>'"'+v.replaceAll('"','""')+'"').join(',')).join('\r\n'));
+  const example={
+    'AESP 35':'<strong>One hood at 2,000 CFM</strong> moves about 3,398 CMH, within the 3,000–4,000 CMH range. The <a href="/products/aesp-70/">AESP 70</a> starts at 6,500 CMH. For a tight ceiling space, check the 720 mm cabinet length and leave room to withdraw the collector.',
+    'AESP 70':'<strong>Two hoods on one common duct</strong> at 2,000 CFM each give about 6,796 CMH when both run at design flow. This exceeds the <a href="/products/aesp-35/">AESP 35</a> range and falls within 6,500–7,500 CMH. Check the fan duty at the combined flow. Size independent ducts separately.',
+    'AESP 105':'<strong>Is 6,000 CFM a fit?</strong> At about 10,194 CMH, this exceeds the 7,500 CMH upper limit of the <a href="/products/aesp-70/">AESP 70</a> and falls within the AESP 105 range. Share your duct size, fan schedule and project city so we can check space and available fan pressure before quoting.'
+  }[m.id];
+  const drawing='https://wa.me/916302104702?text='+encodeURIComponent('Hello Team AiroTake, please share the latest GA drawing for '+m.id+' showing inlet and outlet dimensions, airflow direction and service clearance. My project city is ___.');
   const quote='/?model='+m.slug+'#contact';
   const wa='https://wa.me/916302104702?text='+encodeURIComponent(m.review
     ? 'Hello Team AiroTake, please review '+m.id+' for my project and confirm the airflow and cabinet dimensions.'
@@ -93,7 +99,7 @@ ${headNav}<details><summary>Menu</summary>${headNav}</details><a class="btn" hre
 <div class="duty${m.review?' review':''}">${m.review?'<strong>Engineering review required</strong>':''}
 ${m.pending?'<span>Send your design airflow and duct size. We will check availability and cabinet dimensions before quoting.</span>':m.review?`<span>Reference only · ${cmh(m)} CMH (approx. ${cfm(m)} CFM). Confirm the specifications before selection.</span>`:`<strong>${cmh(m)} CMH</strong><span>Approx. ${cfm(m)} CFM</span>`}</div>
 <div class="actions"><a class="btn" href="${quote}">${m.review?'Request review of':'Get a quote for'} ${m.id}</a><a href="${wa}">WhatsApp enquiry</a></div>
-<div class="actions"><a href="#specs">Specifications ↓</a><a href="#compare">Compare models ↓</a></div></div>
+<div class="actions"><a href="${drawing}" target="_blank" rel="noopener">Request GA drawing via WhatsApp</a><a href="#specs">Specifications ↓</a><a href="#compare">Compare models ↓</a></div></div>
 <div class="gallery" role="group" aria-label="Series gallery">
 ${gallery.map(([pic,label,alt],i)=>`<input type="radio" id="view${i}" name="view" ${i===0?'checked':''}><label for="view${i}">${label}</label><img ${i?'loading="lazy"':''} src="${asset(pic)}" alt="${alt}">`).join('\n')}
 <small>${iso?'AESP 105 isometric view. Interior and duct layout are reference images.':'Series reference images. Cabinet configuration varies by model.'}</small></div></div>
@@ -107,7 +113,7 @@ ${gallery.map(([pic,label,alt],i)=>`<input type="radio" id="view${i}" name="view
 <a href="/assets/Airotake_ESP_Catalogue_2.0.pdf" download>Series catalogue (PDF)</a>
 <p>Review the <a href="/kitchen-esp-engineering-guide/">airflow and fan pressure guide</a>. For fan selection and electrical design, request model-specific pressure drop, efficiency and power consumption at the design airflow.</p>
 <a href="${quote}">Request technical data →</a></aside></section>
-<section class="block">${m.id==='AESP 105'?`<h2>Planning for AESP 105</h2><p><strong>Is 6,000 CFM a fit?</strong> At about 10,194 CMH, it falls within the AESP 105 airflow range. Share your duct size, fan schedule and project city so we can check space and available fan pressure before quoting.</p>`:`<h2>Planning for ${m.id}</h2>`}<div class="grid">
+<section class="block"><h2>Planning for ${m.id}</h2>${example?'<p>'+example+'</p>':''}<div class="grid">
 <article><h3><a href="/${guide}/">${application}</a></h3><p>${advice}</p></article>
 <article><h3>Installation space</h3><p>${m.review?'Confirm the cabinet size for your site. Allow space for transitions, door swing and cell withdrawal.':`Allow for the ${size(m)} cabinet plus transitions, service door swing and cell withdrawal.`} Confirm airflow direction and support requirements with the project engineer.</p></article>
 <article><h3>Maintenance access</h3><p>Keep the service side accessible and plan cleaning around grease loading and operating hours. Arrange internal work through qualified personnel.</p><a href="/esp-service-maintenance/">Service planning →</a></article>
