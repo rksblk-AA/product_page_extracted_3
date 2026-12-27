@@ -61,11 +61,9 @@ export function generateProducts({site,tag,headNav}){
   const description=m.review ? 'Request an engineering review for the '+m.id+' kitchen ESP. Confirm the airflow and cabinet dimensions with Team AiroTake before planning duct connections.' : 'Review the AIRoTAKE '+m.id+' kitchen ESP for '+cmh(m)+' CMH. Check cabinet dimensions, supply and service access, compare models and request a quote.';
   const url=site+m.url;
   const schema={'@context':'https://schema.org','@graph':[
-    {'@type':'ItemPage','@id':url+'#page',url,name:title,description,mainEntity:{'@id':url+'#product'}},
-    {'@type':'Product','@id':url+'#product',mainEntityOfPage:{'@id':url+'#page'},name:'AIRoTAKE '+m.id+' kitchen electrostatic precipitator',model:m.id,url,description,
-     brand:{'@type':'Brand',name:'AIRoTAKE'},manufacturer:company,
-     image:gallery.slice(0,iso?1:2).map(([pic])=>site+asset(pic)),
-     additionalProperty:specs.slice(1).filter(([k])=>!m.review || k==='Status').map(([name,value])=>({'@type':'PropertyValue',name,value}))},
+    // Quote-only models have no public offer or verified reviews.
+    {'@type':'ItemPage','@id':url+'#page',url,name:title,description,publisher:company,
+     image:gallery.slice(0,iso?1:2).map(([pic])=>site+asset(pic))},
     {'@type':'BreadcrumbList',itemListElement:[['Home','/'],['Kitchen ESP','/commercial-kitchen-esp/'],[m.id,m.url]].map(([name,path],i)=>({'@type':'ListItem',position:i+1,name,item:site+path}))}
   ]};
   writeFileSync(dir+'index.html',responsiveImages(`<!doctype html>

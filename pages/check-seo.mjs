@@ -20,7 +20,7 @@ for (const path of paths){
   assert.ok(title && desc && !titles.has(title) && !descriptions.has(desc),path);
   titles.add(title);descriptions.add(desc);
   const graph=JSON.parse(html.match(/<script type="application\/ld\+json">([^]*?)<\/script>/)[1])['@graph'];
-  assert.ok(graph.some(item=>item['@type']===(path.startsWith('/products/')?'Product':path==='/'?'Organization':'BreadcrumbList')),path);
+  assert.ok(graph.some(item=>item['@type']===(path.startsWith('/products/')?'ItemPage':path==='/'?'Organization':'BreadcrumbList')),path);
   const raw=html.replace(/<script\b[^]*?<\/script>/g,'');
   links.set(path,[]);
   for(const [,attr] of raw.matchAll(/(?:href|src|poster)="([^"]+)"/g)){
@@ -50,7 +50,8 @@ for (const path of paths){
   assert.equal(html.match(/name="twitter:card"/g)?.length,1,path);
   assert.ok(!/<img\b(?![^>]*\balt=)[^>]*>/i.test(html),path);
   const graph=JSON.parse(html.match(/<script type="application\/ld\+json">([^]*?)<\/script>/)[1])['@graph'];
-  const products=graph.filter(e=>e['@type']==='Product');
+  assert.ok(!graph.some(e=>e['@type']==='Product'),path);
+  const products=graph.filter(e=>e['@type']==='ItemPage');
   assert.equal(products.length,modelPaths.includes(path)?1:0,path);
   if(!path.includes('/products/') && path==='/'){
     const list=graph.find(e=>e['@type']==='ItemList');
@@ -58,7 +59,7 @@ for (const path of paths){
   }
   for(const product of products){
     assert.equal(product.url,site+path);
-    assert.ok(product.manufacturer.legalName && product.description && product.model);
+    assert.ok(product.publisher.legalName && product.description && product.name && product.image.length && graph.some(e=>e['@type']==='BreadcrumbList'));
     for(const src of product.image) assert.ok(existsSync('dist'+new URL(src).pathname),src);
     assert.ok(!product.offers && !product.aggregateRating && !product.review);
   }
