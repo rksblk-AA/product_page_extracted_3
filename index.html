@@ -47,7 +47,7 @@
       "email": "sales@airotake.com",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Plot No. 26, Sector-1, Bisrakh, near Yatharth Hospital",
+        "streetAddress": "Plot 01, Sector-1, Bisrakh, near Yatharth Hospital",
         "addressLocality": "Greater Noida",
         "addressRegion": "Uttar Pradesh",
         "postalCode": "203027",
@@ -1107,7 +1107,7 @@
               <div>
                 <div class="text-xs text-sky-200">Assembly &amp; Technical Unit</div>
                 <div class="font-medium text-sky-50 leading-relaxed">
-                  Plot No. 26, Sector-1, Bisrakh (Near Yatharth Hospital),<br />
+                  Plot 01, Sector-1, Bisrakh (Near Yatharth Hospital),<br />
                   Greater Noida, Uttar Pradesh – 203027
                 </div>
               </div>
@@ -1500,6 +1500,14 @@
         recPerUnitLabel.textContent = model ? fmt(candidate.perUnit)+' CMH / unit' : '';
         if (model) {
           recTierBadge.textContent = single ? model.tierLabel : 'Review only · '+label(candidate);
+          (() => {
+          const target = single ? recModelTitle : recTierBadge;
+          const link = document.createElement('a');
+          link.href = model.url;
+          link.textContent = target.textContent;
+          link.className = 'underline underline-offset-4';
+          target.replaceChildren(link);
+        })();
           recRange.textContent = fmt(model.minCmh)+'–'+fmt(model.maxCmh)+' CMH';
           recDims.textContent = [model.l,model.w,model.h].join(' × ')+' mm';
           recPower.textContent = model.power;

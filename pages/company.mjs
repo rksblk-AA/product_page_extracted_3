@@ -5,7 +5,7 @@ export const company = {
   brand:{'@type':'Brand',name:'AIRoTAKE'},
   url:'https://www.airotake.com/', logo:'https://www.airotake.com/assets/airotake_logo.png',
   telephone:'+91-6302104702', email:'sales@airotake.com',
-  address:{'@type':'PostalAddress',streetAddress:'Plot No. 26, Sector-1, Bisrakh, near Yatharth Hospital',
+  address:{'@type':'PostalAddress',streetAddress:'Plot 01, Sector-1, Bisrakh, near Yatharth Hospital',
     addressLocality:'Greater Noida',addressRegion:'Uttar Pradesh',postalCode:'203027',addressCountry:'IN'}
 };
 

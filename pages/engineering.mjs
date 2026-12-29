@@ -45,7 +45,7 @@ export const articles=`
 <aside class="company-note"><h3>Airflow conversion</h3>
 <p>CMH × 0.588578 ≈ CFM</p><p>CFM × 1.699011 ≈ CMH</p>
 <p>Round only the displayed result. Keep the original units in your project notes.</p>
-<a href="/#selector">Use the model selector →</a></aside></section>
+<p>Compare airflow ranges in CMH and CFM before checking cabinet space. <a href="/commercial-kitchen-esp/#models">Compare all eight AESP models →</a></p><a href="/#selector">Use the model selector →</a></aside></section>
 <section class="block" id="pressure"><h2>Pressure drop and energy use</h2>
 <div class="grid">
 <article><h3>Design target</h3><p>The consultant sets the required airflow and available fan pressure. Review losses through the hood, duct fittings, ESP, optional media and discharge along the same air path.</p></article>

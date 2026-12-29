@@ -32,7 +32,7 @@ const specials={
     <p><a href="/kitchen-esp-engineering-guide/">Engineering guide</a> · <a href="/#models">Model specifications</a></p>
     <p>See page 2 for the 18-month warranty and service terms. The PDF tables on pages 5 and 7 differ and omit AESP 420. See the <a href="/#models">current model specifications</a> for all eight units.</p>
     <div class="actions"><a class="btn" href="/assets/Airotake_ESP_Catalogue_2.0.pdf" download>Download catalogue</a><a href="/#simulation">Watch ESP demo</a><a href="/#models">Compare models</a></div></section>`,
-  10:`<section class="panel"><h2>AiroTake Team</h2><p>Uniservice Solutions<br>Plot No. 26, Sector-1, Bisrakh, near Yatharth Hospital, Greater Noida, Uttar Pradesh, India</p>
+  10:`<section class="panel"><h2>AiroTake Team</h2><p>Uniservice Solutions<br>Plot 01, Sector-1, Bisrakh, near Yatharth Hospital, Greater Noida, Uttar Pradesh, India</p>
     <div class="actions"><a href="tel:+916302104702">+91 6302 104 702</a><a href="mailto:sales@airotake.com">sales@airotake.com</a><a href="mailto:info@airotake.com">info@airotake.com</a></div></section>`
 };
 const tag=readFileSync('index.html','utf8').match(/<script async src="https:\/\/www.googletagmanager.com[^]*?<\/script>\s*<script>[^]*?<\/script>/)[0];
