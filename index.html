@@ -336,6 +336,12 @@
   <!-- Main Sticky Navbar -->
   <style>
     main section[id] {scroll-margin-top: 5.5rem}
+    .product-shortcuts{display:flex;flex-wrap:wrap;gap:8px;color:white;font-size:14px;font-weight:700}
+    .product-shortcuts a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:6px 14px;border:1px solid #ffffff80;border-radius:10px;background:#ffffff12}
+    .product-shortcuts a:hover,.product-shortcuts a:focus-visible{background:white;color:#123351}
+    .product-shortcuts a:focus-visible{outline:3px solid #86efac;outline-offset:2px}
+    @media(max-width:380px){.product-shortcuts{font-size:13px}.product-shortcuts a{padding-inline:8px}}
+    #mobileMenu .mobile-nav-link:nth-child(-n+2){min-height:44px;display:flex;align-items:center}
     #mobileMenu {max-height:calc(100dvh - 81px);overflow-y:auto}
     header img {max-width:36vw;object-fit:contain}
     #top h1 {font-size:clamp(1.85rem,3.4vw,3.55rem);text-wrap:balance}
@@ -421,7 +427,7 @@
           <h1 class="text-[clamp(1.65rem,3.35vw,3.2rem)] font-extrabold tracking-tight leading-[1.12] text-white !mt-3">
             Commercial Kitchen <span class="text-brandgreen-400">Electrostatic Precipitator</span> (ESP) Manufacturer
           </h1>
-          <div style="display:flex;gap:6px 18px;flex-wrap:wrap;color:white;font-size:14px;font-weight:700;text-decoration:underline;text-underline-offset:5px"><a href="/commercial-kitchen-esp/">Kitchen ESP</a><a href="/dry-scrubber-for-kitchen/">Kitchen Dry Scrubber</a></div>
+          <nav class="product-shortcuts" aria-label="Kitchen exhaust products"><a href="/commercial-kitchen-esp/">Kitchen ESP</a><a href="/dry-scrubber-for-kitchen/">Kitchen Dry Scrubber</a></nav>
           <p class="text-sky-100 text-base lg:text-lg leading-relaxed max-w-xl">AIRoTAKE manufactures AESP systems in Greater Noida, India, to capture smoke particles, grease and oil mist in commercial kitchen exhaust. Compare eight models for restaurant, hotel and cloud kitchen projects in India and abroad.</p>
           <div class="flex flex-wrap items-center gap-3">
             <a href="#contact" class="rounded-xl bg-white text-brandblue-950 hover:bg-sky-100 px-4 py-3 font-bold text-sm">Request a Quote</a>
