@@ -112,7 +112,7 @@ export function installEnquiry(){
       503:'Online submission is unavailable. Please contact us by WhatsApp or email.'
     };
     el('modalTitle').textContent=saved?'Enquiry received':'Delivery not confirmed';
-    el('modalSummary').textContent=saved?'Thank you. Your enquiry has been recorded by AIRoTAKE.':
+    el('modalSummary').textContent=saved?'Thank you. Your enquiry has been recorded by AiroTake.':
       (errors[status]||'We could not verify that the enquiry was saved. Your details are still in the form. Please check with us on WhatsApp before resending.');
     message='Hello Team AiroTake, I need a kitchen ESP for a project in '+place+'. Airflow is '+data.airflow+'. Please confirm the model, GA drawing, supply scope and lead time. Model: '+item+'. '+notes;
     modal.classList.remove('hidden');

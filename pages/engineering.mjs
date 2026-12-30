@@ -65,7 +65,7 @@ export const articles=`
 <p>Keep the service date, findings and next review date against the equipment ID. Track carbon changes separately from ESP cleaning. Leave internal inspection and electrical work to qualified personnel.</p>
 <a href="/esp-service-maintenance/">Prepare a service request →</a></section>
 <details class="panel"><summary>Further reading on filtration principles</summary>
-<p>General engineering references from the US EPA. AIRoTAKE equipment requires its own performance data.</p>
+<p>General engineering references from the US EPA. AiroTake equipment requires its own performance data.</p>
 <nav><a href="https://www.epa.gov/air-emissions-monitoring-knowledge-base/monitoring-control-technique-electrostatic-precipitators">Electrostatic collection</a>
 <a href="https://www.epa.gov/air-emissions-monitoring-knowledge-base/monitoring-control-technique-wet-scrubber-particulate-0">Wet scrubbing</a>
 <a href="https://19january2017snapshot.epa.gov/air-emissions-monitoring-knowledge-base/monitoring-control-technique-activated-carbon-adsorber_.html">Carbon adsorption (archive)</a></nav></details>`;

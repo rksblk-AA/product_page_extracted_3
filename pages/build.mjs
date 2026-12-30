@@ -14,7 +14,7 @@ const site='https://www.airotake.com';
 const path=i=>'/'+pages[i].slug+'/';
 const link=i=>`<a href="${path(i)}">${pages[i].label}</a>`;
 const gallery={
-  esp_unit_front:'AIRoTAKE AESP cabinet and front control panel',
+  esp_unit_front:'AiroTake AESP cabinet and front control panel',
   esp_open_door:'Open AESP cabinet showing the collector chamber',
   kitchen_install:'Commercial kitchen exhaust duct and filtration unit'
 };
@@ -33,11 +33,11 @@ const specials={
     <p>See page 2 for the 18-month warranty and service terms. The PDF tables on pages 5 and 7 differ and omit AESP 420. See the <a href="/#models">current model specifications</a> for all eight units.</p>
     <div class="actions"><a class="btn" href="/assets/Airotake_ESP_Catalogue_2.0.pdf" download>Download catalogue</a><a href="/#simulation">Watch ESP demo</a><a href="/#models">Compare models</a></div></section>`,
   10:`<section class="panel"><h2>AiroTake Team</h2><p>Uniservice Solutions<br>Plot 01, Sector-1, Bisrakh, near Yatharth Hospital, Greater Noida, Uttar Pradesh, India</p>
-    <div class="actions"><a href="tel:+916302104702">+91 6302 104 702</a><a href="mailto:sales@airotake.com">sales@airotake.com</a><a href="mailto:info@airotake.com">info@airotake.com</a></div></section>`
+    <div class="actions"><a href="tel:+916302104702">+91 6302 104 702</a><a href="mailto:info@airotake.com">info@airotake.com</a></div></section>`
 };
 const tag=readFileSync('index.html','utf8').match(/<script async src="https:\/\/www.googletagmanager.com[^]*?<\/script>\s*<script>[^]*?<\/script>/)[0];
 for(const [i,p] of pages.entries()){
-  const url=site+path(i), img='/assets/'+p.image+'.jpg', title=p.title+' | AIRoTAKE';
+  const url=site+path(i), img='/assets/'+p.image+'.jpg', title=p.title+' | AiroTake';
   const schema={'@context':'https://schema.org','@graph':[
     {'@type':i===8?'AboutPage':i===10?'ContactPage':'WebPage',name:title,url,description:p.description,image:site+img,
      ...(i===8?{mainEntity:{'@id':company['@id']}}:{}),
@@ -52,7 +52,7 @@ for(const [i,p] of pages.entries()){
 <title>${title}</title>
 <meta name="description" content="${p.description}">
 <link rel="canonical" href="${url}">
-<meta property="og:site_name" content="AIRoTAKE"><link rel="icon" href="/assets/airotake_logo.png">
+<meta property="og:site_name" content="AiroTake"><link rel="icon" href="/assets/airotake_logo.png">
 <meta property="og:title" content="${title}">
 <meta name="twitter:title" content="${title}">
 <meta property="og:description" content="${p.description}">
@@ -69,14 +69,14 @@ ${tag}
 </head><body>
 <!-- Generated from pages/content.mjs and pages/build.mjs -->
 <header><div class="wrap bar">
-<a href="/"><img src="/assets/airotake_logo.png" alt="AIRoTAKE home"></a>
+<a href="/"><img src="/assets/airotake_logo.png" alt="AiroTake home"></a>
 ${headNav}<details><summary>Menu</summary>${headNav}</details>
 <a class="btn" href="/#contact">Request a Quote</a></div></header>
 <main>
 <div class="hero"><div class="wrap">
 <nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> / <span aria-current="page">${p.label}</span></nav>
 <div class="split"><div>
-<span class="tag">AIRoTAKE · ${i<2?'AESP series':i<7?'Applications':i===7?'Technical support':'Uniservice Solutions'}</span>
+<span class="tag">AiroTake · ${i<2?'AESP series':i<7?'Applications':i===7?'Technical support':'Uniservice Solutions'}</span>
 <h1>${p.heading}</h1><p>${p.intro}</p>
 <div class="actions"><a class="btn" href="https://wa.me/916302104702?text=${wa}">Enquire on WhatsApp</a>
 ${i===9?'<a href="#files">View downloads ↓</a>':i===8?'<a href="#assembly">Our assembly process ↓</a>':i===7?'<a href="#support">After-sales support ↓</a>':i===10?'<a href="#technical">Technical enquiries ↓</a>':'<a href="/#selector">Select a model →</a>'}</div></div>
@@ -98,10 +98,10 @@ ${[0,1,8,10].includes(i)?link(pages.indexOf(international)):''}
 ${i===0?'<a href="/#models">Compare AESP models</a>':!p.related.includes(0)?link(0):''}</aside></div>
 ${i<2?'<nav class="block" aria-label="Applications">'+[2,3,4,5,6].map(link).join('')+'</nav>':''}
 </div></main>
-<footer id="quote"><div class="wrap"><div><strong>AIRoTAKE · Uniservice Solutions</strong><br>Greater Noida, India</div>
+<footer id="quote"><div class="wrap"><div><strong>AiroTake · Uniservice Solutions</strong><br>Greater Noida, India</div>
 <a href="/#contact">Request a Quote</a>
 ${i===9?link(7):'<a href="/assets/Airotake_ESP_Catalogue_2.0.pdf" download>Download Catalogue (PDF)</a>'}
-<a href="mailto:sales@airotake.com">sales@airotake.com</a></div></footer>
+<a href="mailto:info@airotake.com">info@airotake.com</a></div></footer>
 </body></html>`;
   mkdirSync('public'+path(i),{recursive:true});
   writeFileSync('public'+path(i)+'index.html',responsiveImages(html));

@@ -51,7 +51,7 @@ export function generateProducts({site,tag,headNav}){
   const dir='public'+m.url;
   mkdirSync(dir,{recursive:true});
   const file=m.slug+'-specifications.csv';
-  const csv=[...specs,['Selection note',note],['Power consumption, pressure drop and efficiency','Request model-specific data from AIRoTAKE'],['Product page',site+m.url]];
+  const csv=[...specs,['Selection note',note],['Power consumption, pressure drop and efficiency','Request model-specific data from AiroTake'],['Product page',site+m.url]];
   writeFileSync(dir+file,'\uFEFF'+csv.map(r=>r.map(v=>'"'+v.replaceAll('"','""')+'"').join(',')).join('\r\n'));
   const example={
     'AESP 140':'<strong>Hotel riser at 8,000 CFM.</strong> At peak service, a shared riser carrying about 13,592 CMH falls within the 13,500–14,500 CMH range. Compared with the <a href="/products/aesp-105/">AESP 105</a>, the cabinet is 520 mm shorter in length but twice as tall. Check the space below the ceiling beam before fixing the duct route.',
@@ -68,8 +68,8 @@ export function generateProducts({site,tag,headNav}){
   const wa='https://wa.me/916302104702?text='+encodeURIComponent(m.review
     ? 'Hello Team AiroTake, please review '+m.id+' for my project and confirm the airflow and cabinet dimensions.'
     : 'Hello Team AiroTake, please share a quotation and technical details for '+m.id+' ('+cmh(m)+' CMH, '+size(m)+').');
-  const title=m.review ? m.id+' Kitchen ESP | Engineering Review | AiroTake' : m.id+' Kitchen ESP | '+cmh(m)+' CMH | AIRoTAKE';
-  const description=m.review ? 'Request an engineering review for the '+m.id+' kitchen ESP. Confirm the airflow and cabinet dimensions with Team AiroTake before planning duct connections.' : 'Review the AIRoTAKE '+m.id+' kitchen ESP for '+cmh(m)+' CMH. Check cabinet dimensions, supply and service access, compare models and request a quote.';
+  const title=m.review ? m.id+' Kitchen ESP | Engineering Review | AiroTake' : m.id+' Kitchen ESP | '+cmh(m)+' CMH | AiroTake';
+  const description=m.review ? 'Request an engineering review for the '+m.id+' kitchen ESP. Confirm the airflow and cabinet dimensions with Team AiroTake before planning duct connections.' : 'Review the AiroTake '+m.id+' kitchen ESP for '+cmh(m)+' CMH. Check cabinet dimensions, supply and service access, compare models and request a quote.';
   const url=site+m.url;
   const schema={'@context':'https://schema.org','@graph':[
     // Quote-only models have no public offer or verified reviews.
@@ -88,17 +88,17 @@ export function generateProducts({site,tag,headNav}){
 <meta property="og:type" content="website"><meta property="og:url" content="${url}">
 <meta property="og:image" content="${site+asset(gallery[0][0])}">
 <meta name="twitter:image" content="${site+asset(gallery[0][0])}">
-<meta property="og:site_name" content="AIRoTAKE"><meta property="og:image:alt" content="${gallery[0][2]}">
+<meta property="og:site_name" content="AiroTake"><meta property="og:image:alt" content="${gallery[0][2]}">
 <meta name="twitter:image:alt" content="${gallery[0][2]}">
 <link rel="icon" href="/assets/airotake_logo.png">
 <link rel="stylesheet" href="/guide.css"><link rel="stylesheet" href="/products.css">
 <script type="application/ld+json">${JSON.stringify(schema)}</script>
 ${tag}<script defer src="/events.js"></script></head><body>
-<header><div class="wrap bar"><a href="/"><img src="/assets/airotake_logo.png" alt="AIRoTAKE home"></a>
+<header><div class="wrap bar"><a href="/"><img src="/assets/airotake_logo.png" alt="AiroTake home"></a>
 ${headNav}<details><summary>Menu</summary>${headNav}</details><a class="btn" href="${quote}">Request a Quote</a></div></header>
 <main><div class="hero"><div class="wrap">
 <nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/commercial-kitchen-esp/">Kitchen ESP</a> / <span aria-current="page">${m.id}</span></nav>
-<div class="split"><div><span class="tag">AIRoTAKE · ${m.pending?'AESP series':m.tierLabel+' · AESP series'}</span>
+<div class="split"><div><span class="tag">AiroTake · ${m.pending?'AESP series':m.tierLabel+' · AESP series'}</span>
 <h1>${m.id} ${m.id==='AESP 105'?`<span style="font-size:clamp(1.1rem,3vw,1.65rem);overflow-wrap:anywhere">Electrostatic Precipitator for Commercial Kitchens</span>`:`<span>Kitchen ESP</span>`}</h1>
 <p>${m.id==='AESP 105'?`Captures oil mist and smoke particles in kitchen exhaust.`:`Electrostatic precipitator for smoke particles and oil mist in commercial kitchen exhaust.`}</p>
 <div class="duty${m.review?' review':''}">${m.review?'<strong>Engineering review required</strong>':''}
@@ -126,7 +126,7 @@ ${gallery.map(([pic,label,alt],i)=>`<input type="radio" id="view${i}" name="view
 <section class="block" id="compare"><h2>Compare ${m.id} with the AESP range</h2>${comparison(m)}
 <div class="actions"><a href="/#selector">Open model selector</a><a href="${quote}">${m.review?'Request engineering review for '+m.id:'Request a '+m.id+' quotation'} →</a></div></section>
 </div></main>
-<footer><div class="wrap"><strong>AIRoTAKE · Uniservice Solutions</strong><a href="/downloads/">Downloads</a><a href="/contact-us/">Contact</a><a href="mailto:sales@airotake.com">sales@airotake.com</a></div></footer>
+<footer><div class="wrap"><strong>AiroTake · Uniservice Solutions</strong><a href="/downloads/">Downloads</a><a href="/contact-us/">Contact</a><a href="mailto:info@airotake.com">info@airotake.com</a></div></footer>
 </body></html>`));
  }
 }

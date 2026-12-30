@@ -302,7 +302,7 @@ export default function App() {
             <div className="bg-white rounded-2xl border border-gray-100 shadow-[0_8px_30px_rgb(0,0,0,0.04)] overflow-hidden hover:shadow-[0_20px_50px_rgb(0,0,0,0.08)] hover:-translate-y-1 transition-all duration-300 flex flex-col group">
               <div className="bg-gradient-to-r from-[#004fa3] to-[#49a82e] p-6 relative overflow-hidden">
                 <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/20 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000"></div>
-                <h3 className="text-white font-bold text-[18px]">Why AIRoTAKE ESP?</h3>
+                <h3 className="text-white font-bold text-[18px]">Why AiroTake ESP?</h3>
               </div>
               <div className="p-8 flex-grow">
                 <ul className="space-y-4">
