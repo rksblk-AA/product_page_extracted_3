@@ -45,7 +45,7 @@ for(const [i,p] of pages.entries()){
     {'@type':'BreadcrumbList',itemListElement:['Home',p.label].map((name,j)=>({'@type':'ListItem',position:j+1,name,item:j?url:site+'/'}))},
     {'@type':'FAQPage',mainEntity:p.faq.map(([name,text])=>({'@type':'Question',name,acceptedAnswer:{'@type':'Answer',text}}))}
   ]};
-  const wa=encodeURIComponent('Hello AiroTake Team, my enquiry concerns '+p.heading+'.');
+  const wa=encodeURIComponent(p.whatsappMessage ?? ('Hello AiroTake Team, my enquiry concerns '+p.heading+'.'));
   const html=`<!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -92,7 +92,7 @@ ${p===international?regionalNotes:p===engineering?articles:companySections[p.slu
 ${i===1?specials[1]:i===0?'<section class="block" id="models"><h2>Explore all eight AESP models</h2><p>Open a model to request its GA drawing or quotation. For a breakdown of equipment and site costs, see the <a href="/kitchen-esp-project-enquiries/#boq">sample bill of quantities</a>.</p>'+models+'</section>':''}
 ${planning(p.slug)}
 <div class="block lower"><section id="faq"><h2>Frequently asked questions</h2>
-${p.faq.map(([q,a])=>'<details><summary>'+q+'</summary><p>'+a+'</p></details>').join('\n')}
+${p.faq.map(([q,a,answerHtml=a])=>'<details><summary>'+q+'</summary><p>'+answerHtml+'</p></details>').join('\n')}
 </section><aside><h2>Related guides</h2>${p.related.map(link).join('\n')}
 ${[0,1,8,10].includes(i)?link(pages.indexOf(international)):''}
 ${i===0?'<a href="/#models">Compare AESP models</a>':!p.related.includes(0)?link(0):''}</aside></div>
